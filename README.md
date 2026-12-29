@@ -1,17 +1,24 @@
 # ToDo-MiuiX
 
-「待办」的 Android 重制项目，使用 Kotlin、Jetpack Compose 和 [MiuiX](https://github.com/compose-miuix-ui/miuix)。
+「待办」Android 重制版。基于 Kotlin、Jetpack Compose 和 [MiuiX](https://github.com/compose-miuix-ui/miuix) 0.9.5-rc06。
 
-## 计划
+## V3.0.0-beta1 开发分支
 
-- 使用 MiuiX 重做界面、导航和交互。默认采用 HyperOS 4 风格，可在设置中切换到 HyperOS 3 风格。
-- 保留原有数据库、待办提醒、专注计时和局域网同步逻辑。
-- 正式版沿用应用 ID `cn.local.todo`，目标是支持从原版覆盖升级并保留本机数据。
+- 默认 HyperOS 4，通过设置中的「界面风格」切换 HyperOS 3，背景模糊与平滑圆角独立控制。
+- 手机使用四项底部导航与独立新建按钮，宽屏使用侧栏，待办和详情可同时显示。
+- 保留原有数据库、提醒、专注计时及局域网同步逻辑。部分页面仍使用兼容的 Compose 和 Material 控件，迁移中。
+- 正式签名包沿用应用 ID `cn.local.todo`。调试包使用 `cn.local.todo.debug`，和正式版数据独立。测试升级前请导出备份。
 
-## 当前进度
+## 本地构建
 
-仓库已初始化。应用源码尚未迁入，暂无可构建版本。升级兼容性将在发布前验证。
+使用 JDK 21 和 Android SDK Platform 37.2，最低支持 Android 10。通过 Android Studio 配置 SDK，或设置 ANDROID_HOME。
+
+```powershell
+.\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
+```
+
+调试安装包在 `app/build/outputs/apk/debug/`。发布签名为可选的本地配置，通过环境变量 TODO_SIGNING_PROPERTIES 指向仓库外部的签名配置。自行签名的 APK 无法覆盖官方签名版。
 
 ## 开源许可
 
-本项目原创代码采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。第三方组件和资源保留各自的许可与版权声明。
+本项目原创代码采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。第三方组件和资源保留各自的许可与版权声明，详见[第三方声明](THIRD_PARTY_NOTICES.md)。

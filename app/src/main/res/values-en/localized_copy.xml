@@ -1,0 +1,1532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="copy_283f8f5a55df" formatted="false">"tick list"</string>
+    <string name="copy_daf4e1096bfa" formatted="false">"Dog-eared sticky notes"</string>
+    <string name="copy_26b5766ede1f" formatted="false">"reminder bell"</string>
+    <string name="copy_c8f92ea764c2" formatted="false">"calendar tick"</string>
+    <string name="copy_50d6d0e6338e" formatted="false">"light finish"</string>
+    <string name="copy_3b009a147281" formatted="false">"Add natively"</string>
+    <string name="copy_da8f42f79faf" formatted="false">"LAN reception"</string>
+    <string name="copy_2adce37b548b" formatted="false">"Backup and restore"</string>
+    <string name="copy_f122d6a5758c" formatted="false">"Source unknown (historical attachment)"</string>
+    <string name="copy_3c06068519fa" formatted="false">" · Repeat rules"</string>
+    <string name="copy_c2a4f150f308" formatted="false">"There are already associated attachments with the same ID but different content. Please select another to-do or export file."</string>
+    <string name="copy_6d0e1afa9e18" formatted="false">"Please select an existing to-do"</string>
+    <string name="copy_1c48a43b4add" formatted="false">"Attachment is missing or damaged and cannot be recovered"</string>
+    <string name="copy_4ae9b2d603b8" formatted="false">"Attachment cleaning failed, will try again later"</string>
+    <string name="copy_102785cdcc7d" formatted="false">"The attachment file no longer exists"</string>
+    <string name="copy_c7225dbf105e" formatted="false">"Accessories"</string>
+    <string name="copy_1a72fdbc6da4" formatted="false">"Share Attachments"</string>
+    <string name="copy_90c800d436bc" formatted="false">"Unable to save attachment"</string>
+    <string name="copy_6a586e00a65f" formatted="false">"Attachment path is invalid"</string>
+    <string name="copy_7f6ffd25ee9e" formatted="false">"Attachment cleaning needs to be tried again"</string>
+    <string name="copy_3ca062d6bac1" formatted="false">"File exceeds allowed size"</string>
+    <string name="copy_f90d90601fba" formatted="false">"Data exceeds size limit of current backup format"</string>
+    <string name="copy_4fe74a485fdf" formatted="false">"Attachment missing or damaged: {0}"</string>
+    <string name="copy_8247cabad4ef" formatted="false">"Backup contains illegal path"</string>
+    <string name="copy_6de0f1b822ca" formatted="false">"Duplicate or too many backup entries"</string>
+    <string name="copy_966c8caa9287" formatted="false">"Backup decompression content exceeds 500 MB"</string>
+    <string name="copy_6d08619204d7" formatted="false">"This backup format is not supported"</string>
+    <string name="copy_a5a226f944d3" formatted="false">"Backup data verification failed"</string>
+    <string name="copy_2788db1c98b6" formatted="false">"The backup version is too new"</string>
+    <string name="copy_31d04e45d531" formatted="false">"Attachment list is inconsistent"</string>
+    <string name="copy_0712352da89d" formatted="false">"Backup contains redundant entries"</string>
+    <string name="copy_37e9f234707b" formatted="false">"Attachment verification failed: {0}"</string>
+    <string name="copy_f6fca3a16787" formatted="false">"Too many backup tasks"</string>
+    <string name="copy_14c2d26931a4" formatted="false">"Duplicate task ID"</string>
+    <string name="copy_adb4b672b1cb" formatted="false">"Duplicate instance ID conflict"</string>
+    <string name="copy_703d2bf5564a" formatted="false">"To-do index is inconsistent with content"</string>
+    <string name="copy_bc62d1b6b936" formatted="false">"Work"</string>
+    <string name="copy_15d208d1b4c9" formatted="false">"Life"</string>
+    <string name="copy_2118cbc10988" formatted="false">"Study"</string>
+    <string name="copy_92c2958ca3b2" formatted="false">"Any Date"</string>
+    <string name="copy_15f26621cdce" formatted="false">"Due Time"</string>
+    <string name="copy_d5f5a7a01073" formatted="false">"Today"</string>
+    <string name="copy_f744e49b97fd" formatted="false">"Today and past due"</string>
+    <string name="copy_da7ecec544ad" formatted="false">"Overdue"</string>
+    <string name="copy_7c525e53e2eb" formatted="false">"Unscheduled"</string>
+    <string name="copy_565d64601d4d" formatted="false">"Priority"</string>
+    <string name="copy_07ec86e0f1d4" formatted="false">"Creation Time"</string>
+    <string name="copy_e83654164a44" formatted="false">"Name cannot be empty"</string>
+    <string name="copy_54b89f901274" formatted="false">"Uncategorized"</string>
+    <string name="copy_cdb297fa6051" formatted="false">"Uncategorized is used to store ungrouped to-dos. Please use another name."</string>
+    <string name="copy_bbd74b42ac32" formatted="false">"This name already exists"</string>
+    <string name="copy_24ef36ae15c4" formatted="false">"{0} The working day schedule for the year has not been confirmed. Please import the annual calendar in the settings first."</string>
+    <string name="copy_eeba5c9ff347" formatted="false">"This rule does not have a valid occurrence date, please adjust the first date or end condition"</string>
+    <string name="copy_b185c074e86e" formatted="false">"The specified extension time must be within the next 7 days"</string>
+    <string name="copy_b9d8853e0ce7" formatted="false">"Expired"</string>
+    <string name="copy_4f22584c1682" formatted="false">"{0} days remaining"</string>
+    <string name="copy_355fc0d6e3cd" formatted="false">"{0} hours remaining"</string>
+    <string name="copy_12b3f4a16dad" formatted="false">"{0} minutes remaining"</string>
+    <string name="copy_94dcac0978b9" formatted="false">"Please enter a title (maximum 500 words)"</string>
+    <string name="copy_5069df792774" formatted="false">"Invalid priority or reminder interval"</string>
+    <string name="copy_bc8a95000f81" formatted="false">"Repeat interval should be 1–1000"</string>
+    <string name="copy_52d2880d8268" formatted="false">"Annual repeat interval up to 100 years"</string>
+    <string name="copy_195e0300c385" formatted="false">"Invalid number of repetitions"</string>
+    <string name="copy_c33194be23b6" formatted="false">"Repeating weeks is invalid"</string>
+    <string name="copy_93a7613f870e" formatted="false">"The order of month and week is invalid"</string>
+    <string name="copy_931467630b2e" formatted="false">"The month and day are invalid"</string>
+    <string name="copy_49d985a47306" formatted="false">"Up to 20 reminders, up to one year in advance"</string>
+    <string name="copy_e54a2ce8b71f" formatted="false">"Reminder time is invalid"</string>
+    <string name="copy_5367db9bbb2f" formatted="false">"Please select a date"</string>
+    <string name="copy_738773d86cb1" formatted="false">"Repeat end date cannot be earlier than the first period"</string>
+    <string name="copy_f1b55342a763" formatted="false">"Independent reminders up to one year in advance"</string>
+    <string name="copy_65de720b8457" formatted="false">"Please select a start date"</string>
+    <string name="copy_346d142274fb" formatted="false">"End time must be later than start time"</string>
+    <string name="copy_b60c578b678e" formatted="false">"Repeat to-do requires date"</string>
+    <string name="copy_8e2bad7ea6ca" formatted="false">"Invalid year or version"</string>
+    <string name="copy_5253f47cb256" formatted="false">"Government website source needs to be provided"</string>
+    <string name="copy_d5e960a40846" formatted="false">"Date does not match year"</string>
+    <string name="copy_d426d964a1d0" formatted="false">"You cannot go on vacation and go to work at the same time on the same date"</string>
+    <string name="copy_b75bf007a1e7" formatted="false">"State Council Invention News"</string>
+    <string name="copy_90d1d9a4a590" formatted="false">"There is already a group that is timing, please return to the current timing first."</string>
+    <string name="copy_9d9152e04110" formatted="false">"Please review and complete the results of the previous group first"</string>
+    <string name="copy_30e497e039ce" formatted="false">"The associated to-do has been completed or deleted, please select again"</string>
+    <string name="copy_41d42ade41e8" formatted="false">"Focus"</string>
+    <string name="copy_d1befcabb947" formatted="false">"short rest"</string>
+    <string name="copy_d5e1aed34f39" formatted="false">"long rest"</string>
+    <string name="copy_a307261f358d" formatted="false">"Free Focus"</string>
+    <string name="copy_60c5316cac48" formatted="false">"This group of focus has ended early"</string>
+    <string name="copy_54d5e204e5a0" formatted="false">"The timer for the previous version has ended"</string>
+    <string name="copy_b37e4de6e3ce" formatted="false">"The focus of this group has been completed"</string>
+    <string name="copy_f2e7f8467db1" formatted="false">"{0} ended, started {1}"</string>
+    <string name="copy_0da069aa811a" formatted="false">"There are currently no focus plans to adjust"</string>
+    <string name="copy_9f1e90a86098" formatted="false">"Total number of rounds should be 1–99"</string>
+    <string name="copy_ab43b4eee272" formatted="false">"The number of new rounds is not greater than the number of completed rounds and needs to be confirmed and ended early."</string>
+    <string name="copy_9a86da03a656" formatted="false">"Focus on timing"</string>
+    <string name="copy_22910666c60b" formatted="false">"Display focus or rest phase and remaining time"</string>
+    <string name="copy_a945f9876c6b" formatted="false">"Pomodoro end reminder"</string>
+    <string name="copy_b6c7847b3675" formatted="false">"Reminder when focus or break ends"</string>
+    <string name="copy_1dca27a69ae1" formatted="false">"Focusing"</string>
+    <string name="copy_7e9d957de79b" formatted="false">"Short break"</string>
+    <string name="copy_d605f6443279" formatted="false">"Long break"</string>
+    <string name="copy_a4f06b708c62" formatted="false">"{0} · Paused"</string>
+    <string name="copy_94e854bb2b65" formatted="false">"{0}\nCheck the results after this stage is over"</string>
+    <string name="copy_568c1e74fb06" formatted="false">"remaining time"</string>
+    <string name="copy_05122b0c8ce0" formatted="false">"Remaining {0}"</string>
+    <string name="copy_8f168e0bb7ea" formatted="false">"{0}\nRemaining {1}"</string>
+    <string name="copy_8d12fc0d4eb2" formatted="false">"pause"</string>
+    <string name="copy_7c9691192f1b" formatted="false">"continue"</string>
+    <string name="copy_8696f3b50fd9" formatted="false">"{0} ended"</string>
+    <string name="copy_523fb6184d48" formatted="false">"{0} s"</string>
+    <string name="copy_c65627ead130" formatted="false">"{0} min"</string>
+    <string name="copy_cbdefbb50780" formatted="false">"{0} · Complete {1} rounds · {2} Focus"</string>
+    <string name="copy_ab246190e3c4" formatted="false">"{0} · {1} is timing"</string>
+    <string name="copy_66f401e484b5" formatted="false">"Click to view Pomodoro"</string>
+    <string name="copy_3bd1735392fa" formatted="false">"Round {0} / {1} Concentration"</string>
+    <string name="copy_74af7bda1721" formatted="false">"Completed {0} / {1} rounds of concentration"</string>
+    <string name="copy_217cfe7db1e3" formatted="false">"System Default"</string>
+    <string name="copy_9937e365aaf3" formatted="false">"Simplified Chinese"</string>
+    <string name="copy_1c95ab9b144e" formatted="false">"Traditional Chinese"</string>
+    <string name="copy_77710aedc74e" formatted="false">"Japanese"</string>
+    <string name="copy_1625179badc0" formatted="false">"Month"</string>
+    <string name="copy_85217f7aff77" formatted="false">"day"</string>
+    <string name="copy_9b56bad3d3c6" formatted="false">"To-do reminder"</string>
+    <string name="copy_3ae8b0a8a544" formatted="false">"There are things to do that need to be done"</string>
+    <string name="copy_2b4df9eea51c" formatted="false">"Reading reminder…"</string>
+    <string name="copy_1be1416e08a8" formatted="false">"Please unlock to view to-do"</string>
+    <string name="copy_b88f02974ea0" formatted="false">"Previous item"</string>
+    <string name="copy_5ac26f694d7a" formatted="false">"{0}/{1} reminders"</string>
+    <string name="copy_f8baad25a051" formatted="false">"Next item"</string>
+    <string name="copy_c0b3fbff51cc" formatted="false">"Done"</string>
+    <string name="copy_1acbfd6b9c0f" formatted="false">"{0} minutes later"</string>
+    <string name="copy_118d9c4da3a5" formatted="false">"Stop Ringing"</string>
+    <string name="copy_38844b135cf7" formatted="false">"More"</string>
+    <string name="copy_99a129116543" formatted="false">"Task Details"</string>
+    <string name="copy_59cde070b585" formatted="false">"Select Delay Time"</string>
+    <string name="copy_7e68aa2516e5" formatted="false">"Stop follow-up reminders for this issue"</string>
+    <string name="copy_aae244afe6cc" formatted="false">"Skip This Occurrence"</string>
+    <string name="copy_b033a8231037" formatted="false">"Notifications are not turned on"</string>
+    <string name="copy_2783e2ab39ba" formatted="false">"The accurate reminder is not turned on and the reminder may be delayed."</string>
+    <string name="copy_28e0395d53b6" formatted="false">"The strong reminder notification channel does not allow pop-up"</string>
+    <string name="copy_87cd564b7bd9" formatted="false">"Full screen reminder permission is not enabled"</string>
+    <string name="copy_e5c7d10cf609" formatted="false">"Upper display permission is not enabled"</string>
+    <string name="copy_f3a03c4259d0" formatted="false">"Alarm volume is zero"</string>
+    <string name="copy_e910f6aa132c" formatted="false">"The general reminder notification channel has been closed"</string>
+    <string name="copy_ac5b18ecddcd" formatted="false">"Unable to open system settings, please enter settings manually and search for \"To Do\"."</string>
+    <string name="copy_a35c13292047" formatted="false">"Xiaomi / Redmi / POCO"</string>
+    <string name="copy_be548deba4a0" formatted="false">"glory"</string>
+    <string name="copy_5ed54f93d640" formatted="false">"one plus"</string>
+    <string name="copy_cde6f1cf9f0d" formatted="false">"Other brands"</string>
+    <string name="copy_8f330c4b3ded" formatted="false">"Self-starting and background running"</string>
+    <string name="copy_2ee9216bc618" formatted="false">"Search for \"auto-start\" in settings to allow to-dos to start automatically; select unlimited in the app battery settings as needed."</string>
+    <string name="copy_827c9b6dfd42" formatted="false">"Background pop-up and lock screen display"</string>
+    <string name="copy_443d4e2783e4" formatted="false">"Check the background pop-up interface and lock screen display in application permissions or other permissions; strong reminders also need to check the display on the upper layer of other applications."</string>
+    <string name="copy_e69968577d33" formatted="false">"recent tasks"</string>
+    <string name="copy_62d102f718cd" formatted="false">"If the reminder is still affected by background cleaning, you can lock the to-do in recent tasks."</string>
+    <string name="copy_6120f3900439" formatted="false">"self start"</string>
+    <string name="copy_a7d591a2d135" formatted="false">"Search for \"self-start\" in settings, or go into Apps and Permissions, Permission Management, and allow to-dos to start automatically."</string>
+    <string name="copy_5eb2f18cda40" formatted="false">"Background power consumption management"</string>
+    <string name="copy_aae00a44b7e7" formatted="false">"Find Background Power Consumption Management/Background High Power Consumption in the battery settings to allow to-dos to continue running in the background."</string>
+    <string name="copy_d7a747102b76" formatted="false">"Notifications and background display"</string>
+    <string name="copy_c6008548e8bb" formatted="false">"Check the reminder category, lock screen and floating notifications in the application notification settings; for strong reminders, check the background pop-up or floating window settings."</string>
+    <string name="copy_823dd38da929" formatted="false">"Application startup management"</string>
+    <string name="copy_8528ca249ba6" formatted="false">"Search for \"App startup management\" in the settings, change the to-do to manual management, and check to allow self-start, associated startup and background activities."</string>
+    <string name="copy_611a29319d5e" formatted="false">"Battery and recent tasks"</string>
+    <string name="copy_2d1d47994178" formatted="false">"Check background restrictions; lock to-dos in the multitasking interface if needed."</string>
+    <string name="copy_d9a3e7077fa4" formatted="false">"Notifications and displays"</string>
+    <string name="copy_fc0759554c4b" formatted="false">"Check reminder categories, lock screen and banner notifications; strong reminder checks are displayed on top of other applications."</string>
+    <string name="copy_056b8ecbdbdf" formatted="false">"Auto start and associated start"</string>
+    <string name="copy_9dbf1873d95f" formatted="false">"Search for \"Auto-start\" or \"App startup\" in settings, and allow to-do running in the application management options provided by the current system."</string>
+    <string name="copy_ce4fa29cf7ec" formatted="false">"App battery management"</string>
+    <string name="copy_e7ae0a239642" formatted="false">"Find battery usage or power consumption management from the app details, press the actual menu to allow background activities; check whether automatic optimization limits reminders."</string>
+    <string name="copy_bad95d0c146b" formatted="false">"Check the reminder categories, lock screen and banner notifications; check the floating window and background pop-up options for strong reminders (if provided by the system)."</string>
+    <string name="copy_517484e7f247" formatted="false">"Running in the background"</string>
+    <string name="copy_223ebc055cfb" formatted="false">"Go to the battery or background activity settings from the app details and check whether to-do runs are restricted."</string>
+    <string name="copy_61c609e185f4" formatted="false">"Check reminder categories, lock screen and pop-up notifications; strong reminders check special display permissions."</string>
+    <string name="copy_52fdbbaeda4c" formatted="false">"Tasks"</string>
+    <string name="copy_0c184871f658" formatted="false">"Yesterday"</string>
+    <string name="copy_b1d841b978fb" formatted="false">"Tomorrow"</string>
+    <string name="copy_3af10e41b881" formatted="false">"M day"</string>
+    <string name="copy_e4425c70f88c" formatted="false">"M, d, yyyy"</string>
+    <string name="copy_bc1998527e22" formatted="false">"(all day)"</string>
+    <string name="copy_36ea314015fd" formatted="false">"Ending {0}{1} · {2}"</string>
+    <string name="copy_326a19bcba2e" formatted="false">"snooze reminder"</string>
+    <string name="copy_036405eba3a5" formatted="false">"General to-do reminder"</string>
+    <string name="copy_8c54ad12120d" formatted="false">"alarm clock reminder"</string>
+    <string name="copy_996bcf91877b" formatted="false">"Play the alarm ringtone by the app; automatically display a full-screen reminder when permissions allow"</string>
+    <string name="copy_ca5d9106b90c" formatted="false">"To-do due"</string>
+    <string name="copy_d9a51b8ccae3" formatted="false">"View to-do content after unlocking"</string>
+    <string name="copy_ba8ec4237ab5" formatted="false">"To-do due"</string>
+    <string name="copy_876d80cccc0c" formatted="false">"postpone"</string>
+    <string name="copy_879d8543c3f3" formatted="false">"Snooze"</string>
+    <string name="copy_56f252b08c5a" formatted="false">"Close reminder"</string>
+    <string name="copy_306954a70509" formatted="false">"Notification not approved or failed to send"</string>
+    <string name="copy_bd60bff394f6" formatted="false">"The strong reminder service is not started. Please open the application to check the permissions."</string>
+    <string name="copy_f56b5260e13e" formatted="false">"No deadline scheduled"</string>
+    <string name="copy_8ae2c2b57311" formatted="false">"{0} · All day"</string>
+    <string name="copy_c50fa44962c1" formatted="false">" · {0} more reminders"</string>
+    <string name="copy_3278eee86af6" formatted="false">"To-Do · {0}"</string>
+    <string name="copy_48628cf034f0" formatted="false">"The pairing code has been confirmed by both parties and is continuing..."</string>
+    <string name="copy_29c63d1029c3" formatted="false">"This machine has been confirmed, waiting for the other party to confirm the pairing code..."</string>
+    <string name="copy_2686cf4c0b1b" formatted="false">"Please connect to the same Wi-Fi, hotspot, or LAN; guest networks may prohibit device access."</string>
+    <string name="copy_48b768778eac" formatted="false">"Both parties connect after opening this page, and each reception requires confirmation."</string>
+    <string name="copy_b32f226516c8" formatted="false">"Connecting selected device..."</string>
+    <string name="copy_c88e5827c4c6" formatted="false">"This is a local QR code, please scan another device"</string>
+    <string name="copy_d0c9670cf56b" formatted="false">"The device cannot be connected, please check the same LAN, network isolation and whether the pages of both parties remain open."</string>
+    <string name="copy_9b33c60b3d43" formatted="false">"The other party canceled the pairing"</string>
+    <string name="copy_6e27d220b1ba" formatted="false">"The other party has been confirmed. Please check the pairing code and confirm."</string>
+    <string name="copy_134cec519144" formatted="false">"Unpaired"</string>
+    <string name="copy_110925d43d6a" formatted="false">"Select the content to be sent from this machine. Delete records must be checked individually."</string>
+    <string name="copy_09bc25e9a4a9" formatted="false">"Device identity does not match, please pair again"</string>
+    <string name="copy_29ae01efc4a8" formatted="false">"Please upgrade both applications to V1.1.0-beta2 or higher and reconnect."</string>
+    <string name="copy_082d0f2183d4" formatted="false">"The pairing QR code has expired, please scan again"</string>
+    <string name="copy_7bcfcdd23718" formatted="false">"Paired devices also require both parties to confirm the pairing code."</string>
+    <string name="copy_19b445d0e53c" formatted="false">"Please check that the six-digit pairing codes displayed on the two devices are consistent, and then click to confirm."</string>
+    <string name="copy_fce24ff3e43d" formatted="false">"Waiting for the other party to select content..."</string>
+    <string name="copy_a4219b32756d" formatted="false">"Sending to-do and group content..."</string>
+    <string name="copy_5785917abff8" formatted="false">"Receiving other party\'s content..."</string>
+    <string name="copy_4c84ff45df0a" formatted="false">"Receiving to-do and group content..."</string>
+    <string name="copy_c48dee8399cc" formatted="false">"Sending native content…"</string>
+    <string name="copy_133ccfc2891a" formatted="false">"Comparing to-do and grouping..."</string>
+    <string name="copy_2c13aa045aaa" formatted="false">"The other party sent an unselected to-do"</string>
+    <string name="copy_72a00be31a90" formatted="false">"Compare the contents of both parties and decide how to handle the conflict item by item."</string>
+    <string name="copy_8739d0d0f771" formatted="false">"Check the synchronization result and send it to the other party for confirmation."</string>
+    <string name="copy_19bf05c94fdb" formatted="false">"Sync canceled"</string>
+    <string name="copy_a28edd4cd069" formatted="false">"Waiting for the other party to confirm the synchronization preview..."</string>
+    <string name="copy_56f35743eedc" formatted="false">"The other party canceled the synchronization and the to-do has not been written yet."</string>
+    <string name="copy_e260ebab388a" formatted="false">"Waiting for the initiator to resolve the conflict…"</string>
+    <string name="copy_a2e20918cd78" formatted="false">"Synchronization plan verification failed and no data was written."</string>
+    <string name="copy_1ef46c20faf9" formatted="false">"Please check the result after processing by the initiator. Only after confirmation will the attachment be transferred and written to the to-do list."</string>
+    <string name="copy_e14df74d116a" formatted="false">"Synchronization has been canceled and the to-do has not been written yet"</string>
+    <string name="copy_1c36a5d66787" formatted="false">"There are data changes on both sides, please resynchronize."</string>
+    <string name="copy_898c320c3f44" formatted="false">"Checking accessories for this machine..."</string>
+    <string name="copy_035312fe1824" formatted="false">"Verifying and saving attachments..."</string>
+    <string name="copy_c1e85018ace2" formatted="false">"Failed to save attachment"</string>
+    <string name="copy_3930c2bb559e" formatted="false">"Wait for the other party to save and confirm..."</string>
+    <string name="copy_77a9e66de713" formatted="false">"Saving local to-dos and groups..."</string>
+    <string name="copy_207cf3e6eca3" formatted="false">"Waiting for initiator to submit sync..."</string>
+    <string name="copy_537a87a42a84" formatted="false">"This machine has been saved and is waiting for confirmation from the other party..."</string>
+    <string name="copy_35cb9dc5c7e1" formatted="false">"Both parties have been saved and the synchronization results are being verified..."</string>
+    <string name="copy_947e8cc1c442" formatted="false">"Synchronization completed. Reminders that have passed will not be reissued, and future reminders will be arranged according to local permissions."</string>
+    <string name="copy_2cd0f3be8738" formatted="false">"Cancel"</string>
+    <string name="copy_d3fcfe869cdb" formatted="false">"Synchronization interrupted. Final stage:"</string>
+    <string name="copy_d8252ad9f989" formatted="false">"The connection did not end normally, please check the data of both parties."</string>
+    <string name="copy_b2a01d157dbe" formatted="false">"No need to send new attachments"</string>
+    <string name="copy_2cbb375ba543" formatted="false">"Sending attachment..."</string>
+    <string name="copy_8a30203a41d1" formatted="false">"The other party requested an attachment that was not selected"</string>
+    <string name="copy_4d313c0487ea" formatted="false">"The accessories of this machine are missing or damaged, please repair and try again."</string>
+    <string name="copy_d2bb78d0eb84" formatted="false">"No need to receive new attachments"</string>
+    <string name="copy_a7499dcc602b" formatted="false">"Receiving and verifying attachments..."</string>
+    <string name="copy_df9fa037ea7d" formatted="false">"The application has left the foreground and this synchronization has been stopped."</string>
+    <string name="copy_28c6d9ec9cdc" formatted="false">"This synchronization has been cancelled."</string>
+    <string name="copy_c65a2f749015" formatted="false">"It may have been written on one end, please reconnect and check the data on both sides."</string>
+    <string name="copy_c58610600f3a" formatted="false">"Writing to-do and grouping has not started yet."</string>
+    <string name="copy_67eac0480306" formatted="false">"The connection timed out, please confirm that the other party still has the synchronization page open."</string>
+    <string name="copy_2c1efe1e885b" formatted="false">"Encrypted connection verification failed, please check the time of both devices and pair again."</string>
+    <string name="copy_f733f213431d" formatted="false">"LAN access is denied by the system, please check network permissions"</string>
+    <string name="copy_351b02996776" formatted="false">"The synchronization connection is interrupted or data verification fails."</string>
+    <string name="copy_4c063869d75c" formatted="false">". The connection may be interrupted after writing at one end, please reconnect to check the result; do not repeat manual import."</string>
+    <string name="copy_9fcaa19caad6" formatted="false">". No pending data will be written until confirmed."</string>
+    <string name="copy_7491318b83e3" formatted="false">"Please upgrade both applications to V1.1.0-beta2 or higher and scan the QR code again."</string>
+    <string name="copy_72899886740a" formatted="false">"The QR code must point to the LAN device"</string>
+    <string name="copy_bdbe0807a348" formatted="false">"Not the matching QR code of this application"</string>
+    <string name="copy_c41a18d015c8" formatted="false">"Synchronization protocol steps are inconsistent"</string>
+    <string name="copy_3f29b4201af8" formatted="false">"There is too much content this time, please synchronize in batches"</string>
+    <string name="copy_f4612962cbcf" formatted="false">"Synchronization data length is invalid"</string>
+    <string name="copy_2b510aeebd18" formatted="false">"Attachment transfer interrupted, complete file not received"</string>
+    <string name="copy_30153015e80d" formatted="false">"Attachment verification failed and has not yet been written to the to-do list"</string>
+    <string name="copy_c9bb4f676c54" formatted="false">"Sending data timed out, please check the other party\'s connection."</string>
+    <string name="copy_053461ce86d2" formatted="false">"success"</string>
+    <string name="copy_28384d7afd2e" formatted="false">"failed"</string>
+    <string name="copy_f9d19345a067" formatted="false">"interrupt"</string>
+    <string name="copy_b2a9bea70745" formatted="false">"The process exited before the synchronization was completed, and the final result has not been confirmed. Please check the data of both parties."</string>
+    <string name="copy_f28461bb49c8" formatted="false">"Completed"</string>
+    <string name="copy_fb7e71452c04" formatted="false">"The result is unknown"</string>
+    <string name="copy_231fe2204265" formatted="false">"Not executed"</string>
+    <string name="copy_2f9daa828907" formatted="false">"Delete"</string>
+    <string name="copy_0006d696d8e1" formatted="false">"New"</string>
+    <string name="copy_37090f456516" formatted="false">"Modify"</string>
+    <string name="copy_693ffaf442d8" formatted="false">"The last synchronization did not end normally. The confirmed writing will be marked as completed. Please check the data of both parties for the rest."</string>
+    <string name="copy_8923b3572895" formatted="false">"Deleted · {0}"</string>
+    <string name="copy_b90adabf1da5" formatted="false">"Deleted {0} · {1}"</string>
+    <string name="copy_399ee6934772" formatted="false">"Groups"</string>
+    <string name="copy_2456d25d0190" formatted="false">"{0} year working day calendar"</string>
+    <string name="copy_53dcb88604db" formatted="false">"Invalid sync identity"</string>
+    <string name="copy_f0ff899e7cc1" formatted="false">"Synchronization groups must use associated identities"</string>
+    <string name="copy_0a192383fdae" formatted="false">"Attachment description is invalid"</string>
+    <string name="copy_6668f82774a2" formatted="false">"Please resolve all conflicts first"</string>
+    <string name="copy_5fe7c11e7085" formatted="false">"Only one version of the annual calendar can be kept"</string>
+    <string name="copy_da63dd2e83e3" formatted="false">"(Copy {0})"</string>
+    <string name="copy_858722fb4e85" formatted="false">"Unsupported copy"</string>
+    <string name="copy_ce814ccb4537" formatted="false">"The local data has changed during the preview, please resynchronize."</string>
+    <string name="copy_01438a07fcc5" formatted="false">"Group name conflict, please choose a new processing method"</string>
+    <string name="copy_4c8900527d9f" formatted="false">"Missing taxonomic association"</string>
+    <string name="copy_d78171a4c0d4" formatted="false">"Tag association missing"</string>
+    <string name="copy_d2a5f0da30ab" formatted="false">"Missing working day calendar required for recurrence rule"</string>
+    <string name="copy_5905f6d4a94e" formatted="false">"To-do rules are missing"</string>
+    <string name="copy_4d0d348e9dc9" formatted="false">"Attachment not completed transfer"</string>
+    <string name="copy_e23237c9557a" formatted="false">"Traditional Chinese, English and Japanese language options"</string>
+    <string name="copy_37a693925054" formatted="false">"Repair"</string>
+    <string name="copy_26139254df02" formatted="false">"Missing edge refraction on the interactive lens in the home screen\'s four-tab Liquid Glass navigation bar"</string>
+    <string name="copy_b1e8ff839326" formatted="false">"\"To-Do Focus Statistics\" function"</string>
+    <string name="copy_1ef7e9ff591d" formatted="false">"\"Quickly complete to-dos after focusing\" function"</string>
+    <string name="copy_bbf63fe0987b" formatted="false">"\"LAN synchronization history\" function"</string>
+    <string name="copy_e1d83f877f7f" formatted="false">"Optimize"</string>
+    <string name="copy_68f138e4b925" formatted="false">"\"About\" page updated"</string>
+    <string name="copy_3702149ffd9f" formatted="false">"Added liquid glass and frosted glass material themes, which can be switched in settings for Android 13 and above; the material preview uses real components and soft flowing backgrounds."</string>
+    <string name="copy_fe1ffe9a4147" formatted="false">"A new focus Pomodoro timer is added, which supports custom duration, associated to-do, focus title, repeat rounds, full-screen timing, automatic stage switching and focus recording."</string>
+    <string name="copy_087c6501c2fd" formatted="false">"A new to-do completion heat map is added to support viewing the completion status and daily completion items in the past 12 months."</string>
+    <string name="copy_4e9326253261" formatted="false">"A new attachment center is added to uniformly manage file sources, associated to-dos, sharing and exporting, and a 7-day attachment recycle bin."</string>
+    <string name="copy_2625127055e9" formatted="false">"Optimize the bottom bar press follow-up effect, the layout and interactive experience of the focus page and more menus."</string>
+    <string name="copy_b8c7beb3ece8" formatted="false">"Adjust focus Live Updates compact information, display \"focusing\" when focusing, display the corresponding status when taking a break; expand the notification to retain the remaining countdown."</string>
+    <string name="copy_942bbd5bd2f9" formatted="false">"Below Android 13, the \"Material Theme\" entrance is hidden, and the frosted glass theme is fixed, and the solid color compatible appearance is continued."</string>
+    <string name="copy_52d25a9e30ba" formatted="false">"About"</string>
+    <string name="copy_a26425ec0b8e" formatted="false">"Current application icon"</string>
+    <string name="copy_a4556dce71af" formatted="false">"Make every day more organized."</string>
+    <string name="copy_1acda6ce5433" formatted="false">"Pre-Release"</string>
+    <string name="copy_93a48223a516" formatted="false">"Official Version"</string>
+    <string name="copy_7f68ebad19ba" formatted="false">"Check for Updates"</string>
+    <string name="copy_de6811e73d40" formatted="false">"Release Notes"</string>
+    <string name="copy_a55f5981d5c1" formatted="false">"V2.0.0 · Official Version"</string>
+    <string name="copy_cb2bec93a8f8" formatted="false">"Update Settings"</string>
+    <string name="copy_68cd8c0b232a" formatted="false">"Acknowledgments and Open Source License"</string>
+    <string name="copy_f9751e177fcf" formatted="false">"Special Thanks"</string>
+    <string name="copy_75d82736a9cc" formatted="false">"User Rihang737"</string>
+    <string name="copy_11f5f02e9017" formatted="false">"Open Source Projects"</string>
+    <string name="copy_a99474f206d1" formatted="false">"Open Source Components and Licensing"</string>
+    <string name="copy_d758b4d9f1c8" formatted="false">"Rewatch Feature Guide"</string>
+    <string name="copy_7ff74ec6e8da" formatted="false">"To-Do · Organize Every Day with Clear to-Dos and Reminders"</string>
+    <string name="copy_187b02ba7a20" formatted="false">"Data is saved locally"</string>
+    <string name="copy_3fd47edce45b" formatted="false">"Close"</string>
+    <string name="copy_df647b73b990" formatted="false">"Expanded"</string>
+    <string name="copy_ee60469308d3" formatted="false">"Collapsed"</string>
+    <string name="copy_b6050ccef309" formatted="false">"Return to previous page"</string>
+    <string name="copy_4b29ce8e4093" formatted="false">"Cancel edit"</string>
+    <string name="copy_5d5736a4015e" formatted="false">"All attachments"</string>
+    <string name="copy_4d690d9bb398" formatted="false">"All Types"</string>
+    <string name="copy_b35798841847" formatted="false">"Attachment has been exported"</string>
+    <string name="copy_2c87b282d9f2" formatted="false">"Failed to read attachment"</string>
+    <string name="copy_fa48e8938940" formatted="false">"In Use"</string>
+    <string name="copy_74d87a481b5d" formatted="false">"To-do recycle bin"</string>
+    <string name="copy_b2e145d39a89" formatted="false">"Attachment Recycle Bin"</string>
+    <string name="copy_d24c10d37db0" formatted="false">"pictures"</string>
+    <string name="copy_c20f7618d330" formatted="false">"video"</string>
+    <string name="copy_296c632ec857" formatted="false">"Audio"</string>
+    <string name="copy_09e5fa69b799" formatted="false">"Other Files"</string>
+    <string name="copy_2f38d5e75875" formatted="false">"Attachment details"</string>
+    <string name="copy_95d30bca3924" formatted="false">"{0} Items Selected"</string>
+    <string name="copy_6cc77ae8b906" formatted="false">"Attachment Center"</string>
+    <string name="copy_3a5040b68abf" formatted="false">"Select All"</string>
+    <string name="copy_461e085d5ca2" formatted="false">"Select Items"</string>
+    <string name="copy_9f9e191e6581" formatted="false">"The attachment has been cleaned or the association has changed."</string>
+    <string name="copy_8b33fb525348" formatted="false">"Return to Attachment Center"</string>
+    <string name="copy_6a06f79a96b8" formatted="false">"Files and Space"</string>
+    <string name="copy_c1ecd83cab1a" formatted="false">"Storage Used"</string>
+    <string name="copy_dfb5fb063d55" formatted="false">"The same files are merged and displayed, and the space is calculated based on actual file deduplication."</string>
+    <string name="copy_cdd029f1546b" formatted="false">"Search Files, Tasks, or Sources"</string>
+    <string name="copy_9a8457b3dc84" formatted="false">"File Type"</string>
+    <string name="copy_7ec8487372dd" formatted="false">"{0} files"</string>
+    <string name="copy_a0ee79519814" formatted="false">"Dissolved associations are retained for 7 days. It cannot be restored after expiration, and the system allows cleanup during background running; files referenced by other to-dos are still retained."</string>
+    <string name="copy_02bf66a1e360" formatted="false">"Empty the attachment recycle bin"</string>
+    <string name="copy_b8784c8dd563" formatted="false">"Retry"</string>
+    <string name="copy_099b0fedd0eb" formatted="false">"No attachments yet"</string>
+    <string name="copy_28f1c917655d" formatted="false">"No matching attachment"</string>
+    <string name="copy_e9b201c28bf4" formatted="false">"After adding pictures or files to the to-do list, they can be managed here."</string>
+    <string name="copy_e0534b8a4e46" formatted="false">"Restore"</string>
+    <string name="copy_4e01a4d26a03" formatted="false">"Delete Permanently"</string>
+    <string name="copy_ca8bc647daf3" formatted="false">"The attachment association at {0} has been removed and can be restored in the attachment recycle bin"</string>
+    <string name="copy_89df091d4f82" formatted="false">"Permanently delete recycling records for {0} files?"</string>
+    <string name="copy_1df81484f561" formatted="false">"Confirm permanent deletion"</string>
+    <string name="copy_080043406998" formatted="false">"This operation is irreversible. Files still referenced by to-do or repeating rules are retained."</string>
+    <string name="copy_6ceea3a04cd5" formatted="false">"{0} attachment recycling records have been permanently deleted"</string>
+    <string name="copy_2e87081fa2f0" formatted="false">"Attachment association at {0} has been restored; unrecoverable records are still retained, and you can choose other to-dos or export"</string>
+    <string name="copy_a3a3524b8a17" formatted="false">"The original to-do no longer exists, please select another to-do or export the file"</string>
+    <string name="copy_5671014c49df" formatted="false">"This image cannot be previewed. You can export it and use other applications to view it."</string>
+    <string name="copy_1eb05d311508" formatted="false">"Close Preview"</string>
+    <string name="copy_568b673f1157" formatted="false">"Multiple choice attachments"</string>
+    <string name="copy_18d88ff265d2" formatted="false">"File is missing, association can be removed"</string>
+    <string name="copy_4ce6e5627da1" formatted="false">"{0} recycling records · Earliest {1} cleanup"</string>
+    <string name="copy_720412db94e7" formatted="false">"{0} Links"</string>
+    <string name="copy_7b1e6e43e319" formatted="false">" · Includes to-do recycle bin"</string>
+    <string name="copy_a737fd72b016" formatted="false">"selected"</string>
+    <string name="copy_0e0c21de6988" formatted="false">"Not selected"</string>
+    <string name="copy_800e19b42961" formatted="false">"File Information"</string>
+    <string name="copy_84a87cde9320" formatted="false">"Source"</string>
+    <string name="copy_ec33a2bfde0a" formatted="false">"File is missing"</string>
+    <string name="copy_dcf709c5cb33" formatted="false">"Preview/Open"</string>
+    <string name="copy_2f76d2c42024" formatted="false">"Export to Device"</string>
+    <string name="copy_132cfea0ff8a" formatted="false">"Current Association · {0}"</string>
+    <string name="copy_58956d29f098" formatted="false">"There are currently no backlog issues to target; attachments to this rule can be managed separately when the association is deleted."</string>
+    <string name="copy_8d7e6f6d4c11" formatted="false">"Removed Links"</string>
+    <string name="copy_4be67edb92f8" formatted="false">"Deleted on {0} · {1} Expires"</string>
+    <string name="copy_712d68c2afcf" formatted="false">"There are also {0} related places, which will be processed together during recovery."</string>
+    <string name="copy_5d35eb4c35a8" formatted="false">"Restore Attachment Association"</string>
+    <string name="copy_5c8e8291b376" formatted="false">"Delete Trash Records Permanently"</string>
+    <string name="copy_eb0b3329ebf0" formatted="false">"Remove Attachment Association"</string>
+    <string name="copy_16f334f19f3a" formatted="false">"Select the affected to-do or recurring rule. After deletion, you can restore it in the attachment recycle bin and keep it for 7 days. Unchecked associations remain unchanged."</string>
+    <string name="copy_f4d4bae588c4" formatted="false">"Deselect all"</string>
+    <string name="copy_316526557574" formatted="false">"Select all associations (including to-do recycle bin)"</string>
+    <string name="copy_40313f17db2a" formatted="false">"Remove {0} Links"</string>
+    <string name="copy_149081054dc2" formatted="false">"By default, the original association is restored and the original status of the to-do is retained. When the original to-do has been permanently deleted, you can select another to-do; you can also return to the detailed export file."</string>
+    <string name="copy_0d7ee0ee3182" formatted="false">"Restore original association instead"</string>
+    <string name="copy_9eae0434418b" formatted="false">"Select another to-do"</string>
+    <string name="copy_3ee3017b28bc" formatted="false">"Search Target to-Do"</string>
+    <string name="copy_32279927bbc3" formatted="false">"This time there are {0} files; files that are missing or have exceeded the retention period cannot be restored."</string>
+    <string name="copy_51e44d56ec90" formatted="false">"Confirm Restore"</string>
+    <string name="copy_21cc62dcf662" formatted="false">"M day HH:mm"</string>
+    <string name="copy_81c233a996df" formatted="false">"Repeat Rules"</string>
+    <string name="copy_97139f9a0d64" formatted="false">"subsequent repeat rules"</string>
+    <string name="copy_4fbb4458eb2a" formatted="false">"Exit multiple selection"</string>
+    <string name="copy_724dc0cc1f9a" formatted="false">"Long press to select multiple options · Click to switch selections"</string>
+    <string name="copy_a2a0d29b1b2b" formatted="false">"Loading full filter results…"</string>
+    <string name="copy_c92179b74af6" formatted="false">"Unpin"</string>
+    <string name="copy_173f88d28ebf" formatted="false">"pin to top"</string>
+    <string name="copy_94efe277bf8a" formatted="false">"Mark complete"</string>
+    <string name="copy_96f8e7620317" formatted="false">"Confirm batch deletion"</string>
+    <string name="copy_089708aaace2" formatted="false">"Delete {0} Items?"</string>
+    <string name="copy_82eb2d3ba27c" formatted="false">"and {0} more"</string>
+    <string name="copy_2bf09f2a0d13" formatted="false">"After deletion, it will be moved to the recycle bin and retained for 7 days; only the selected period will be processed, and subsequent duplicates will continue to be retained."</string>
+    <string name="copy_a3ea3c17b401" formatted="false">"Confirm deletion"</string>
+    <string name="copy_4fd4f40094d4" formatted="false">"Deleting…"</string>
+    <string name="copy_a6926595ce6b" formatted="false">"Undelete"</string>
+    <string name="copy_df234fcf7ea6" formatted="false">" · {0} arrangements"</string>
+    <string name="copy_4fc53f5be9c8" formatted="false">"There is no arrangement for this day yet"</string>
+    <string name="copy_8c15c13d8f08" formatted="false">"Leave some time for yourself and arrange new to-do items"</string>
+    <string name="copy_e5a3b673ed3a" formatted="false">"Add Task for This Day"</string>
+    <string name="copy_2ff932bc6373" formatted="false">"All day events"</string>
+    <string name="copy_033f07147757" formatted="false">"Timing matters"</string>
+    <string name="copy_d1ca633d7826" formatted="false">"Complete {0}"</string>
+    <string name="copy_ca978ba3b1f7" formatted="false">"Reopen {0}"</string>
+    <string name="copy_6ebab715a828" formatted="false">"Spans Multiple Days"</string>
+    <string name="copy_558db8d9fad2" formatted="false">"Alarm Reminder"</string>
+    <string name="copy_eb0c326b60ae" formatted="false">"Suspended"</string>
+    <string name="copy_13c68d134847" formatted="false">"Overdue"</string>
+    <string name="copy_3ffb92d505ae" formatted="false">"{0}/{1} Subtasks"</string>
+    <string name="copy_370fa0acd79f" formatted="false">"Repeat to-do"</string>
+    <string name="copy_0b97c851e4a7" formatted="false">"All Day"</string>
+    <string name="copy_d218c99ef8a3" formatted="false">"{0}month{1}day — {2}month{3}day"</string>
+    <string name="copy_074183017116" formatted="false">"Swipe left or right to view the entire week · Click on an item to view details"</string>
+    <string name="copy_5c553ec3f6db" formatted="false">"Week"</string>
+    <string name="copy_ca0b0bcdbd53" formatted="false">"{0}"</string>
+    <string name="copy_2d2b3316b4b0" formatted="false">"Previous{0}"</string>
+    <string name="copy_67a63885c72c" formatted="false">"Next{0}"</string>
+    <string name="copy_12bd3e7d2bee" formatted="false">"Work"</string>
+    <string name="copy_158000d7736c" formatted="false">"Off"</string>
+    <string name="copy_cc0c25cb29e0" formatted="false">"M, d, yyyy EEEE"</string>
+    <string name="copy_5d67e3542da1" formatted="false">", {0} items to be done"</string>
+    <string name="copy_ccbc7c4b44f3" formatted="false">"Work on alternate days"</string>
+    <string name="copy_956e218d61f6" formatted="false">"statutory leave"</string>
+    <string name="copy_70d0c1b33626" formatted="false">"Date"</string>
+    <string name="copy_c098e854e60b" formatted="false">"Not confirmed"</string>
+    <string name="copy_709b90ebf308" formatted="false">"weekend"</string>
+    <string name="copy_57b9bda5931b" formatted="false">"All day · {0} items to do"</string>
+    <string name="copy_c4f4f7d3b344" formatted="false">"+{0} Items"</string>
+    <string name="copy_482c1f602357" formatted="false">"overlapping arrangement"</string>
+    <string name="copy_1066f1fdd6d0" formatted="false">" · {0} items to do"</string>
+    <string name="copy_60e7cc7a73ce" formatted="false">"{0} items to do"</string>
+    <string name="copy_b680986b3d88" formatted="false">"{0} Items Completed"</string>
+    <string name="copy_2e41743f7531" formatted="false">"Active {0} days"</string>
+    <string name="copy_51a75f4634df" formatted="false">"one"</string>
+    <string name="copy_a4c3313deb18" formatted="false">"three"</string>
+    <string name="copy_c9b87f516a38" formatted="false">"five"</string>
+    <string name="copy_7bb5de20f656" formatted="false">"{0}month"</string>
+    <string name="copy_0d8d24951747" formatted="false">"Complete the heat map. A total of {0} items have been completed in the past 12 months. Use the date buttons below to select a date."</string>
+    <string name="copy_aeda05015daf" formatted="false">"{0} selected, {1} items completed"</string>
+    <string name="copy_f8b47cee72cd" formatted="false">"Colors from light to dark indicate: 0 items, 1 item, 2 to 3 items, 4 to 7 items, 8 items and above"</string>
+    <string name="copy_62f99c9a0c50" formatted="false">"less"</string>
+    <string name="copy_1940119f0571" formatted="false">"Much"</string>
+    <string name="copy_8b0f9494ec48" formatted="false">"the day before"</string>
+    <string name="copy_af19ac0d4d33" formatted="false">"the day after"</string>
+    <string name="copy_8422c4258492" formatted="false">"Go for a walk after get off work"</string>
+    <string name="copy_4e50faa62a4e" formatted="false">"Read a few pages of your favorite book"</string>
+    <string name="copy_12502c5616ef" formatted="false">"Set aside some time for yourself every day."</string>
+    <string name="copy_3e4ccd99921d" formatted="false">"The demo interface is not ready yet, please replay this step."</string>
+    <string name="copy_698d7282876d" formatted="false">"Click the colored glass button in the lower right corner to start a new to-do."</string>
+    <string name="copy_a5c28d4dd63d" formatted="false">"Fill in the title and succinctly write down what you want to do."</string>
+    <string name="copy_da740494c9a6" formatted="false">"Set a due date and time. Example: 18:00 tomorrow."</string>
+    <string name="copy_80a3e829ef86" formatted="false">"Expand the reminder time and set a reminder 10 minutes before expiration."</string>
+    <string name="copy_5862b5773ff2" formatted="false">"Click the check mark in the upper right corner to save. During actual use, the reminder permission will be enabled on demand."</string>
+    <string name="copy_b5dbff3f7252" formatted="false">"After saving, the to-do will appear in the list."</string>
+    <string name="copy_d40d3476155e" formatted="false">"Click on the card to view the full content."</string>
+    <string name="copy_4beaf4a26aa5" formatted="false">"You can view the title, category and priority in the details."</string>
+    <string name="copy_be3d53fbd209" formatted="false">"Check the deadlines and reminder points in the Time and Reminders section."</string>
+    <string name="copy_7fac6fc1c0c6" formatted="false">"After viewing, click Return to return to the original list position."</string>
+    <string name="copy_cb4eebe8e9aa" formatted="false">"Slide to the right until one-third of the width of the card appears, and raise your hand when \"Release Done\" appears."</string>
+    <string name="copy_a0edc3952f91" formatted="false">"After completion, a \"Completed\" prompt will appear and a revocation entry will be provided."</string>
+    <string name="copy_cb3d2c60b377" formatted="false">"If you mark completion by accident, click \"Undo\" promptly."</string>
+    <string name="copy_c152ddc834df" formatted="false">"The to-do has been restored and can continue to be processed. In actual use, the undo prompt will only be retained briefly."</string>
+    <string name="copy_ed36e95686ae" formatted="false">"Failed to save completion status, please click \"I understand\" again."</string>
+    <string name="copy_e0398ce835bc" formatted="false">"Create your to-do list"</string>
+    <string name="copy_e5b0411f582c" formatted="false">"Schedule time and reminders"</string>
+    <string name="copy_df97afe9af08" formatted="false">"View to-do details"</string>
+    <string name="copy_d09a29e2175f" formatted="false">"Swipe right to complete"</string>
+    <string name="copy_50218e5125f5" formatted="false">"Undo and Redo"</string>
+    <string name="copy_857c5cb59926" formatted="false">"The demonstration is not complete, please replay this step."</string>
+    <string name="copy_f012174f9e88" formatted="false">"Function guidance · {0} / {1}"</string>
+    <string name="copy_60cb0a3c8b08" formatted="false">"Exit boot temporarily"</string>
+    <string name="copy_056b3b4ed2c0" formatted="false">"Preparing for presentation…"</string>
+    <string name="copy_714691efed22" formatted="false">"Sample demonstration, it will not modify your to-do list or trigger reminders"</string>
+    <string name="copy_47c160e1b3d0" formatted="false">"Replay This Step"</string>
+    <string name="copy_6bdb4435095e" formatted="false">"Saving…"</string>
+    <string name="copy_ea66d23efe6c" formatted="false">"I understand"</string>
+    <string name="copy_acfc4e74a650" formatted="false">"Next step"</string>
+    <string name="copy_71951628d19c" formatted="false">"Please read this demonstration first"</string>
+    <string name="copy_a00f295cfbb0" formatted="false">"Calendar"</string>
+    <string name="copy_c6cfa48fb251" formatted="false">"Please enter a valid integer: Concentration 1–180 minutes, Short Rest 1–60 minutes, Long Rest 1–120 minutes, Interval 1–12 rounds, Total 1–99 rounds"</string>
+    <string name="copy_ce45430cb069" formatted="false">"Unable to start, please try again"</string>
+    <string name="copy_e8e80749cf13" formatted="false">"This group has ended early"</string>
+    <string name="copy_0d5f7c94ee97" formatted="false">"Timing completed"</string>
+    <string name="copy_cf96318bafa7" formatted="false">"{0} has been suspended"</string>
+    <string name="copy_eac8b86d36d2" formatted="false">"{0} in progress"</string>
+    <string name="copy_f3b95e600fa7" formatted="false">"Your focus progress has been saved"</string>
+    <string name="copy_2907227ddee0" formatted="false">"Completed {0}{1} rounds · {2}"</string>
+    <string name="copy_91554852cd23" formatted="false">"Return to Timer"</string>
+    <string name="copy_d06bc6efdd8c" formatted="false">"View results"</string>
+    <string name="copy_5ff681188c65" formatted="false">"Continue timing after leaving full screen, and the stage will automatically connect when it ends."</string>
+    <string name="copy_627cdafbe31b" formatted="false">"Once you review the results and click Done, you can configure a new set of focus."</string>
+    <string name="copy_7718477cf6e3" formatted="false">"Focus Rhythm"</string>
+    <string name="copy_d9f8ba6b642a" formatted="false">"A period of concentration, a timely rest"</string>
+    <string name="copy_9c01acb1a4db" formatted="false">"Focus Duration (min)"</string>
+    <string name="copy_07e8258655d9" formatted="false">"Short Break (min)"</string>
+    <string name="copy_7cbf9db608c6" formatted="false">"Long Break (min)"</string>
+    <string name="copy_4e06a2807b69" formatted="false">"Focus / min"</string>
+    <string name="copy_1b2a5fb9c6a7" formatted="false">"Short Break / min"</string>
+    <string name="copy_cd03eae1f6d0" formatted="false">"Long Break / min"</string>
+    <string name="copy_9690bd524cf0" formatted="false">"Long Break Every (Rounds)"</string>
+    <string name="copy_359eb10d89b6" formatted="false">"Total Focus Rounds"</string>
+    <string name="copy_63091d69cc3b" formatted="false">"This group {0} minutes of focus · Automatic transition of stages"</string>
+    <string name="copy_9e39792b590d" formatted="false">"Set the duration and number of rounds to arrange this focus"</string>
+    <string name="copy_6d3085a847a2" formatted="false">"This arrangement"</string>
+    <string name="copy_44d14c89dfa2" formatted="false">"Give this period of time a clear goal"</string>
+    <string name="copy_a53a718ab120" formatted="false">"Focus Title (Optional)"</string>
+    <string name="copy_7af0b9a8f42c" formatted="false">"Leave blank to use associated to-do title"</string>
+    <string name="copy_082b8bcc948b" formatted="false">"Linked Task (Optional)"</string>
+    <string name="copy_1ff382d3f8d4" formatted="false">"You can focus independently even if you are not connected"</string>
+    <string name="copy_a47ec80e50f3" formatted="false">"Starting…"</string>
+    <string name="copy_70a19605ec9d" formatted="false">"Confirm and start focusing"</string>
+    <string name="copy_56c5c6a09619" formatted="false">"Ends after the last round of concentration · The number of rounds can be adjusted during the timing"</string>
+    <string name="copy_7584afeca802" formatted="false">"Background reminder not ready: {0}"</string>
+    <string name="copy_4d3b1ad8c04d" formatted="false">"Pomodoro notification category is closed"</string>
+    <string name="copy_4bee8b571272" formatted="false">"Accurate reminder is not enabled and stage switching may be delayed."</string>
+    <string name="copy_4c5087e43fd9" formatted="false">"Check Reminder Permissions"</string>
+    <string name="copy_e113c7d13e87" formatted="false">"Operation failed, please try again"</string>
+    <string name="copy_b7e691a59567" formatted="false">"Results of this group"</string>
+    <string name="copy_cbcc82c19ef8" formatted="false">"rest for a while"</string>
+    <string name="copy_b91579f283ac" formatted="false">"Focus Session"</string>
+    <string name="copy_d878efe56016" formatted="false">"Return to focus page"</string>
+    <string name="copy_c414434c0ab6" formatted="false">"Adjust the number of repeat rounds"</string>
+    <string name="copy_a861a8c555a7" formatted="false">"Related to-do · {0}"</string>
+    <string name="copy_ca8a6a0de0f1" formatted="false">"Previous version timing · Keep current stage"</string>
+    <string name="copy_ff9ec1ec1210" formatted="false">"This round is over and the entire group of focus is completed"</string>
+    <string name="copy_f42a61962cbb" formatted="false">"Next · {0} {1} minutes"</string>
+    <string name="copy_fecf44fadea1" formatted="false">"Adjust Rounds"</string>
+    <string name="copy_b33cc0563cad" formatted="false">"End this group"</string>
+    <string name="copy_ea240da68564" formatted="false">"After this stage, check the results and configure a new group."</string>
+    <string name="copy_f15f689c6b97" formatted="false">"Relax and continue when you\'re ready"</string>
+    <string name="copy_b727644635cb" formatted="false">"Focus on the present moment, and we’ll talk about the rest later."</string>
+    <string name="copy_eabe37386f2b" formatted="false">"Give your attention a break"</string>
+    <string name="copy_9304b63105bd" formatted="false">"Ended early"</string>
+    <string name="copy_2d545b3943c7" formatted="false">"This stage has ended"</string>
+    <string name="copy_74e3003f580d" formatted="false">"actual concentration time"</string>
+    <string name="copy_e2b9574e1885" formatted="false">"Completed rounds"</string>
+    <string name="copy_a44c044b707c" formatted="false">"The record is saved and unfinished concentration phases do not count towards completed rounds."</string>
+    <string name="copy_c8777ca2b1e8" formatted="false">"The focus record is saved and the completion status of the associated to-do remains unchanged."</string>
+    <string name="copy_3d72ff2ec580" formatted="false">"End this group focus?"</string>
+    <string name="copy_7b57eb54b5cd" formatted="false">"The current unfinished focus is saved as an interruption for its actual duration; completed turns are retained. Rest and pause times do not count."</string>
+    <string name="copy_28bed534e816" formatted="false">"Confirm to end this group"</string>
+    <string name="copy_6a7f18c685f6" formatted="false">"Continue Timer"</string>
+    <string name="copy_de0cd5a7bc8d" formatted="false">"{0} minutes {1} seconds remaining"</string>
+    <string name="copy_4372b8b632cd" formatted="false">"Focus Today"</string>
+    <string name="copy_3db2deb72e77" formatted="false">"Complete rounds"</string>
+    <string name="copy_ddcf4a8bcfbb" formatted="false">"Only the time invested is recorded, excluding pauses and breaks."</string>
+    <string name="copy_3b4dd0d8e122" formatted="false">"Focus History"</string>
+    <string name="copy_3eb2f2845265" formatted="false">"Start with the first paragraph of focus"</string>
+    <string name="copy_cfbe2d0d7c52" formatted="false">"Every investment is worth recording"</string>
+    <string name="copy_51a031040375" formatted="false">"View More Records"</string>
+    <string name="copy_5c823925111f" formatted="false">"{0} hours {1} minutes"</string>
+    <string name="copy_ecc44a4e55b9" formatted="false">"End this group early?"</string>
+    <string name="copy_927ec5862893" formatted="false">"{0} rounds completed, total number of rounds will be changed to {1} rounds. The group will end immediately after confirmation, and the current unfinished concentration will be saved as an interruption based on the actual duration."</string>
+    <string name="copy_4bbaa8686dbf" formatted="false">"Confirm early end"</string>
+    <string name="copy_3160fc9159f0" formatted="false">"Back to Edit"</string>
+    <string name="copy_0ba087b831d6" formatted="false">"Completed {0} rounds. Adjusting the total number of rounds does not reset the current stage and remaining time."</string>
+    <string name="copy_848af5c37432" formatted="false">"Total number of rounds this time (1–99)"</string>
+    <string name="copy_9269c986253c" formatted="false">"Please enter an integer from 1–99"</string>
+    <string name="copy_63c73c4730f4" formatted="false">"Application"</string>
+    <string name="copy_6f0251e273e1" formatted="false">"Linked Task"</string>
+    <string name="copy_2ff27c4cd719" formatted="false">"Search Unfinished to-Do"</string>
+    <string name="copy_faac5559c726" formatted="false">"Focus without a Task"</string>
+    <string name="copy_2c9b44700e40" formatted="false">"No outstanding to-dos found."</string>
+    <string name="copy_af90a08fec8e" formatted="false">"Load More"</string>
+    <string name="copy_69bc6fd84762" formatted="false">"Round {0} · "</string>
+    <string name="copy_1d0fd5f9336d" formatted="false">"Tags"</string>
+    <string name="copy_515559957fd3" formatted="false">"Category"</string>
+    <string name="copy_24e74914b271" formatted="false">"{0} {1}"</string>
+    <string name="copy_823537118321" formatted="false">"Edit {0}"</string>
+    <string name="copy_c208d87c0687" formatted="false">"Delete group {0}"</string>
+    <string name="copy_010f9c39b1c1" formatted="false">"Add labels to your to-dos to make them easier to find."</string>
+    <string name="copy_0432f176fb07" formatted="false">"Establish categories and organize arrangements for different scenes."</string>
+    <string name="copy_040692852ad5" formatted="false">"New Tag"</string>
+    <string name="copy_3d49d9fcb6d1" formatted="false">"New Group"</string>
+    <string name="copy_0c3b4cf7aa25" formatted="false">"Operation failed"</string>
+    <string name="copy_4c2d848272bb" formatted="false">"New{0}"</string>
+    <string name="copy_ada049ccb659" formatted="false">"Edit{0}"</string>
+    <string name="copy_d44e9b3d3b31" formatted="false">"Name"</string>
+    <string name="copy_a3030bf8f16d" formatted="false">"Save"</string>
+    <string name="copy_64c3878b7399" formatted="false">"Delete \"{0}\"?"</string>
+    <string name="copy_2fe195aa8da5" formatted="false">"Remove this label and existing to-do items will remain."</string>
+    <string name="copy_f404ea134c8f" formatted="false">"To-dos in the group will be moved to Uncategorized, and reminders and history will be retained."</string>
+    <string name="copy_da9054ac44be" formatted="false">"App Language"</string>
+    <string name="copy_1d891b115a71" formatted="false">"Changes take effect immediately. Focus timers and LAN sync keep running."</string>
+    <string name="copy_45b4c1eb2456" formatted="false">"Unsupported system languages fall back to Simplified Chinese."</string>
+    <string name="copy_741100b0f2ac" formatted="false">"The transfer phase has ended."</string>
+    <string name="copy_b39374c12be7" formatted="false">"Scan the pending pairing QR code of another device"</string>
+    <string name="copy_0f2215296960" formatted="false">"Camera permission has not been granted. Please enable camera permission and scan the QR code, or select a paired device to connect."</string>
+    <string name="copy_ec4895a77c70" formatted="false">"Cancel This Synchronization?"</string>
+    <string name="copy_cd34dde11a50" formatted="false">"Cancel the current connection. If you have already started saving, please reconnect and check the results of both parties."</string>
+    <string name="copy_5034ddc8102c" formatted="false">"Cancel Sync"</string>
+    <string name="copy_fd4adea33813" formatted="false">"Continue Syncing"</string>
+    <string name="copy_6ecb847eb4fe" formatted="false">"Sync History"</string>
+    <string name="copy_58d0399c5d1a" formatted="false">"Local sync results for the last 90 days"</string>
+    <string name="copy_962d327a5ae0" formatted="false">"LAN Sync"</string>
+    <string name="copy_de32e20193ad" formatted="false">"Got It"</string>
+    <string name="copy_07e55ef4b291" formatted="false">"LAN Access"</string>
+    <string name="copy_7fbd2b418aaf" formatted="false">"Only the devices of your choice are discovered and connected on this page, the data is not uploaded to the cloud."</string>
+    <string name="copy_8dc5f2ab0603" formatted="false">"Allow Local Network Access"</string>
+    <string name="copy_ae5f0898ac61" formatted="false">"Open System Permission Settings"</string>
+    <string name="copy_1722b54d9ca8" formatted="false">"Sync Mode"</string>
+    <string name="copy_3ca7f17512ba" formatted="false">"Current Action"</string>
+    <string name="copy_3bd92a9264c0" formatted="false">"Two-way sync"</string>
+    <string name="copy_5c4d828d44ee" formatted="false">"Send only"</string>
+    <string name="copy_b431a37597fc" formatted="false">"Scan Code to Connect"</string>
+    <string name="copy_d479643417d6" formatted="false">"Scan the other party\'s QR code"</string>
+    <string name="copy_37a8f8e7708a" formatted="false">"Have another device scan this pairing QR code"</string>
+    <string name="copy_2b5b736ca4c9" formatted="false">"After scanning the code, both parties check the pairing code and click to confirm. The QR code is only valid during the current page opening."</string>
+    <string name="copy_e44a5ab7d1c2" formatted="false">"Sync Preview"</string>
+    <string name="copy_e735cb1dad78" formatted="false">"Local Changes"</string>
+    <string name="copy_112bf21428f3" formatted="false">"{0} items; the other party changed {1} items"</string>
+    <string name="copy_cc60a0e60c69" formatted="false">"Checking Delete will move the corresponding to-do of the other party to the Recycle Bin; deleting by category will only move it to Uncategorized. Repeating rules will continue to generate future periods after synchronization."</string>
+    <string name="copy_8a94c4a1cdbd" formatted="false">"local machine"</string>
+    <string name="copy_ddfdac569e37" formatted="false">"the other party"</string>
+    <string name="copy_6f251056da49" formatted="false">"Continue Showing ({0} Items Left)"</string>
+    <string name="copy_3b798708cf42" formatted="false">"The local reminder is not ready: {0}. Data can still be synced."</string>
+    <string name="copy_e9b3388b4271" formatted="false">"Send a preview for the other party to confirm"</string>
+    <string name="copy_75a2b10e3776" formatted="false">"Confirm receipt and sync"</string>
+    <string name="copy_94aa7c80250b" formatted="false">"{0} KB transferred"</string>
+    <string name="copy_51d17c539aa8" formatted="false">"Cancel This Sync"</string>
+    <string name="copy_678b02618ee7" formatted="false">"Synchronization completed"</string>
+    <string name="copy_328257927000" formatted="false">"Sync not completed"</string>
+    <string name="copy_4816b5feb170" formatted="false">"Return to Device List"</string>
+    <string name="copy_218bc702b98d" formatted="false">"Repeat and reminder rules"</string>
+    <string name="copy_eb0b4e37fd12" formatted="false">"working day calendar"</string>
+    <string name="copy_bf60d69a96ff" formatted="false">"Confirm Pairing Code"</string>
+    <string name="copy_e1c88d9cf8e3" formatted="false">"Pairing code:"</string>
+    <string name="copy_c27909700be7" formatted="false">"Please check that the pairing codes on both devices are consistent. Both parties must click Confirm to continue."</string>
+    <string name="copy_fdb94f18c2f0" formatted="false">"Confirmed, waiting for the other party"</string>
+    <string name="copy_3687f953cfe8" formatted="false">"Cancel Connection"</string>
+    <string name="copy_d56a511f498f" formatted="false">"Confirmed"</string>
+    <string name="copy_e5d2184f2fed" formatted="false">"Waiting for confirmation"</string>
+    <string name="copy_0ed3af1e1341" formatted="false">"Remove Paired Device?"</string>
+    <string name="copy_6db162c3ccea" formatted="false">"The pairing with {0} will be removed. To-dos and groups will not be deleted, and pairing needs to be reconfirmed when connecting again."</string>
+    <string name="copy_e961c3f3e875" formatted="false">"Remove device"</string>
+    <string name="copy_ed269d5a696c" formatted="false">"Paired Devices"</string>
+    <string name="copy_aed4c551c494" formatted="false">"There are no paired devices yet. After scanning the code and confirming the pairing code, the device will be automatically remembered."</string>
+    <string name="copy_17b2589028e1" formatted="false">"Not found · Please ask the other party to open the synchronization page"</string>
+    <string name="copy_6043b97c2ec8" formatted="false">"Connectable"</string>
+    <string name="copy_a5574109f020" formatted="false">"Connect"</string>
+    <string name="copy_c55be61cc229" formatted="false">"Delete device {0}"</string>
+    <string name="copy_53f886c7bfa9" formatted="false">"Choose What to Sync"</string>
+    <string name="copy_b3879f16b046" formatted="false">"Send to {0}"</string>
+    <string name="copy_d2d3649ee59c" formatted="false">"Select the content to be sent from this machine"</string>
+    <string name="copy_2fe7c38d04ca" formatted="false">"Selecting a group will also select the to-dos in the group; deleting records requires a separate check."</string>
+    <string name="copy_a809b09d9825" formatted="false">"Search to-Dos, Group or Delete Records"</string>
+    <string name="copy_880bc6e9bdd1" formatted="false">"Select All"</string>
+    <string name="copy_5288519d856d" formatted="false">"Clear Selection"</string>
+    <string name="copy_5e415ae2bb86" formatted="false">"To-do list"</string>
+    <string name="copy_f2cf9101bb2d" formatted="false">"delete record"</string>
+    <string name="copy_9b585259057d" formatted="false">"Only the checked deletion operations will be synchronized; the other party\'s to-do list will be moved to the recycle bin."</string>
+    <string name="copy_772768f534e3" formatted="false">"{0} items to do · Also select content within the group"</string>
+    <string name="copy_480da2989ca1" formatted="false">"Deletion operation requires separate confirmation"</string>
+    <string name="copy_425c38816419" formatted="false">"If there is no content to send, you can leave it empty to receive content from the other party."</string>
+    <string name="copy_44837fd15466" formatted="false">"No matching content, please adjust the search keywords."</string>
+    <string name="copy_5e38f9d8d8d8" formatted="false">"Confirm Selection"</string>
+    <string name="copy_1a65ac5b8fc1" formatted="false">"Resolve Conflicts"</string>
+    <string name="copy_e7bf34973e8b" formatted="false">"{0} Conflicts · {1} Resolved"</string>
+    <string name="copy_308754957840" formatted="false">"Keep this machine"</string>
+    <string name="copy_be3f3de24ac5" formatted="false">"Adopt each other"</string>
+    <string name="copy_9fba03c981e1" formatted="false">"keep two copies"</string>
+    <string name="copy_9e09420bc999" formatted="false">"Resolution"</string>
+    <string name="copy_04fbe1f84206" formatted="false">"To be selected"</string>
+    <string name="copy_138ce70f22f4" formatted="false">"Apply to Similar Conflicts"</string>
+    <string name="copy_2b82c95569e5" formatted="false">"Continue to Show Conflicts ({0} Items Remain)"</string>
+    <string name="copy_5cb7a5d5a791" formatted="false">"View Sync Preview"</string>
+    <string name="copy_167e2e484cae" formatted="false">"{0} · Full Remarks"</string>
+    <string name="copy_077a6d37719a" formatted="false">"Deleted"</string>
+    <string name="copy_daede9881787" formatted="false">"Notes"</string>
+    <string name="copy_b87fe71e1cd2" formatted="false">"Read Full Note"</string>
+    <string name="copy_c3405f8c7d9d" formatted="false">"Title"</string>
+    <string name="copy_6320b4a8722a" formatted="false">"Status"</string>
+    <string name="copy_4d2eb3e4598a" formatted="false">"Grouping type"</string>
+    <string name="copy_8445d1bad03f" formatted="false">"No remarks"</string>
+    <string name="copy_e87ec60c449c" formatted="false">"Category removed"</string>
+    <string name="copy_4e61f10b5997" formatted="false">"Label removed"</string>
+    <string name="copy_c25b85ec7166" formatted="false">"no label"</string>
+    <string name="copy_fb37c61898d5" formatted="false">"Deadline"</string>
+    <string name="copy_8f5e2b1dc48e" formatted="false">"no date"</string>
+    <string name="copy_d2bb025a2e51" formatted="false">"Start"</string>
+    <string name="copy_b5d72c5c00f2" formatted="false">"time zone"</string>
+    <string name="copy_484d55613910" formatted="false">"None"</string>
+    <string name="copy_aa9e366f68d3" formatted="false">"Low"</string>
+    <string name="copy_a567bdaa1136" formatted="false">"Medium"</string>
+    <string name="copy_b1c27820fec2" formatted="false">"High"</string>
+    <string name="copy_8f29b3132ccf" formatted="false">"reminder"</string>
+    <string name="copy_9545ff3ccb46" formatted="false">"Standard Notification"</string>
+    <string name="copy_98b552661af4" formatted="false">"Reminder Time"</string>
+    <string name="copy_9b3232aca0f3" formatted="false">"{0} {1} minutes"</string>
+    <string name="copy_8cfad3d3aca5" formatted="false">"Before starting"</string>
+    <string name="copy_ffbb05f871cb" formatted="false">"before deadline"</string>
+    <string name="copy_fc7a98a68bf6" formatted="false">"No reminder"</string>
+    <string name="copy_e297fae4731f" formatted="false">"All-Day Reminder Time"</string>
+    <string name="copy_54b068e1aaa9" formatted="false">"reminder interval"</string>
+    <string name="copy_0b2e7b3846fc" formatted="false">"{0} · Interval {1}"</string>
+    <string name="copy_9e2edeb71949" formatted="false">" · Day of the week {0}"</string>
+    <string name="copy_9b48f3fde9ae" formatted="false">" · A total of {0} times"</string>
+    <string name="copy_3ae5435c44b4" formatted="false">" · As of {0}"</string>
+    <string name="copy_19dce44e562a" formatted="false">" · End of month"</string>
+    <string name="copy_71fcef1826a7" formatted="false">" · Week {0}/week {1}"</string>
+    <string name="copy_188bc79127e8" formatted="false">"Checklist"</string>
+    <string name="copy_41d52e3839fb" formatted="false">"No list"</string>
+    <string name="copy_dab990264bb3" formatted="false">"No accessories"</string>
+    <string name="copy_4406da63c583" formatted="false">"Completion Status"</string>
+    <string name="copy_6707de42c29d" formatted="false">"Pending"</string>
+    <string name="copy_71e95b289aad" formatted="false">"Skipped"</string>
+    <string name="copy_f50276449943" formatted="false">"End Time"</string>
+    <string name="copy_fb47db5e65ff" formatted="false">"Pinned"</string>
+    <string name="copy_46609b4aa1ff" formatted="false">"Not pinned"</string>
+    <string name="copy_4a59bd0d7fd9" formatted="false">"Snooze reminder"</string>
+    <string name="copy_53b3c040d3bd" formatted="false">"not paused"</string>
+    <string name="copy_1d9f701743a9" formatted="false">"Not postponed"</string>
+    <string name="copy_21576c3eb322" formatted="false">"future repeat"</string>
+    <string name="copy_ca4d973c0b00" formatted="false">"stop"</string>
+    <string name="copy_72db5c129fd3" formatted="false">"Effective scope"</string>
+    <string name="copy_d4a60e3f7c78" formatted="false">"calendar version"</string>
+    <string name="copy_69e84c1e259b" formatted="false">"Vacation date"</string>
+    <string name="copy_ebdc3594be5c" formatted="false">"Does Not Repeat"</string>
+    <string name="copy_fd7b67c923cd" formatted="false">"daily"</string>
+    <string name="copy_92845d3b531d" formatted="false">"Weekly"</string>
+    <string name="copy_68b21af949de" formatted="false">"Monthly"</string>
+    <string name="copy_3fd8936ffb47" formatted="false">"Yearly"</string>
+    <string name="copy_fa3094617d23" formatted="false">"Official Workdays"</string>
+    <string name="copy_3055a035f0eb" formatted="false">"update"</string>
+    <string name="copy_01679253dade" formatted="false">"Synchronizing"</string>
+    <string name="copy_0cceeead9097" formatted="false">"Connect and confirm"</string>
+    <string name="copy_531e4bdee604" formatted="false">"No limit to start"</string>
+    <string name="copy_2dffb30ff752" formatted="false">"No end limit"</string>
+    <string name="copy_5825a3a7afdd" formatted="false">"This synchronization has been canceled"</string>
+    <string name="copy_2d88d503d0ff" formatted="false">"Sending"</string>
+    <string name="copy_5f8b6cd3635a" formatted="false">"Receiving"</string>
+    <string name="copy_570d60206779" formatted="false">"Saving"</string>
+    <string name="copy_c412380d930b" formatted="false">"Wait for confirmation from the other party"</string>
+    <string name="copy_322bbee21e17" formatted="false">"Verifying"</string>
+    <string name="copy_555c343c0c7a" formatted="false">"LAN synchronization transmission"</string>
+    <string name="copy_b978abc53572" formatted="false">"Both parties have completed"</string>
+    <string name="copy_db6343cfca18" formatted="false">"Need to check"</string>
+    <string name="copy_d79b1d0e5c61" formatted="false">"ended"</string>
+    <string name="copy_be648fe46b68" formatted="false">"Foreground synchronization"</string>
+    <string name="copy_6497b82f90fa" formatted="false">"Cancel sync confirmation"</string>
+    <string name="copy_0a041f457ef7" formatted="false">"Cancellation ends the current connection. If you have already started saving, please reconnect and check the data of both parties."</string>
+    <string name="copy_25af2a9ae8dd" formatted="false">"Both parties have confirmed the completion"</string>
+    <string name="copy_fc0c09b77b9c" formatted="false">"Data flows outward"</string>
+    <string name="copy_2c18e9ff8177" formatted="false">"Data is being imported"</string>
+    <string name="copy_06f9657bc10f" formatted="false">"Write local data"</string>
+    <string name="copy_36f88f904273" formatted="false">"Check sync status"</string>
+    <string name="copy_8a3b38322eac" formatted="false">"This transfer phase has ended, showing next step"</string>
+    <string name="copy_eac0c609a506" formatted="false">"Progress of attachments in this direction"</string>
+    <string name="copy_30b7a5d7edaa" formatted="false">"current stage"</string>
+    <string name="copy_694b71bc8013" formatted="false">"Processing"</string>
+    <string name="copy_19c129d4d31e" formatted="false">"The transfer operation has ended."</string>
+    <string name="copy_aa01e2b2f69a" formatted="false">"Content is being received, quantity will be confirmed after verification."</string>
+    <string name="copy_8701879b4877" formatted="false">"Please keep both apps open in the foreground. This version does not provide background continuous synchronization."</string>
+    <string name="copy_c8110901222b" formatted="false">"Actual Changes"</string>
+    <string name="copy_52bc75cb7a62" formatted="false">"Send·Other application"</string>
+    <string name="copy_c2f394ed2f0e" formatted="false">"Receive · Native App"</string>
+    <string name="copy_ab5879530aef" formatted="false">"Attachments: {0} have been sent ({1}), {2} have been received and verified ({3})"</string>
+    <string name="copy_1fa6970b768f" formatted="false">"Attachments that already exist and have consistent verification will not be transmitted again."</string>
+    <string name="copy_6062a8af951b" formatted="false">"Group association adjustments are not repeatedly included in pending updates."</string>
+    <string name="copy_2c1d5a1a69b4" formatted="false">"This machine: {0} · The other party: {1}"</string>
+    <string name="copy_1bd91a7d0c53" formatted="false">"saved"</string>
+    <string name="copy_28a690c46b2a" formatted="false">"Unconfirmed save"</string>
+    <string name="copy_2ab713bb0da8" formatted="false">"Confirmed to save"</string>
+    <string name="copy_d939fa27ceb0" formatted="false">"Current Phase"</string>
+    <string name="copy_c31107a0de41" formatted="false">"To-do {0} · Group {1} · Attachment {2}"</string>
+    <string name="copy_40c38bf59992" formatted="false">"To-do: Add {0} · Update {1} · Delete {2}"</string>
+    <string name="copy_1c8ed6194b6c" formatted="false">"Grouping: Add {0} · Update {1} · Delete {2}"</string>
+    <string name="copy_f482cb6fc793" formatted="false">"Send to"</string>
+    <string name="copy_9b6a4a82e39d" formatted="false">"from"</string>
+    <string name="copy_de1d5dd076fb" formatted="false">"with"</string>
+    <string name="copy_b8d2388abbcc" formatted="false">"Selected device"</string>
+    <string name="copy_c9a2c66ad6c5" formatted="false">" sync"</string>
+    <string name="copy_c96905bc77d7" formatted="false">"App Icon"</string>
+    <string name="copy_02c8d40594ec" formatted="false">"Currently using {0} · {1}"</string>
+    <string name="copy_0545f5b1d42c" formatted="false">"In Use"</string>
+    <string name="copy_fadea6378d74" formatted="false">"Default scheme"</string>
+    <string name="copy_f4dfe64726ba" formatted="false">"Click to switch"</string>
+    <string name="copy_b1c9c1d036e2" formatted="false">"Liquid Glass"</string>
+    <string name="copy_0e6375836e2c" formatted="false">"Frosted Glass"</string>
+    <string name="copy_1c056a57a552" formatted="false">"Current device uses solid color appearance"</string>
+    <string name="copy_cb529369bddb" formatted="false">"Choose a material theme"</string>
+    <string name="copy_09aee47599d6" formatted="false">"Android 13 and below are fixed to use solid color backgrounds and retain interactive animations; the two glass themes require Android 13 and above."</string>
+    <string name="copy_837ca079c19c" formatted="false">"The current device is a low-memory device and Liquid Glass has been downgraded to solid colors to maintain smoothness; the selected theme will still be saved."</string>
+    <string name="copy_da3f532c913e" formatted="false">"Two sets of identical examples, experiencing different light sensations. Clicking or dragging the preview only demonstrates the effect, clicking \"Use this material\" will apply and remember it."</string>
+    <string name="copy_0f046a9f3c48" formatted="false">"Clear refraction·elastic lens"</string>
+    <string name="copy_a6b1faf06ace" formatted="false">"Soft blur · classic light feel"</string>
+    <string name="copy_525d013e08d2" formatted="false">"Current material"</string>
+    <string name="copy_b075fa094c91" formatted="false">"This system is not currently supported"</string>
+    <string name="copy_d9e7fea3bef0" formatted="false">"Use this material"</string>
+    <string name="copy_016ba1ac82ff" formatted="false">"Sample data · Click or drag the bottom bar to experience"</string>
+    <string name="copy_3a48de5d8357" formatted="false">"Read intently for 30 minutes"</string>
+    <string name="copy_159bca8337d4" formatted="false">"Leave some time for what you are doing"</string>
+    <string name="copy_ce9b12499c47" formatted="false">"read"</string>
+    <string name="copy_71ad0260a247" formatted="false">"Preview selected: {0}"</string>
+    <string name="copy_5c55a67935af" formatted="false">"All"</string>
+    <string name="copy_d6ce4307d1a2" formatted="false">"This is the actual to-do card, the preview will not open the real to-do"</string>
+    <string name="copy_204f9529c0e2" formatted="false">"The example is complete · Swipe right again to reopen"</string>
+    <string name="copy_b25326bb3c59" formatted="false">"Sample has been reopened"</string>
+    <string name="copy_6d0207179dc5" formatted="false">"Preview new button"</string>
+    <string name="copy_a94fd310711b" formatted="false">"New button effect preview, real to-do will not be created"</string>
+    <string name="copy_b91e92919150" formatted="false">"open my"</string>
+    <string name="copy_7f1d9dd04cd1" formatted="false">"My Overview"</string>
+    <string name="copy_e319124a36c7" formatted="false">"Statistics and common functions"</string>
+    <string name="copy_a000f0396cc3" formatted="false">"To-do tool"</string>
+    <string name="copy_96a5252eb680" formatted="false">"Filter and Sort"</string>
+    <string name="copy_d3860ff78b74" formatted="false">"Return to to-do"</string>
+    <string name="copy_6941fb405a30" formatted="false">"complete history"</string>
+    <string name="copy_0493da6ad41f" formatted="false">"Management and settings"</string>
+    <string name="copy_52531a025dbe" formatted="false">"Manage categories and tags"</string>
+    <string name="copy_df3d58c7d84b" formatted="false">"Settings"</string>
+    <string name="copy_05592c1d1058" formatted="false">"Local Data Overview"</string>
+    <string name="copy_1bad83c67d4f" formatted="false">"Total Completed"</string>
+    <string name="copy_8f085ae128f3" formatted="false">"Statistics cover all to-do items, excluding the recycle bin; cumulative completions refer to currently retained completed items."</string>
+    <string name="copy_700043e4a5c9" formatted="false">"Completion Heatmap"</string>
+    <string name="copy_699d0941f8b8" formatted="false">"Last 12 months · Based on actual completion date"</string>
+    <string name="copy_d75254d8f344" formatted="false">"Loading completion records..."</string>
+    <string name="copy_1d3db3b58aef" formatted="false">"Completed {0} Items Today"</string>
+    <string name="copy_49f270c694d7" formatted="false">"The record has not yet been completed for the day."</string>
+    <string name="copy_5e622d3161aa" formatted="false">"Loading today’s to-dos…"</string>
+    <string name="copy_db7625a723ea" formatted="false">"View More ({0} Items Shown)"</string>
+    <string name="copy_88c4627019bc" formatted="false">"Quick Access"</string>
+    <string name="copy_51eb37aad48a" formatted="false">"Backup/Restore"</string>
+    <string name="copy_63121332e047" formatted="false">"Save or restore complete local data"</string>
+    <string name="copy_6beda481d19d" formatted="false">"Backup and Restore"</string>
+    <string name="copy_ba35dc23b245" formatted="false">"Trash"</string>
+    <string name="copy_b3d4c868ee63" formatted="false">"Recover deleted items · Keep for 7 days"</string>
+    <string name="copy_b1c3619b41a7" formatted="false">"Reminder Check"</string>
+    <string name="copy_04b4316c5048" formatted="false">"Check permissions and test reminders"</string>
+    <string name="copy_6f901d023fa9" formatted="false">"Appearance, reminders and data management"</string>
+    <string name="copy_f876d2f64813" formatted="false">"Reminder and Backup Status"</string>
+    <string name="copy_e4c43faf5e50" formatted="false">"Standard Reminder"</string>
+    <string name="copy_ab27f80d046f" formatted="false">"Ready"</string>
+    <string name="copy_ffcf372a457f" formatted="false">"Needs Attention"</string>
+    <string name="copy_5f6ae689f837" formatted="false">"Last Successful Backup"</string>
+    <string name="copy_9ef5f33e93c8" formatted="false">"No backup record yet"</string>
+    <string name="copy_b8160bc62732" formatted="false">"M, d, yyyy HH:mm"</string>
+    <string name="copy_d51fb61f526a" formatted="false">"As of this release, successfully exported backups are logged; cancellation or failure does not update the log."</string>
+    <string name="copy_724e384c3cdf" formatted="false">"{0} {1} items"</string>
+    <string name="copy_49ccde43a154" formatted="false">"item"</string>
+    <string name="copy_c800045ff21c" formatted="false">"Completed {2} items on {0}month{1}"</string>
+    <string name="copy_a2e417f6433e" formatted="false">"{0} month {1} day · {2} items"</string>
+    <string name="copy_351cbe0862c6" formatted="false">"Recycle bin is empty"</string>
+    <string name="copy_644d03a36904" formatted="false">"To-dos deleted from this version will remain here for 7 days"</string>
+    <string name="copy_345fcbfd7446" formatted="false">"Restore Task"</string>
+    <string name="copy_58601cf0c9cc" formatted="false">"Choose Task"</string>
+    <string name="copy_bd5a99662df5" formatted="false">"The original to-do has been pinned to the top"</string>
+    <string name="copy_ff16a21fbbaa" formatted="false">"Select: {0}"</string>
+    <string name="copy_57333299161d" formatted="false">"Deleted at "</string>
+    <string name="copy_7ea98484a6a0" formatted="false">"Deleted Task"</string>
+    <string name="copy_aef5ae126f7f" formatted="false">"Delete Information"</string>
+    <string name="copy_b0d53c3b5c4c" formatted="false">"Delete Time"</string>
+    <string name="copy_febfb3b1ccf1" formatted="false">"Automatic Cleanup Time"</string>
+    <string name="copy_b97bf3bf8319" formatted="false">"Restore retains the original status, grouping and pinned information; past reminders will not be reissued."</string>
+    <string name="copy_acc4d9751520" formatted="false">"Original Schedule"</string>
+    <string name="copy_8b6ff498515b" formatted="false">"Time"</string>
+    <string name="copy_3c5b356351cc" formatted="false">"{0} {1} to {2} {3}"</string>
+    <string name="copy_f0b19fcb3a58" formatted="false">"Click to view"</string>
+    <string name="copy_7928290ee89e" formatted="false">"Permanently Delete {0} Items to Do?"</string>
+    <string name="copy_184ce909c9b5" formatted="false">"It cannot be restored from the Recycle Bin after deletion. Only the items confirmed this time will be processed, and other to-do and subsequent repetitions will not be affected."</string>
+    <string name="copy_4b6ded8a7f18" formatted="false">"Notification"</string>
+    <string name="copy_8dc1da489126" formatted="false">"Allow to-do reminders"</string>
+    <string name="copy_0216db1fe820" formatted="false">"To-dos can be saved; when you need notification, you can click on the upper entrance to open it in the system settings."</string>
+    <string name="copy_36e27aa0b206" formatted="false">"Accurate reminder"</string>
+    <string name="copy_1c9b7d7bc24d" formatted="false">"This system does not require separate application for accurate reminder permissions"</string>
+    <string name="copy_5f5553d41cd6" formatted="false">"Trigger according to the set time; it may be delayed when not turned on"</string>
+    <string name="copy_f9de4023dfd4" formatted="false">"Strong reminder notification classification"</string>
+    <string name="copy_00350066d1b9" formatted="false">"General reminder notification categories"</string>
+    <string name="copy_405f3a14e974" formatted="false">"Allow this notification category to display and pop up"</string>
+    <string name="copy_efd863f12f76" formatted="false">"Check whether the notification category is closed"</string>
+    <string name="copy_22e826e9b679" formatted="false">"Full screen reminder"</string>
+    <string name="copy_3abfac565bf5" formatted="false">"Allow the system to display full-screen reminders"</string>
+    <string name="copy_25f5124eff60" formatted="false">"Controlled by notification and system display policies, no independent authorization switch"</string>
+    <string name="copy_822e976484e3" formatted="false">"Display on top of other apps"</string>
+    <string name="copy_40a49fd7beaf" formatted="false">"Request a strong reminder page to be displayed while using other apps"</string>
+    <string name="copy_b8fdd9b135bc" formatted="false">"Alarm volume"</string>
+    <string name="copy_61dd9376e956" formatted="false">"Current volume {0}; app does not automatically increase volume"</string>
+    <string name="copy_72b21b0c9bd0" formatted="false">"Battery optimization"</string>
+    <string name="copy_c22b7fe03c77" formatted="false">"Optional: Check background power saving restrictions, manufacturer settings still need to be confirmed separately"</string>
+    <string name="copy_3d70ed7a2897" formatted="false">"{0} · Background Settings"</string>
+    <string name="copy_740eb2e6fc9e" formatted="false">"The menus may be different for different models, system versions and regions, please search by keyword. The following entry opens the system page, where you can check the corresponding settings."</string>
+    <string name="copy_ae31ac00b0cc" formatted="false">"Open App Details"</string>
+    <string name="copy_ea891ab8a3e4" formatted="false">"Open Battery Settings"</string>
+    <string name="copy_e29254a22bf4" formatted="false">"Open System Settings Search"</string>
+    <string name="copy_b1070658013a" formatted="false">"Manual Device Check"</string>
+    <string name="copy_0d09314d7f0b" formatted="false">"I Checked This Device\'s Background Settings"</string>
+    <string name="copy_a8b0bd9c65f7" formatted="false">"To be confirmed"</string>
+    <string name="copy_a28206c7279d" formatted="false">"Manual confirmation has been recorded. It is recommended to run the reminder test again."</string>
+    <string name="copy_5dcd87093d9d" formatted="false">"Pending manual confirmation, it does not mean that the application can detect the manufacturer\'s switch."</string>
+    <string name="copy_82cecb8ea893" formatted="false">"It needs to be reconfirmed after changing the machine to restore the backup or changing the system version. Forced stops, shutdowns, and manufacturer power saving restrictions will still affect reminders."</string>
+    <string name="copy_354c7c77dd85" formatted="false">"Set Strong Reminders"</string>
+    <string name="copy_2e94f66f2cf7" formatted="false">"Set a to-Do Reminder"</string>
+    <string name="copy_219190773115" formatted="false">"Apply for permissions based on usage scenarios. You can save the to-do first and add settings later; the app will indicate if the reminder capability is not ready."</string>
+    <string name="copy_a9d6ebf06a86" formatted="false">"Keep saving to-do"</string>
+    <string name="copy_fd4b9e3b6c68" formatted="false">"Continue Editing"</string>
+    <string name="copy_16b38790d59b" formatted="false">"Back to Edit"</string>
+    <string name="copy_4c9befbd0f3c" formatted="false">"Strong reminder not ready"</string>
+    <string name="copy_13d034779e40" formatted="false">"Reminder not ready"</string>
+    <string name="copy_c8c7053feafa" formatted="false">"Search titles and notes"</string>
+    <string name="copy_7bf03ba61d4c" formatted="false">"Search has been expanded"</string>
+    <string name="copy_da90e7e7120f" formatted="false">"Search is opening"</string>
+    <string name="copy_717b57bec909" formatted="false">"Search is retracting"</string>
+    <string name="copy_074e4aa46df6" formatted="false">"Search has been closed"</string>
+    <string name="copy_ab008ef18dac" formatted="false">"Close search"</string>
+    <string name="copy_786e97a37aca" formatted="false">"Search to-do"</string>
+    <string name="copy_ad45789de631" formatted="false">"Backup exported"</string>
+    <string name="copy_a9573b29dadd" formatted="false">Interface Style</string>
+    <string name="copy_86a63f23a076" formatted="false">"Appearance"</string>
+    <string name="copy_ce47fc9667cd" formatted="false">"Switched to {0} · {1}"</string>
+    <string name="copy_788db1cfec2a" formatted="false">"Topic"</string>
+    <string name="copy_8b91a131263f" formatted="false">"Display Mode"</string>
+    <string name="copy_aa0819dfc4d8" formatted="false">"Light"</string>
+    <string name="copy_a6b75d068032" formatted="false">"Dark"</string>
+    <string name="copy_d21ab44086db" formatted="false">"Text and Color"</string>
+    <string name="copy_f71561b5af0a" formatted="false">"Font Size"</string>
+    <string name="copy_23e2319252f6" formatted="false">"Follow device system settings"</string>
+    <string name="copy_0f132a452ea8" formatted="false">"Theme Color"</string>
+    <string name="copy_9bc4605998d4" formatted="false">"ice blue"</string>
+    <string name="copy_32d346909dba" formatted="false">"Reminder Defaults"</string>
+    <string name="copy_282b5f5eca7a" formatted="false">"Live Due Reminders"</string>
+    <string name="copy_7abff2a74fc0" formatted="false">"Reminder Method"</string>
+    <string name="copy_4ab6588f5746" formatted="false">"Use Alarm Reminders by Default"</string>
+    <string name="copy_f90b63d8c88f" formatted="false">"Alarm Reminder Vibration"</string>
+    <string name="copy_20714d950588" formatted="false">"Time and Snooze"</string>
+    <string name="copy_ea47f501fdbb" formatted="false">"Last Snooze Duration (min)"</string>
+    <string name="copy_473400815c0f" formatted="false">"Sound"</string>
+    <string name="copy_0271339c0331" formatted="false">"Choose Alarm Sound"</string>
+    <string name="copy_65e8e0a61be2" formatted="false">"Live Updates Permission"</string>
+    <string name="copy_070b3e3715ca" formatted="false">"System Live Updates"</string>
+    <string name="copy_ca571030f6a4" formatted="false">"Use normal notifications"</string>
+    <string name="copy_a3121d439e6f" formatted="false">"approved"</string>
+    <string name="copy_762328d14b7d" formatted="false">"not approved"</string>
+    <string name="copy_29351c1dcf2c" formatted="false">"Reminder Permissions"</string>
+    <string name="copy_ce1c8653e4d8" formatted="false">"Do Not Disturb Rule"</string>
+    <string name="copy_8eb4191ed24b" formatted="false">"Do not disturb settings access"</string>
+    <string name="copy_11260e96eb12" formatted="false">"Test Standard Reminder"</string>
+    <string name="copy_ef752074e1bf" formatted="false">"Common reminder test"</string>
+    <string name="copy_b245d4d879a0" formatted="false">"Created a normal reminder test after 15 seconds, which can be used to switch apps or lock screen verification"</string>
+    <string name="copy_ffea721cf189" formatted="false">"The general reminder test has been saved; please enable the notification and general reminder notification categories first, and then test again."</string>
+    <string name="copy_bcd280bf1d3c" formatted="false">"Create a generic reminder test"</string>
+    <string name="copy_16eed9cf7c52" formatted="false">"The notification is not ready yet, please check the notification permissions above first."</string>
+    <string name="copy_4de382d9c5c8" formatted="false">"Scheduling check: {0}"</string>
+    <string name="copy_23dfaf74a96d" formatted="false">"Test Alarm Reminder"</string>
+    <string name="copy_b8590fd35081" formatted="false">"Full screen strong reminder test"</string>
+    <string name="copy_e1f7901420e0" formatted="false">"Created a strong reminder test after 15 seconds to switch to other apps or lock screen verification"</string>
+    <string name="copy_543ce519267b" formatted="false">"Create a strong reminder test"</string>
+    <string name="copy_8ca26763031f" formatted="false">"Device Background Settings"</string>
+    <string name="copy_1c9b201f3f4b" formatted="false">"Xiaomi background settings"</string>
+    <string name="copy_3fcdff867739" formatted="false">"Categories and Tags"</string>
+    <string name="copy_9857a25aebce" formatted="false">"Workday Calendar"</string>
+    <string name="copy_6a810fc71450" formatted="false">"Imported Years"</string>
+    <string name="copy_e233cfb5eb07" formatted="false">"There is no annual calendar, please import it and use legal working days to repeat."</string>
+    <string name="copy_783acfb2167c" formatted="false">"Import Yearly Calendar"</string>
+    <string name="copy_b856e9ba4508" formatted="false">"Import Yearly JSON Calendar"</string>
+    <string name="copy_e9d3dd690a4e" formatted="false">"Export Backup"</string>
+    <string name="copy_d83dd6782107" formatted="false">"Todo-{0}.todopack"</string>
+    <string name="copy_9c282c544089" formatted="false">"Export Full Backup"</string>
+    <string name="copy_1ae486278078" formatted="false">"Restore Backup"</string>
+    <string name="copy_cd684a792b52" formatted="false">"Select and Check Backup"</string>
+    <string name="copy_b1dcf25a251f" formatted="false">"Fully local storage"</string>
+    <string name="copy_5f76b2bf82dd" formatted="false">"Version"</string>
+    <string name="copy_384e7fbc5a65" formatted="false">"Confirm Restore Backup"</string>
+    <string name="copy_54d61733b995" formatted="false">"Check passed: {0} task rules, {1} pending, {2} attachments.\nRestoring will replace current data; past reminders will not ring."</string>
+    <string name="copy_8e712ccb0f0f" formatted="false">"Backup restored"</string>
+    <string name="copy_cbcdd6bd765d" formatted="false">"Replace and Restore"</string>
+    <string name="copy_ee8fb554585f" formatted="false">"Import {0} Year Calendar"</string>
+    <string name="copy_2340c70beeb6" formatted="false">"{0}\n{1} days of vacation and {2} days of off work.\nSource: {3}\nPlease confirm that the document content complies with the official arrangements for that year."</string>
+    <string name="copy_afc5a944d129" formatted="false">"Will cancel {0} automatic working days that have not yet expired; completed, overdue, ringing, and individually modified items will be retained."</string>
+    <string name="copy_4e0da9d8693d" formatted="false">"There are {0} more periods"</string>
+    <string name="copy_210b9d46f5d9" formatted="false">"Annual calendar imported"</string>
+    <string name="copy_4a8d6841b402" formatted="false">"Confirm Import"</string>
+    <string name="copy_8a4ef3e48e4e" formatted="false">"Enabled"</string>
+    <string name="copy_d4cf4dc9f15b" formatted="false">"Experience"</string>
+    <string name="copy_2fb02b8320be" formatted="false">"Reminders and Background"</string>
+    <string name="copy_725d596d035b" formatted="false">"Organization and Data"</string>
+    <string name="copy_31d713a6f810" formatted="false">"App Information"</string>
+    <string name="copy_cb62ebd689ee" formatted="false">"Current"</string>
+    <string name="copy_90bb34c2f1de" formatted="false">"Collapse panel"</string>
+    <string name="copy_41457ebc161b" formatted="false">"Expand panel"</string>
+    <string name="copy_2353806e2538" formatted="false">"Synchronous recording"</string>
+    <string name="copy_1ef3de06b32e" formatted="false">"Clear"</string>
+    <string name="copy_33bbe7534899" formatted="false">"Records are only saved locally for the last 90 days; actual results between the two parties may differ. Deleting history does not affect synchronized data."</string>
+    <string name="copy_004381383055" formatted="false">"No Sync History Yet"</string>
+    <string name="copy_f59ef25d802d" formatted="false">"After synchronization is started, the actual results of this machine are saved here."</string>
+    <string name="copy_f68d42b59abc" formatted="false">"View Change Details"</string>
+    <string name="copy_6a9906c79f26" formatted="false">"Start Time"</string>
+    <string name="copy_1121471a0ff4" formatted="false">"Direction"</string>
+    <string name="copy_0b895c66fe66" formatted="false">"Saved on This Device"</string>
+    <string name="copy_a181777d3247" formatted="false">"The result is unknown, please check"</string>
+    <string name="copy_11afe61319d1" formatted="false">"Saved on the Other Device"</string>
+    <string name="copy_e323b43b113e" formatted="false">"Attachment Transfer"</string>
+    <string name="copy_105eae2208d9" formatted="false">"Send {0} ({1} KB) · Check and receive {2} ({3} KB)"</string>
+    <string name="copy_3d91b21c178c" formatted="false">"The sent bytes are data that have been sent by the local machine and do not mean that the other party has saved them; the received bytes may contain unverified parts."</string>
+    <string name="copy_95a5af50e177" formatted="false">"This history has been cleared."</string>
+    <string name="copy_4752ef4eec50" formatted="false">"Clear Sync History?"</string>
+    <string name="copy_9dfecb48bf1e" formatted="false">"Delete This History?"</string>
+    <string name="copy_5fc300b0fe54" formatted="false">"Only the history records and change details of the local machine are deleted, and synchronized to-dos, groups, and attachments are not affected. This action cannot be undone."</string>
+    <string name="copy_09e7b98edc4d" formatted="false">"Cleanup failed"</string>
+    <string name="copy_3f41ea1bcab2" formatted="false">"Change Details"</string>
+    <string name="copy_f291e2bf7b68" formatted="false">"Send {0} {1} items · Receive {2} {3} items"</string>
+    <string name="copy_d8e6c5f8b5e4" formatted="false">"A writable change plan has not been generated, or there are no to-do and group changes this time."</string>
+    <string name="copy_8081bc26ea60" formatted="false">"The following are the effective changes in the plan. The status of each item is subject to the confirmation results written by both parties."</string>
+    <string name="copy_0274e1cf0f3e" formatted="false">"Continue Loading ({0} / {1})"</string>
+    <string name="copy_cd4bf97f70f3" formatted="false">"M, d, yyyy HH:mm:ss"</string>
+    <string name="copy_e648b9f7e3f4" formatted="false">"Only send to the other party"</string>
+    <string name="copy_12df5bd7557f" formatted="false">"Receive sent by the other party"</string>
+    <string name="copy_dce212bd5ca0" formatted="false">"Send locally"</string>
+    <string name="copy_6302ae57b5af" formatted="false">"Local reception"</string>
+    <string name="copy_051836569928" formatted="false">"Edit"</string>
+    <string name="copy_42e4cd33e559" formatted="false">"To be completed · Follow-up reminders have been paused"</string>
+    <string name="copy_7f750504c5ba" formatted="false">"Pending"</string>
+    <string name="copy_f5b4fbac2d41" formatted="false">"{0} on {1}"</string>
+    <string name="copy_fc50a99caae0" formatted="false">"skip"</string>
+    <string name="copy_2c5e4be9d3bd" formatted="false">"Time and Reminders"</string>
+    <string name="copy_dcd8f5c6b669" formatted="false">"Start to expiry"</string>
+    <string name="copy_9ca4b75d0326" formatted="false">"Expiration time"</string>
+    <string name="copy_3731a95d170f" formatted="false">"Follow-up reminders for this issue have been stopped and can be resumed below."</string>
+    <string name="copy_4629b76e023a" formatted="false">"Subtasks"</string>
+    <string name="copy_ea946bf50828" formatted="false">"{0} / {1} Completed"</string>
+    <string name="copy_9d9382cf8476" formatted="false">"Reminder Actions"</string>
+    <string name="copy_2cdb11bd5dbc" formatted="false">"Snooze this reminder"</string>
+    <string name="copy_6293c129733d" formatted="false">"Keep to-do and follow-up reminders"</string>
+    <string name="copy_e1f960d2638d" formatted="false">"Restore follow-up reminders for this issue"</string>
+    <string name="copy_56b2b6ee8791" formatted="false">"Subsequent repetitions continue"</string>
+    <string name="copy_9d366d53c345" formatted="false">"Delete Task"</string>
+    <string name="copy_574ec7517de1" formatted="false">"Processing…"</string>
+    <string name="copy_9f24062367f0" formatted="false">"reopen"</string>
+    <string name="copy_562662d770fa" formatted="false">"{0} KB · Click to open"</string>
+    <string name="copy_90b42904a41d" formatted="false">"{0} min"</string>
+    <string name="copy_a18e901a0115" formatted="false">"Custom minutes (up to 10080)"</string>
+    <string name="copy_819f43fd5e77" formatted="false">"or specify date and time"</string>
+    <string name="copy_aee0a303a4ca" formatted="false">"Please select a time within the next 7 days"</string>
+    <string name="copy_f05ba07e356b" formatted="false">"Postpone to specified time"</string>
+    <string name="copy_db50888f3992" formatted="false">"Choose Snooze Duration"</string>
+    <string name="copy_1f29b74ad60c" formatted="false">"Expiration"</string>
+    <string name="copy_b5d8bd5ae20b" formatted="false">"reminder"</string>
+    <string name="copy_7dcf78142cb0" formatted="false">"{0} minutes ago"</string>
+    <string name="copy_4ad395c5e5b8" formatted="false">"Failed to add attachment"</string>
+    <string name="copy_8d71b5a996b5" formatted="false">"To-do saved; {0}: {1}"</string>
+    <string name="copy_6309a3bb5ba4" formatted="false">"Save failed"</string>
+    <string name="copy_6cb1f607afcb" formatted="false">"New Task"</string>
+    <string name="copy_2c279284f7d1" formatted="false">"Edit to-do"</string>
+    <string name="copy_7a688306423b" formatted="false">"content"</string>
+    <string name="copy_184ca9518614" formatted="false">"Enter to-do title"</string>
+    <string name="copy_4c5ce16c86a0" formatted="false">"Additional notes…"</string>
+    <string name="copy_895e92a5ce74" formatted="false">"Time Type"</string>
+    <string name="copy_6ac8b7718121" formatted="false">"Date and Time"</string>
+    <string name="copy_7c3873c69792" formatted="false">"Start and End Times"</string>
+    <string name="copy_f2d789476659" formatted="false">"No Deadline"</string>
+    <string name="copy_959467e6294a" formatted="false">"To-do date"</string>
+    <string name="copy_ef0859bc1b40" formatted="false">"Reminder and Repeat"</string>
+    <string name="copy_b7b1cfe47a69" formatted="false">"{0} reminder points"</string>
+    <string name="copy_fc66757c4858" formatted="false">"Multiple reminder points can be set; fill in the advance time in minutes"</string>
+    <string name="copy_2fe2f650cef5" formatted="false">"Delete this reminder"</string>
+    <string name="copy_7fcbcf170e10" formatted="false">"Relative To"</string>
+    <string name="copy_c5353e52db53" formatted="false">"Minutes Ahead of Time"</string>
+    <string name="copy_7a8a11ead507" formatted="false">"Add"</string>
+    <string name="copy_b43da524b034" formatted="false">"Independent reminder time"</string>
+    <string name="copy_ed78f126763f" formatted="false">"Add independent reminder"</string>
+    <string name="copy_609cf2fdf6ff" formatted="false">"Repeat"</string>
+    <string name="copy_eea1694c235b" formatted="false">"Daily"</string>
+    <string name="copy_5e91ccab7d26" formatted="false">"interval({0})"</string>
+    <string name="copy_62ef900a8f5d" formatted="false">"Year"</string>
+    <string name="copy_49da61ceeea2" formatted="false">"day"</string>
+    <string name="copy_9cdb2082936f" formatted="false">"Month Rule"</string>
+    <string name="copy_5580a2a50c90" formatted="false">"Same Day or Month End"</string>
+    <string name="copy_9de7e7f4357a" formatted="false">"Last Day of Month"</string>
+    <string name="copy_5415c9dd46f8" formatted="false">"Week of Month"</string>
+    <string name="copy_9249ca6c2aab" formatted="false">"Order"</string>
+    <string name="copy_09fb114b459d" formatted="false">"1st"</string>
+    <string name="copy_934def9c8c58" formatted="false">"2nd"</string>
+    <string name="copy_6384eb2ea8d4" formatted="false">"3rd"</string>
+    <string name="copy_8cbf731905f9" formatted="false">"4th"</string>
+    <string name="copy_13dfaa709740" formatted="false">"the last one"</string>
+    <string name="copy_64dff664710e" formatted="false">"No. {0}"</string>
+    <string name="copy_c398134d7d1f" formatted="false">"Weekday"</string>
+    <string name="copy_c430f4c12eaa" formatted="false">"Monday"</string>
+    <string name="copy_d1378a68e620" formatted="false">"Tuesday"</string>
+    <string name="copy_2961168962be" formatted="false">"wednesday"</string>
+    <string name="copy_e9d3b01a5a00" formatted="false">"Thursday"</string>
+    <string name="copy_572388f3b096" formatted="false">"Friday"</string>
+    <string name="copy_f9aa11dbb15c" formatted="false">"Saturday"</string>
+    <string name="copy_ee239f394329" formatted="false">"Sunday"</string>
+    <string name="copy_0738fed8d4d9" formatted="false">"Total number of occurrences (0 means no limit)"</string>
+    <string name="copy_a12fddd39c4c" formatted="false">"End Date: {0}"</string>
+    <string name="copy_f203d577d142" formatted="false">"No limit"</string>
+    <string name="copy_bce2377283c2" formatted="false">"Clear"</string>
+    <string name="copy_539fbf15d34d" formatted="false">"Recent occurrence: {0}"</string>
+    <string name="copy_8f659d2b2637" formatted="false">"The working day schedule for {0} year has not been confirmed, and the generation will be suspended."</string>
+    <string name="copy_ff0934736802" formatted="false">"Organize"</string>
+    <string name="copy_2f5f1d6fbfb0" formatted="false">"None"</string>
+    <string name="copy_6202bbfd455f" formatted="false">"No Category"</string>
+    <string name="copy_34544a92724c" formatted="false">"Tags (Comma Separated)"</string>
+    <string name="copy_ce85dd8c8ffc" formatted="false">"Collapse more options"</string>
+    <string name="copy_c611656faf0c" formatted="false">"More options"</string>
+    <string name="copy_62dad5cb90e7" formatted="false">"Subtasks, attachments, overdue processing"</string>
+    <string name="copy_487c4971e94d" formatted="false">"Remove subtask"</string>
+    <string name="copy_0a1bfdb2cf6f" formatted="false">"New Subtask"</string>
+    <string name="copy_7ee8b2d0ae7a" formatted="false">"Remove attachment"</string>
+    <string name="copy_7962947ea56f" formatted="false">"Add a Picture or File"</string>
+    <string name="copy_4382ef935f0a" formatted="false">"Modify range"</string>
+    <string name="copy_60051593d445" formatted="false">"This issue and beyond"</string>
+    <string name="copy_d3497647c9d4" formatted="false">"This issue only"</string>
+    <string name="copy_02f057dfa913" formatted="false">"The number of repetitions is re-counted from this period, and the previous history remains unchanged."</string>
+    <string name="copy_ebdc1e7907b0" formatted="false">"Overdue reminder interval (minutes, 0 means only marking overdue)"</string>
+    <string name="copy_2c70fdd26136" formatted="false">"Ordinary notifications may be delayed in power saving state, and this interval cannot be guaranteed."</string>
+    <string name="copy_79df8dea7d52" formatted="false">"Boot record saving failed"</string>
+    <string name="copy_84d6bc820a4f" formatted="false">"Keep Changes?"</string>
+    <string name="copy_71744988ba24" formatted="false">"The current content has not been saved."</string>
+    <string name="copy_1942a38eed31" formatted="false">"Discard Changes"</string>
+    <string name="copy_7d58b6422cac" formatted="false">"time"</string>
+    <string name="copy_464c14c1d28f" formatted="false">"Task Focus Statistics"</string>
+    <string name="copy_e9f64f95d0f3" formatted="false">"Current Issue"</string>
+    <string name="copy_342c639760cf" formatted="false">"Entire Series"</string>
+    <string name="copy_b94b32df39ba" formatted="false">"Total Focus Time"</string>
+    <string name="copy_1dfdbbcc104a" formatted="false">"Completed Pomodoros"</string>
+    <string name="copy_b6d462f70c4c" formatted="false">"Count the records saved by this machine; breaks and pauses are not included, and interruptions only count the actual duration."</string>
+    <string name="copy_6b75f8205bff" formatted="false">"Associated focus has been paused"</string>
+    <string name="copy_a0dfa7d4fea3" formatted="false">"Related focus in progress"</string>
+    <string name="copy_005fd6b29397" formatted="false">"Related focus is resting"</string>
+    <string name="copy_58648b544e69" formatted="false">"Not yet recorded at this stage · {0}"</string>
+    <string name="copy_276249bb64b5" formatted="false">"There are no saved focus records yet"</string>
+    <string name="copy_8ee3a256338b" formatted="false">"View More Records ({0})"</string>
+    <string name="copy_7eb2c00ca068" formatted="false">"Complete Linked Task"</string>
+    <string name="copy_367008554c8c" formatted="false">"The associated to-do has been completed"</string>
+    <string name="copy_7795340a4b85" formatted="false">"The associated to-do has been deleted or is unavailable; the focus record has been retained."</string>
+    <string name="copy_168ac54f371d" formatted="false">"Cancellation completed"</string>
+    <string name="copy_df2d3c5155ac" formatted="false">"There have been other changes to the to-do and cannot be undone."</string>
+    <string name="copy_00af4f1097e7" formatted="false">"Undo complete"</string>
+    <string name="copy_603a74c99023" formatted="false">"Complete the Associated to-Do?"</string>
+    <string name="copy_5cf30c1d7f99" formatted="false">"The to-do status has changed and has not been completed again."</string>
+    <string name="copy_588815962b9c" formatted="false">"To-do is completed and can be canceled"</string>
+    <string name="copy_8fac14d4b362" formatted="false">"Confirm complete"</string>
+    <string name="copy_4db13808ac5e" formatted="false">"The selected to-do has changed and there are no items that need to be processed"</string>
+    <string name="copy_f4409ba5b828" formatted="false">"{0} items completed"</string>
+    <string name="copy_9ea12cf17653" formatted="false">"{0} items deleted"</string>
+    <string name="copy_926a50b98ece" formatted="false">"Cancel"</string>
+    <string name="copy_200d6250f654" formatted="false">"Batch operation failed, please try again"</string>
+    <string name="copy_24fb0fcee6af" formatted="false">"Please save or close the current edit first"</string>
+    <string name="copy_09cb889f18c7" formatted="false">"This to-do no longer exists"</string>
+    <string name="copy_0a379c1e7398" formatted="false">"All States"</string>
+    <string name="copy_9b0dc0647a70" formatted="false">"Choose a to-do"</string>
+    <string name="copy_b1050fddc297" formatted="false">"View arrangements on the left and process details on the right"</string>
+    <string name="copy_3c38868a5ba5" formatted="false">"{0} items · Retained for 7 days after deletion"</string>
+    <string name="copy_08735ac0d2d4" formatted="false">"Empty Recycle Bin"</string>
+    <string name="copy_cfa14350814a" formatted="false">"{0} results"</string>
+    <string name="copy_5349e6db31ac" formatted="false">"M day EEEE"</string>
+    <string name="copy_fbcc0453ddd2" formatted="false">" · {0} item {1}"</string>
+    <string name="copy_b0385cfe4b42" formatted="false">"history"</string>
+    <string name="copy_657d9cbf45ec" formatted="false">"Clear Filters"</string>
+    <string name="copy_734754ce2d6f" formatted="false">"{0} Unconfirmed Working Days in Year · Import Calendar"</string>
+    <string name="copy_530689ddf133" formatted="false">"No related to-dos found"</string>
+    <string name="copy_b9e4d07e4fcf" formatted="false">"No completion record yet"</string>
+    <string name="copy_e5bf582f5e57" formatted="false">"Nothing to do yet"</string>
+    <string name="copy_b47c2d696bda" formatted="false">"Try other keywords or adjust filters"</string>
+    <string name="copy_c79a32e4e240" formatted="false">"Completed or skipped to-dos will appear here"</string>
+    <string name="copy_618c9ea1ff87" formatted="false">"Add to-dos, schedule time and reminders"</string>
+    <string name="copy_7cca554dcc83" formatted="false">"Continue Loading · {0} / {1} Items Shown"</string>
+    <string name="copy_f8ef14428ca7" formatted="false">"Add Task"</string>
+    <string name="copy_73385818c366" formatted="false">"All priorities"</string>
+    <string name="copy_b709cb12f0ab" formatted="false">"All Tags"</string>
+    <string name="copy_a96c9a854190" formatted="false">"Sort"</string>
+    <string name="copy_8dedc0332f89" formatted="false">"only see duplicates"</string>
+    <string name="copy_b7be19c20923" formatted="false">"Apply Filters"</string>
+    <string name="copy_35d720b4db73" formatted="false">"Deletion only affects the current period; future recurrences of this rule can also be stopped."</string>
+    <string name="copy_60117f3a97c4" formatted="false">"After deleting \"{0}\", you can restore it in the recycle bin and keep it for 7 days."</string>
+    <string name="copy_438f26769a0a" formatted="false">"Delete This Occurrence"</string>
+    <string name="copy_7a62ffae412f" formatted="false">"Stop Future Repeats"</string>
+    <string name="copy_e6ad7a1dbc1e" formatted="false">"later"</string>
+    <string name="copy_8fa49b1fec79" formatted="false">"No grouping yet"</string>
+    <string name="copy_3952ddb95f0f" formatted="false">"Create groups for to-dos for easy organization"</string>
+    <string name="copy_683e44913e21" formatted="false">"Add first group"</string>
+    <string name="copy_cbfb6bbdb8f5" formatted="false">"Expires today {0}"</string>
+    <string name="copy_a49d020f9e76" formatted="false">"Overdue {0}"</string>
+    <string name="copy_0aabe7b1b17c" formatted="false">"Let go and finish"</string>
+    <string name="copy_6b4acf41eec6" formatted="false">"Swipe right to complete"</string>
+    <string name="copy_1942873824f8" formatted="false">"Let go and reopen"</string>
+    <string name="copy_7cc04b83ac25" formatted="false">"Swipe right to reopen"</string>
+    <string name="copy_979a332955c8" formatted="false">"Details"</string>
+    <string name="copy_af5a4452d62f" formatted="false">"Multiple selection to-do"</string>
+    <string name="copy_f4bbea8aa88e" formatted="false">"Complete Task"</string>
+    <string name="copy_e76336008353" formatted="false">"Reopen to-do"</string>
+    <string name="copy_168b218cb403" formatted="false">"high priority"</string>
+    <string name="copy_56fbc5065c65" formatted="false">"medium priority"</string>
+    <string name="copy_fe1f521da6ac" formatted="false">"low priority"</string>
+    <string name="copy_2e108871b957" formatted="false">"Uncheck: {0}"</string>
+    <string name="copy_666575d9be80" formatted="false">"Selected: {0}"</string>
+    <string name="copy_5b00733302b8" formatted="false">"Overdue {0} minutes"</string>
+    <string name="copy_4781f51ef6b2" formatted="false">"Overdue {0} hours"</string>
+    <string name="copy_369fee7918c1" formatted="false">"Overdue {0} days"</string>
+    <string name="copy_3dc54aedba44" formatted="false">"Add tasks, set dates and reminders"</string>
+    <string name="copy_da172ef489bd" formatted="false">"{0} items restored"</string>
+    <string name="copy_4c6e6df340d5" formatted="false">"{0} items have been permanently deleted"</string>
+    <string name="copy_12aeff11cde0" formatted="false">"Part of the to-do has expired or the status has changed and has not been restored."</string>
+    <string name="copy_b78df84b5b29" formatted="false">"Recycle bin operation failed, please try again"</string>
+    <string name="copy_051587643ffd" formatted="false">"Already {0} {1} items to do"</string>
+    <string name="copy_206742bb92ba" formatted="false">"Pin operation failed, please try again"</string>
+    <string name="copy_52fa25d8c166" formatted="false">"{0} completed {1} withdrawn"</string>
+    <string name="copy_e5720d9d9ac7" formatted="false">", the modified to-do remains as is"</string>
+    <string name="copy_ea519ad97fcc" formatted="false">"Undo failed, please try again"</string>
+    <string name="copy_66891e15bd35" formatted="false">"Checking for new version…"</string>
+    <string name="copy_bc41060ec19d" formatted="false">"Downloading · {0} / {1}"</string>
+    <string name="copy_c84d73657549" formatted="false">"Verifying installation package..."</string>
+    <string name="copy_26259af68582" formatted="false">"The new version has been downloaded, click to install"</string>
+    <string name="copy_6a82ac84aecd" formatted="false">"Download failed, click to try again"</string>
+    <string name="copy_1b9e9d2bae45" formatted="false">"Current version {0}"</string>
+    <string name="copy_cccd9dcb9122" formatted="false">"{0} Source"</string>
+    <string name="copy_4244476d1981" formatted="false">"Receive Pre-Release Updates"</string>
+    <string name="copy_64c230d22567" formatted="false">"App Updates"</string>
+    <string name="copy_a9cd6e9d619b" formatted="false">"GitHub update source · Gitee suspended"</string>
+    <string name="copy_9229e5de26a2" formatted="false">"GitHub updates require a VPN (the \"seven sticks\"). If you cannot use one, download the latest .apk from the fan group and install it manually."</string>
+    <string name="copy_81dee8a82284" formatted="false">"Installation of updates is not allowed. You can click \"Install Now\" later to continue and the app will still work normally."</string>
+    <string name="copy_0855a7d27715" formatted="false">"Unable to open the installation interface, please try again later"</string>
+    <string name="copy_42bcba9a9f19" formatted="false">"Downloading updates"</string>
+    <string name="copy_3f095fdf88bb" formatted="false">"Verifying installation package"</string>
+    <string name="copy_fecd2f255c23" formatted="false">"Update is ready"</string>
+    <string name="copy_fa4f9e37c609" formatted="false">"Update not yet completed"</string>
+    <string name="copy_0d47abe618eb" formatted="false">"Checking for updates"</string>
+    <string name="copy_ac217e4d1ca4" formatted="false">"new version found"</string>
+    <string name="copy_6c89d3260903" formatted="false">"Update Content"</string>
+    <string name="copy_7306a12090f2" formatted="false">"You can also check the progress later in Settings → About."</string>
+    <string name="copy_14d1e349b140" formatted="false">"Cancel Download"</string>
+    <string name="copy_3cb931c15a0c" formatted="false">"Installation will be confirmed by Android."</string>
+    <string name="copy_efe7c7260d3a" formatted="false">"The next step may be to allow the app to install updates and then have Android confirm it."</string>
+    <string name="copy_88eab834cb5f" formatted="false">"Install Now"</string>
+    <string name="copy_ff8d2afbf63e" formatted="false">"Download again"</string>
+    <string name="copy_12487befb4ba" formatted="false">"Update now"</string>
+    <string name="copy_c25fb86b1e96" formatted="false">"Recheck"</string>
+    <string name="copy_9d2ca261281a" formatted="false">"later"</string>
+    <string name="copy_c748fafe62d1" formatted="false">"Ignore This Version"</string>
+    <string name="copy_cd6f61ce9cd1" formatted="false">"Beta pre-release"</string>
+    <string name="copy_79cc20b391f4" formatted="false">"Unable to read installation package"</string>
+    <string name="copy_570d1e4903e8" formatted="false">"The application identifier of the installation package does not match"</string>
+    <string name="copy_3c2b814022fb" formatted="false">"The installation package version does not match or is not an updated version"</string>
+    <string name="copy_ce3b90b93942" formatted="false">"The installation package version information does not match"</string>
+    <string name="copy_ed56861d8d3a" formatted="false">"The installation package system requirements do not meet the requirements"</string>
+    <string name="copy_667b95ed5671" formatted="false">"The installation package signature does not match and the installation has been stopped."</string>
+    <string name="copy_41141151cd13" formatted="false">"The GitHub update source cannot be accessed, or the version list is invalid; please check the network or manually download the installation package"</string>
+    <string name="copy_920209a13dfd" formatted="false">"Too many update source redirects"</string>
+    <string name="copy_d3a449a587d3" formatted="false">"The update source jump address is missing"</string>
+    <string name="copy_df360eb85093" formatted="false">"Update source is temporarily unavailable"</string>
+    <string name="copy_76d9229391af" formatted="false">"Version information is too large"</string>
+    <string name="copy_078db1f09015" formatted="false">"Unable to save download status"</string>
+    <string name="copy_fd02770f5351" formatted="false">"{0} The preferred source is temporarily unavailable; {1} There is no updated version in the backup source list"</string>
+    <string name="copy_7cb6cfd686b3" formatted="false">"is currently the latest version of the selected channel"</string>
+    <string name="copy_dffe3964762b" formatted="false">"Check source: {0}{1}"</string>
+    <string name="copy_54e8ac5e407b" formatted="false">"(backup source)"</string>
+    <string name="copy_8564a33df6c8" formatted="false">"Unable to connect to the update service, please check the network and try again"</string>
+    <string name="copy_dbc13694715f" formatted="false">"Unable to start download, please check storage space and system download manager and try again"</string>
+    <string name="copy_a553da04bca3" formatted="false">"Download storage is not available"</string>
+    <string name="copy_a67f66ee70a6" formatted="false">"The preferred download source is unavailable and has automatically switched to the {0} backup source"</string>
+    <string name="copy_40649dcb5fd8" formatted="false">"Download source: {0}{1}"</string>
+    <string name="copy_75c5e8e7b28b" formatted="false">"Insufficient storage space, please clean up and try again"</string>
+    <string name="copy_a3842ae78c92" formatted="false">"Download storage is unavailable, please check and try again"</string>
+    <string name="copy_803b370e022a" formatted="false">"Download source returned HTTP {0}, please check the release attachment or try again later"</string>
+    <string name="copy_56c9fa3659cf" formatted="false">"Download failed (system error {0}), please check the network and try again"</string>
+    <string name="copy_412827813b04" formatted="false">"Download canceled"</string>
+    <string name="copy_d7553b25bb19" formatted="false">"The download record has been lost, please download again"</string>
+    <string name="copy_527cb4704619" formatted="false">"Wait for the network or system to resume downloading"</string>
+    <string name="copy_2caea48dd23e" formatted="false">"Unable to read download progress, please try again"</string>
+    <string name="copy_7c3dd26833a7" formatted="false">"Unable to save installation package"</string>
+    <string name="copy_c06dc8b0ac66" formatted="false">"The installation package verification failed, please download again."</string>
+    <string name="copy_d8c0c291d02a" formatted="false">"Please download the update first"</string>
+    <string name="copy_d75c92e455ad" formatted="false">"The installation package has not been verified yet"</string>
+    <string name="copy_11b62a8d2fa9" formatted="false">"To-do {0} downloaded"</string>
+    <string name="copy_f09745887483" formatted="false">"Verification passed, click Install Update"</string>
+    <string name="copy_d1bba28b3496" formatted="false">"Version manifest format is invalid"</string>
+    <string name="copy_b4d848a4b97d" formatted="false">"This version information format is not supported yet"</string>
+    <string name="copy_d837a70c334d" formatted="false">"The update package does not belong to this application"</string>
+    <string name="copy_824f021b1250" formatted="false">"The update download address is invalid"</string>
+    <string name="copy_de16901257cb" formatted="false">"Update source redirection is not supported"</string>
+    <string name="copy_8f3dba09007d" formatted="false">"The size of the installation package does not match, please download again."</string>
+    <string name="copy_7681a9454ba0" formatted="false">"The installation package download is incomplete, please download again."</string>
+    <string name="copy_40ec0c946384" formatted="false">"To-do {0}"</string>
+    <string name="copy_49d7df6607ed" formatted="false">"Downloading updates is in progress. The installation package will be verified after completion."</string>
+    <string name="copy_243713af43ce" formatted="false">"View after unlocking"</string>
+    <string name="copy_71b4a91e0593" formatted="false">"Choose Group"</string>
+    <string name="copy_c609fcead036" formatted="false">"Remember something at any time"</string>
+    <string name="copy_6eaa1cd43492" formatted="false">"Click to schedule next thing"</string>
+    <string name="copy_860405500a51" formatted="false">"{0} items outstanding"</string>
+    <string name="copy_2275d61156c9" formatted="false">"{0} items are overdue"</string>
+    <string name="copy_8fa6754f9d88" formatted="false">"Content hidden · Open the app to view"</string>
+    <string name="copy_cf9e4c0d50cc" formatted="false">"Restore content after unlocking"</string>
+    <string name="copy_517335fae0de" formatted="false">"Set {0}"</string>
+    <string name="copy_fb46ad9671a9" formatted="false">"Content hidden"</string>
+    <string name="copy_ed0afb120608" formatted="false">"Click to enter the application to view"</string>
+    <string name="copy_fdd1750a34ec" formatted="false">"Restore local to-do after unlocking"</string>
+    <string name="copy_0a4ebbfd2d32" formatted="false">"The original to-do has been deleted"</string>
+    <string name="copy_7ce5bea516d3" formatted="false">"Please select a group"</string>
+    <string name="copy_9b904c0e2faf" formatted="false">"Choose Again"</string>
+    <string name="copy_e32328c24445" formatted="false">"{0} End"</string>
+    <string name="copy_a0d4a8b575f5" formatted="false">"No deadline yet"</string>
+    <string name="copy_2e4c8dca79a6" formatted="false">"No Due Date"</string>
+    <string name="copy_84b058156452" formatted="false">"{0} d"</string>
+    <string name="copy_a61e557c4827" formatted="false">"Estimate {0} · {1} {2}"</string>
+    <string name="copy_26b731ce8606" formatted="false">" · Hour:minute"</string>
+    <string name="copy_aba054bfc734" formatted="false">"{0} / {1} sub-item completed {2}"</string>
+    <string name="copy_0c4799438089" formatted="false">" · To-do completed"</string>
+    <string name="copy_6dd485aaf1b8" formatted="false">"Check to modify only sub-items"</string>
+    <string name="copy_286cd6471bcb" formatted="false">"Next time {0}"</string>
+    <string name="copy_4c62bd72a8b9" formatted="false">"This issue has been completed"</string>
+    <string name="copy_c0b6ee07240e" formatted="false">"{0}month{1}day · remaining {2} items"</string>
+    <string name="copy_1f43fd48119f" formatted="false">"View all {0} items"</string>
+    <string name="copy_22711efe1a49" formatted="false">"Next Reminder"</string>
+    <string name="copy_1e271426d73e" formatted="false">"Ending {0}"</string>
+    <string name="copy_73201667202e" formatted="false">"Reminder settings"</string>
+    <string name="copy_1fdb858996f4" formatted="false">"{0} items pending rescheduling"</string>
+    <string name="copy_fd094431c8ca" formatted="false">"Reschedule"</string>
+    <string name="copy_778083df2cbd" formatted="false">"Statistics by deadline · Open weekly calendar"</string>
+    <string name="copy_30c3a962a150" formatted="false">"{0} items today"</string>
+    <string name="copy_11ba42139af9" formatted="false">"Today · {0} Tasks"</string>
+    <string name="copy_20b62f66a117" formatted="false">"New Task for Today"</string>
+    <string name="copy_af79670ae4e2" formatted="false">"New Task in This Group"</string>
+    <string name="copy_c0c83f419cde" formatted="false">"Completed {0} items in the last 7 days"</string>
+    <string name="copy_684134665ec0" formatted="false">"Recently Completed"</string>
+    <string name="copy_e369852ced8e" formatted="false">"View completion history"</string>
+    <string name="copy_5343f747e30e" formatted="false">"Completed · Cancelled"</string>
+    <string name="copy_50ef2f4cf6a4" formatted="false">"New"</string>
+    <string name="copy_5c9cf5e0dd47" formatted="false">"today"</string>
+    <string name="copy_b4c6c3eb0bce" formatted="false">"This Week"</string>
+    <string name="copy_5040a46d88d4" formatted="false">"Monthly Calendar"</string>
+    <string name="copy_a14f23af7016" formatted="false">"Schedule"</string>
+    <string name="copy_1fe9d18bb48b" formatted="false">"Review"</string>
+    <string name="copy_dfa428f1046e" formatted="false">"Please reselect to-do"</string>
+    <string name="copy_46e2d091abfd" formatted="false">"write down one thing"</string>
+    <string name="copy_81f8b3c0292e" formatted="false">"{0} / {1} items completed"</string>
+    <string name="copy_d3b3879757f8" formatted="false">"No Time Set"</string>
+    <string name="copy_99b32a4fd49f" formatted="false">"{0} days left"</string>
+    <string name="copy_f6b5da8bc039" formatted="false">"{0} hours left"</string>
+    <string name="copy_d9cacd8f0afe" formatted="false">"{0} minutes left"</string>
+    <string name="copy_cfa76aeb19cb" formatted="false">"{0} items this week"</string>
+    <string name="copy_635a1bc60e8c" formatted="false">"{0} / {1} subitem completed"</string>
+    <string name="copy_84e507e3a097" formatted="false">"Completed {0} items"</string>
+    <string name="copy_ec5b34f12b4c" formatted="false">"{0} month · Today {1} items"</string>
+    <string name="copy_312907c41d2c" formatted="false">" reminder"</string>
+    <string name="copy_0f0d8276fbee" formatted="false">"No reminder yet"</string>
+    <string name="copy_c580dc6b6d49" formatted="false">"Complete to-do: {0}"</string>
+    <string name="copy_87effae88f01" formatted="false">"{0} All day"</string>
+    <string name="copy_a67fad3c1856" formatted="false">"Click to open the app"</string>
+    <string name="copy_2223de9a94a5" formatted="false">"Item not completed"</string>
+    <string name="copy_8825f72aead5" formatted="false">"Completed {0} / {1} · {2}%"</string>
+    <string name="copy_fd7c76b07c51" formatted="false">"Completed {0} / {1} · Remaining {2} items"</string>
+    <string name="copy_22e6944dc051" formatted="false">"Completed {0} / {1}"</string>
+    <string name="copy_80caf9b17cf2" formatted="false">"One, two, three, four, five and six days"</string>
+    <string name="copy_35442c038db9" formatted="false">"Uncheck"</string>
+    <string name="copy_c6cdcd00b6a5" formatted="false">"Check"</string>
+    <string name="copy_1e14beaf4938" formatted="false">"Quick Add"</string>
+    <string name="copy_5554a1567ad6" formatted="false">"Next Task"</string>
+    <string name="copy_1015db4ed063" formatted="false">"No plans for next time"</string>
+    <string name="copy_808aa34ba174" formatted="false">"Remaining Today"</string>
+    <string name="copy_2a125896f3d6" formatted="false">"All completed today"</string>
+    <string name="copy_bcee8e977ea5" formatted="false">"Overdue Tasks"</string>
+    <string name="copy_235f747f0b33" formatted="false">"Not overdue, very good"</string>
+    <string name="copy_f9b9e94fa346" formatted="false">"Group Shortcut"</string>
+    <string name="copy_94a7fcb72b6e" formatted="false">"There is no pending grouping yet"</string>
+    <string name="copy_13dae241b5f8" formatted="false">"Today\'s Progress"</string>
+    <string name="copy_72f123360542" formatted="false">"Free arrangement today"</string>
+    <string name="copy_eb29f04a417e" formatted="false">"Pinned Task"</string>
+    <string name="copy_79b9686f3cf6" formatted="false">"Choose something important"</string>
+    <string name="copy_1b35a08131bf" formatted="false">"Deadline Countdown"</string>
+    <string name="copy_0a8d16c04425" formatted="false">"Checklist Overview"</string>
+    <string name="copy_3b12ff121783" formatted="false">"Select a to-do list with a list"</string>
+    <string name="copy_8698cd6eb46c" formatted="false">"Recurring Schedule"</string>
+    <string name="copy_efec0fbe81d9" formatted="false">"Select a recurring to-do"</string>
+    <string name="copy_8ecc1c9957a6" formatted="false">"Today\'s Schedule"</string>
+    <string name="copy_39c15a0fa623" formatted="false">"There is nothing to do today"</string>
+    <string name="copy_2255b0e578df" formatted="false">"No reminders scheduled"</string>
+    <string name="copy_990ba4d4fcf5" formatted="false">"Overdue Overview"</string>
+    <string name="copy_481868c4832f" formatted="false">"Weekly Schedule"</string>
+    <string name="copy_024ec485ebe1" formatted="false">"Free arrangement for this week"</string>
+    <string name="copy_14fbca6c032f" formatted="false">"Quick Group Access"</string>
+    <string name="copy_0dfdc032906a" formatted="false">"Select frequently used groups"</string>
+    <string name="copy_ffbbdf7bb8a1" formatted="false">"Monthly Calendar"</string>
+    <string name="copy_4935a2a5ec66" formatted="false">"There are no plans today"</string>
+    <string name="copy_3761294f1ae3" formatted="false">"Today\'s Timeline"</string>
+    <string name="copy_f565a6046e06" formatted="false">"Group Workspace"</string>
+    <string name="copy_0f896f0d4213" formatted="false">"Checklist Workspace"</string>
+    <string name="copy_4b892b5f040f" formatted="false">"Completed Tasks"</string>
+    <string name="copy_8253c39a48b2" formatted="false">"Review here after completing your to-do list"</string>
+    <string name="copy_5cdf559d7d79" formatted="false">"Unable to read to-do, please reopen the configuration page"</string>
+    <string name="copy_c0eadef3383b" formatted="false">"Unconfigure"</string>
+    <string name="copy_722d55135b74" formatted="false">"Component settings"</string>
+    <string name="copy_407a8f72df4e" formatted="false">"Each desktop component saves settings independently."</string>
+    <string name="copy_d4725372cad5" formatted="false">"Hide Content"</string>
+    <string name="copy_a5bd1324b404" formatted="false">"Select up to 3 frequently used groups"</string>
+    <string name="copy_1905ea724b6c" formatted="false">"Fixed grouping"</string>
+    <string name="copy_0bdf350d7fc6" formatted="false">"Statistics/Default Grouping"</string>
+    <string name="copy_140e85a15cfe" formatted="false">"All groups"</string>
+    <string name="copy_2444aa8b7780" formatted="false">"The balance includes overdue items"</string>
+    <string name="copy_1761842b009c" formatted="false">"Reminder method when new creation"</string>
+    <string name="copy_8d10b01f6240" formatted="false">"Follow app default"</string>
+    <string name="copy_9ecd0c10f1cc" formatted="false">"Countdown content"</string>
+    <string name="copy_5984e8b36e2b" formatted="false">"Recently arrived and waiting to be done"</string>
+    <string name="copy_8ade30750209" formatted="false">"Pin a to-do item"</string>
+    <string name="copy_d30a299c3bde" formatted="false">"Select pinned to-do"</string>
+    <string name="copy_4ac5d790df7a" formatted="false">"There are currently no matching to-dos, please add them in the app first."</string>
+    <string name="copy_fc8fad4b11b4" formatted="false">"The countdown is an estimate, and the refresh is affected by system background scheduling; the deadline is always retained, and the reminder is still triggered according to the application settings."</string>
+    <string name="copy_3e7e4fdba7c5" formatted="false">"Please select a valid to-do"</string>
+    <string name="copy_f42a1238b44a" formatted="false">"Save failed, please try again"</string>
+    <string name="copy_a7ec01a65f09" formatted="false">"Save and apply"</string>
+    <string name="copy_58b6df105908" formatted="false">" · Completed"</string>
+    <string name="copy_bf25a728aa45" formatted="false">"to-do list"</string>
+    <string name="copy_211d36ccbe1e" formatted="false">"Today\'s overview"</string>
+    <string name="copy_291350f7bb48" formatted="false">"Tasks · Quick Add"</string>
+    <string name="copy_2d959dd14891" formatted="false">"Create a new one at will, 2×1, with a clear entrance, write it down when you think of it, do not enter it on the desktop."</string>
+    <string name="copy_990fb9a65cca" formatted="false">"Tasks · Next Task"</string>
+    <string name="copy_56beeb84f103" formatted="false">"Next thing, 2×1, shows only the most recent unfinished to-do, with the time preceded by the title."</string>
+    <string name="copy_8360751ddd68" formatted="false">"Tasks · Remaining Today"</string>
+    <string name="copy_c623b4cebec7" formatted="false">"Today\'s balance, 2×1, highlights the unfinished quantity today, suitable for a minimalist desktop."</string>
+    <string name="copy_3fe2c1e558fc" formatted="false">"Tasks · Overdue Tasks"</string>
+    <string name="copy_d5e7432d8c3f" formatted="false">"Overdue actions, 2×1, use numbers and words to remind overdue items, without using a large area of red to create anxiety."</string>
+    <string name="copy_7a2f2634e6ca" formatted="false">"Tasks · Group Shortcut"</string>
+    <string name="copy_9341f0e183b8" formatted="false">"Group entrance, 2×1, fixed commonly used groups, display name and remaining quantity."</string>
+    <string name="copy_66161e18ddcc" formatted="false">"Tasks · Today\'s Progress"</string>
+    <string name="copy_ba04e85a45dd" formatted="false">"Today\'s progress, 2×2, completion ratio, completed number and remaining amount can be seen at a glance."</string>
+    <string name="copy_896415d1c29a" formatted="false">"Tasks · Pinned Task"</string>
+    <string name="copy_880cbe2d58a0" formatted="false">"Pinned items, 2×2, fix an important to-do item and highlight the deadline and title."</string>
+    <string name="copy_918651c1cda3" formatted="false">"Tasks · Deadline Countdown"</string>
+    <string name="copy_2228b9330fbd" formatted="false">"Deadline countdown, 2×2, showing hours/minutes until the next deadline, while retaining the absolute deadline time."</string>
+    <string name="copy_31f14e94a8bc" formatted="false">"Tasks · Checklist Overview"</string>
+    <string name="copy_15731d0fe8b2" formatted="false">"List overview, 2×2, shows the summary and progress of a to-do list, and does not banish operations when the space is small."</string>
+    <string name="copy_7e3da53bd306" formatted="false">"Tasks · Recurring Schedule"</string>
+    <string name="copy_36721c0bb285" formatted="false">"Repeat schedule, 2×2, only look at the next issue of the repeated to-do, distinguish today and next occurrence date."</string>
+    <string name="copy_e2c500f64dae" formatted="false">"Tasks · Today\'s Schedule"</string>
+    <string name="copy_2ddb8bb2c25e" formatted="false">"Today’s schedule, 4×2, arranges the most relevant items currently by deadline and does not scroll within the component."</string>
+    <string name="copy_6f316dedc5ce" formatted="false">"Tasks · Next Reminder"</string>
+    <string name="copy_d967c9e437d4" formatted="false">"Next reminder, 4×2, distinguish the reminder trigger time and the to-do deadline to avoid treating the early reminder as a deadline."</string>
+    <string name="copy_0e8e40b10949" formatted="false">"Tasks · Overdue Overview"</string>
+    <string name="copy_bfaad12217ab" formatted="false">"Overdue sorting, 4×2, displays the overdue tasks that need to be dealt with most and their overdue duration, and provides an entry for adjustment time."</string>
+    <string name="copy_745cd77df2ec" formatted="false">"Tasks · Weekly Schedule"</string>
+    <string name="copy_752e1b51f5d0" formatted="false">"Weekly schedule, 4×2, showing the daily unfinished quantity for the week, with today clearly highlighted."</string>
+    <string name="copy_0c3ae528ee18" formatted="false">"Tasks · Quick Group Access"</string>
+    <string name="copy_318ff5691990" formatted="false">"Group speed, 4×2, three commonly used groups are arranged, and the name, quantity, and today’s expiry are displayed in layers."</string>
+    <string name="copy_06be5fcce6d3" formatted="false">"Tasks · Monthly Calendar"</string>
+    <string name="copy_369d56eed895" formatted="false">"Monthly calendar schedule, 4×4, monthly view and today\'s schedule are divided into upper and lower sections, date stamps and time information have their own levels."</string>
+    <string name="copy_66f06c72f821" formatted="false">"Tasks · Today\'s Timeline"</string>
+    <string name="copy_039359a8972b" formatted="false">"Today\'s timeline is 4×4, divided into all-day and timed items, and the time is arranged in independent columns, supporting a small amount of direct completion."</string>
+    <string name="copy_31f02d462d45" formatted="false">"Tasks · Group Workspace"</string>
+    <string name="copy_b6345f929f03" formatted="false">"Group workbench, 4×4, a group’s progress, upcoming deadlines and to-do list summary."</string>
+    <string name="copy_3315b47cd02e" formatted="false">"Tasks · Checklist Workspace"</string>
+    <string name="copy_f767f832c0db" formatted="false">"List workbench, 4×4, fixed to-do with list, directly checking sub-items does not mean completing the entire to-do."</string>
+    <string name="copy_2b9ac998a8b8" formatted="false">"Tasks · Completed Tasks"</string>
+    <string name="copy_a850e596f8d5" formatted="false">"Completion review, 4×4, view the completion volume, daily distribution and today\'s completion record in the past 7 days."</string>
+    <string name="copy_ce3ba078aa59" formatted="false">"Reminder when starting"</string>
+    <string name="copy_6146c625a990" formatted="false">"Reminder when due"</string>
+    <string name="copy_0ca3f5ba8663" formatted="false">"{0} minutes before start"</string>
+    <string name="copy_0a44c192f0bc" formatted="false">"{0} minutes before expiry"</string>
+    <string name="copy_64d59358e075" formatted="false">"Refraction persisting on the selected lens in the home screen’s four-tab Liquid Glass navigation bar"</string>
+    <string name="copy_2202b3be2410" formatted="false">"Liquid Glass visuals"</string>
+    <string name="copy_20ebd964a666" formatted="false">"Incorrect capitalization in parts of the English interface"</string>
+    <string name="copy_074e10c73813" formatted="false">"Adjust Liquid Glass visuals"</string>
+    <string name="copy_cbbdf615ed86" formatted="false">"Example Toggle"</string>
+    <string name="copy_a5a2b049f3c6" formatted="false">"Example Progress"</string>
+    <string name="copy_b72242399e55" formatted="false">"Liquid Glass Materials and Control Animations"</string>
+    <string name="copy_bdde3ac2a341" formatted="false">"About Page"</string>
+    <string name="copy_536eba1de44a" formatted="false">"Incorrect Capitalization and Long-Text Layout Issues in the English Interface"</string>
+    <string name="copy_ba2842bb5a37" formatted="false">"Refine the UI of Selected Sections"</string>
+    <string name="copy_5fd27a1aa2f7" formatted="false">"Previous focus settings have been adjusted to the nearest supported values. Any timer already in progress is unchanged."</string>
+    <string name="copy_58ad2b41710d" formatted="false">"The current plan has {0} rounds. It will change only when you tap Apply."</string>
+    <string name="copy_38f60c0c8fdc" formatted="false">"Correct Display Issues in Parts of the UI"</string>
+    <string name="copy_b57ea410fd96" formatted="false">"Resolved UI Behavior and Performance Issues in the Liquid Glass Theme"</string>
+    <string name="copy_1e4ada925c3f" formatted="false">"Fixed a Crash Triggered at Certain Positions of the Bottom Navigation’s Interactive Selector in the Liquid Glass Theme"</string>
+    <string name="copy_79c5fffcb18e" formatted="false">"Focus Feature"</string>
+    <string name="copy_ad32092ddf6b" formatted="false">"Focused Today: {0}"</string>
+    <string name="copy_6039b1f3996f" formatted="false">"{0} Completed Pomodoros"</string>
+    <string name="copy_0d73ace99c4a" formatted="false">"{0} Rounds"</string>
+    <string name="copy_24c6aef03f67" formatted="false">"Session Goal · Optional"</string>
+    <string name="copy_190b65cc145f" formatted="false">"No Linked Task"</string>
+    <string name="copy_fc107498ec60" formatted="false">"{0} / {1} Rounds Completed"</string>
+    <string name="copy_a52d704cc3ac" formatted="false">"Up Next"</string>
+    <string name="copy_eff6e7c48311" formatted="false">"Session Complete"</string>
+    <string name="copy_85b2e0a42ae4" formatted="false">"{0} · {1} Min"</string>
+    <string name="copy_eec6a07009e1" formatted="false">"No Further Break"</string>
+    <string name="copy_2db293717d59" formatted="false">"Starts Automatically"</string>
+    <string name="copy_ff8e5bfec5d2" formatted="false">"Round {0}"</string>
+    <string name="copy_ef74cd8e3a76" formatted="false">"Focus Settings"</string>
+    <string name="copy_6b40fb2a1a96" formatted="false">"Session Ended"</string>
+    <string name="copy_c423b928ff63" formatted="false">"Long Break Every {0} Rounds"</string>
+    <string name="copy_3688a7a2bd79" formatted="false">"Ends After the Final Round"</string>
+    <string name="copy_a0c09e12077a" formatted="false">"Start {0}-Min Focus"</string>
+    <string name="copy_447f9d7d10ee" formatted="false">"{0} Rounds · About {1}, Including Breaks"</string>
+    <string name="copy_480ec60efd25" formatted="false">"Focus {0} Min · Short Break {1} Min · Long Break {2} Min"</string>
+    <string name="copy_895d417f08a0" formatted="false">"Durations stay fixed for this session. You can adjust the total rounds."</string>
+    <string name="copy_759233fe1fa3" formatted="false">"Take your time to recharge."</string>
+    <string name="copy_99ada8bde17f" formatted="false">"Stand up. Take a breath."</string>
+    <string name="copy_459910616ac9" formatted="false">"Focus resumes automatically after this break."</string>
+    <string name="copy_df739b017fd3" formatted="false">"The timer keeps running when you go back."</string>
+    <string name="copy_5764123ffb38" formatted="false">"A Focus Session Well Spent"</string>
+    <string name="copy_4903f0b653d6" formatted="false">"Completed Pomodoros"</string>
+    <string name="copy_f420130123ce" formatted="false">"Your record is saved. Breaks and pauses do not count as focus time."</string>
+    <string name="copy_fff33732fc97" formatted="false">"Breaks"</string>
+    <string name="copy_c3e860113dc3" formatted="false">"Rounds"</string>
+    <string name="copy_a47e7eb4dfa5" formatted="false">"{0} Rounds · {1} of Focus"</string>
+    <string name="copy_0998163f6395" formatted="false">"About {0}, Including Breaks"</string>
+    <string name="copy_c8550237ba70" formatted="false">"Save Settings"</string>
+    <string name="copy_e19cceef030c" formatted="false">"Free Focus Without a Task"</string>
+    <string name="copy_b03af623d4cd" formatted="false">"Unlink Task"</string>
+    <string name="copy_231530ddc697" formatted="false">"Save Plan"</string>
+    <string name="copy_e5fd7b780170" formatted="false">"{0} Total · {1} Left"</string>
+    <string name="copy_6f63cc088c7e" formatted="false">"Dismiss Focus Settings"</string>
+    <string name="copy_1c41b97dea29" formatted="false">"Drag Down to Dismiss"</string>
+    <string name="copy_062448a34286" formatted="false">"Focus Settings Layout"</string>
+    <string name="copy_1d72728923bb" formatted="false">"Ongoing Focus Display on the Home Screen"</string>
+    <string name="copy_2af738221d61" formatted="false">"Focus Settings Page"</string>
+    <string name="copy_233185bc06e5" formatted="false">"A Visual Focus Reminder on the Home Screen"</string>
+    <string name="copy_79cd8b92c344" formatted="false">"Performance Issues With the LiquidGlass Theme on Some Tablets With 4 nm Chips"</string>
+</resources>

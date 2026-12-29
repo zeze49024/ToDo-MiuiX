@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name" formatted="false">"タスク"</string>
+    <string name="widget_list" formatted="false">"やることリスト"</string>
+    <string name="widget_overview" formatted="false">"今日の概要"</string>
+    <string name="widget_s01" formatted="false">"タスク・クイック追加"</string>
+    <string name="widget_s01_description" formatted="false">"自由に新しいものを作成し、2×1で、入り口が明確で、思いついたときにメモし、デスクトップに入力しないでください。"</string>
+    <string name="widget_s02" formatted="false">"タスク・次のタスク"</string>
+    <string name="widget_s02_description" formatted="false">"次の 2×1 では、タイトルの前に時間が表示され、最新の未完了の To Do のみが表示されます。"</string>
+    <string name="widget_s03" formatted="false">"タスク・今日の残り"</string>
+    <string name="widget_s03_description" formatted="false">"今日のバランスである 2×1 は、今日の未完成の量を強調しており、ミニマリストのデスクトップに適しています。"</string>
+    <string name="widget_s04" formatted="false">"タスク・期限超過タスク"</string>
+    <string name="widget_s04_description" formatted="false">"期限を過ぎたアクション (2×1) では、赤色の大きな領域を使用して不安を引き起こすことなく、数字と単語を使用して期限を過ぎた項目を思い出させます。"</string>
+    <string name="widget_s05" formatted="false">"タスク・グループへの近道"</string>
+    <string name="widget_s05_description" formatted="false">"グループ入口、2×1、共用グループ固定、名称、残量表示。"</string>
+    <string name="widget_m01" formatted="false">"タスク・今日の進捗"</string>
+    <string name="widget_m01_description" formatted="false">"今日の進捗状況、2×2、完了率、完了数、残量が一目でわかります。"</string>
+    <string name="widget_m02" formatted="false">"タスク・固定したタスク"</string>
+    <string name="widget_m02_description" formatted="false">"ピン留めされた項目 (2×2) は、重要な To Do 項目を修正し、期限とタイトルを強調表示します。"</string>
+    <string name="widget_m03" formatted="false">"タスク・期限カウントダウン"</string>
+    <string name="widget_m03_description" formatted="false">"締め切りカウントダウン (2×2)。絶対的な締め切り時刻を保持しながら、次の締め切りまでの時間/分を表示します。"</string>
+    <string name="widget_m04" formatted="false">"タスク・チェックリスト概要"</string>
+    <string name="widget_m04_description" formatted="false">"リスト概要 (2×2) は、ToDo リストの概要と進捗状況を表示し、スペースが小さい場合でも操作を排除しません。"</string>
+    <string name="widget_m05" formatted="false">"タスク・繰り返しの予定"</string>
+    <string name="widget_m05_description" formatted="false">"繰り返しスケジュール、2×2、繰り返されるToDoの次の課題のみを見て、今日と次回の発生日を区別します。"</string>
+    <string name="widget_w01" formatted="false">"タスク・今日の予定"</string>
+    <string name="widget_w01_description" formatted="false">"今日のスケジュール (4×2) は、現時点で最も関連性の高い項目を期限までに配置しており、コンポーネント内でスクロールしません。"</string>
+    <string name="widget_w02" formatted="false">"タスク・次のリマインダー"</string>
+    <string name="widget_w02_description" formatted="false">"次のリマインダー 4×2 は、早めのリマインダーが期限として扱われないように、リマインダーのトリガー時間と To Do の期限を区別します。"</string>
+    <string name="widget_w03" formatted="false">"タスク・期限超過の整理"</string>
+    <string name="widget_w03_description" formatted="false">"期限超過の並べ替え (4×2) では、最も処理する必要がある期限超過タスクとその期限超過期間が表示され、調整時間のエントリが提供されます。"</string>
+    <string name="widget_w04" formatted="false">"タスク・今週の予定"</string>
+    <string name="widget_w04_description" formatted="false">"週間スケジュール、4×2。その週の毎日の未完了数量が表示され、今日が明確に強調表示されます。"</string>
+    <string name="widget_w05" formatted="false">"タスク・グループへ移動"</string>
+    <string name="widget_w05_description" formatted="false">"グループスピード、4×2、よく使う3つのグループを配置し、名前、数量、本日の有効期限をレイヤー表示します。"</string>
+    <string name="widget_l01" formatted="false">"タスク・月間カレンダー"</string>
+    <string name="widget_l01_description" formatted="false">"月間カレンダースケジュール、4×4、月間表示、今日のスケジュールが上下に分かれており、日付スタンプや時刻情報もレベルが異なります。"</string>
+    <string name="widget_l02" formatted="false">"タスク・今日のタイムライン"</string>
+    <string name="widget_l02_description" formatted="false">"今日のタイムラインは 4×4 で、終日項目と時間指定項目に分かれており、時間が独立した列に配置されており、少量の直接入力をサポートしています。"</string>
+    <string name="widget_l03" formatted="false">"タスク・グループの作業場"</string>
+    <string name="widget_l03_description" formatted="false">"グループ ワークベンチ、4×4、グループの進捗状況、今後の締め切り、ToDo リストの概要。"</string>
+    <string name="widget_l04" formatted="false">"タスク・チェックリスト作業場"</string>
+    <string name="widget_l04_description" formatted="false">"リスト ワークベンチ、4×4、リストで To Do を固定、サブ項目を直接チェックしても、To Do 全体を完了することを意味しません。"</string>
+    <string name="widget_l05" formatted="false">"タスク・完了したタスク"</string>
+    <string name="widget_l05_description" formatted="false">"完了レビュー、4×4、過去 7 日間の完了ボリューム、日次分布、および今日の完了記録を表示します。"</string>
+</resources>

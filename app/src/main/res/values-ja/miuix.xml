@@ -1,0 +1,9 @@
+<resources>
+    <string name="miuix_0">背景のぼかし</string>
+    <string name="miuix_1">滑らかな角丸</string>
+    <string name="miuix_2">この端末では単色の背景を使用します。</string>
+    <string name="miuix_3">刷新</string>
+    <string name="miuix_4">MiuiX で画面と操作を刷新しました。</string>
+    <string name="miuix_5">設定で HyperOS 4 と HyperOS 3 のスタイルを切り替えられます。</string>
+    <string name="miuix_6">スマートフォンとタブレットのレイアウトとナビゲーションを改善しました。</string>
+</resources>

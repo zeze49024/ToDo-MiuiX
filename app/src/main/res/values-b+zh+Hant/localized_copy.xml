@@ -1,0 +1,1532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="copy_283f8f5a55df" formatted="false">"勾選清單"</string>
+    <string name="copy_daf4e1096bfa" formatted="false">"折角便籤"</string>
+    <string name="copy_26b5766ede1f" formatted="false">"提醒鈴"</string>
+    <string name="copy_c8f92ea764c2" formatted="false">"日曆勾選"</string>
+    <string name="copy_50d6d0e6338e" formatted="false">"輕盈完成"</string>
+    <string name="copy_3b009a147281" formatted="false">"本機添加"</string>
+    <string name="copy_da8f42f79faf" formatted="false">"區域網路接收"</string>
+    <string name="copy_2adce37b548b" formatted="false">"備份恢復"</string>
+    <string name="copy_f122d6a5758c" formatted="false">"来源未知（历史附件）"</string>
+    <string name="copy_3c06068519fa" formatted="false">" · 重複規則"</string>
+    <string name="copy_c2a4f150f308" formatted="false">"已有關聯包含同標識但內容不同的附件，請選擇其他待辦或匯出文件"</string>
+    <string name="copy_6d0e1afa9e18" formatted="false">"请选择仍存在的待办"</string>
+    <string name="copy_1c48a43b4add" formatted="false">"附件缺失或损坏，无法恢复"</string>
+    <string name="copy_4ae9b2d603b8" formatted="false">"附件清理失败，将稍后重试"</string>
+    <string name="copy_102785cdcc7d" formatted="false">"附件文件已不存在"</string>
+    <string name="copy_c7225dbf105e" formatted="false">"附件"</string>
+    <string name="copy_1a72fdbc6da4" formatted="false">"分享附件"</string>
+    <string name="copy_90c800d436bc" formatted="false">"無法儲存附件"</string>
+    <string name="copy_6a586e00a65f" formatted="false">"附件路徑無效"</string>
+    <string name="copy_7f6ffd25ee9e" formatted="false">"附件清理需重試"</string>
+    <string name="copy_3ca062d6bac1" formatted="false">"檔案超過允許大小"</string>
+    <string name="copy_f90d90601fba" formatted="false">"数据超过当前备份格式的大小限制"</string>
+    <string name="copy_4fe74a485fdf" formatted="false">"附件缺失或损坏：{0}"</string>
+    <string name="copy_8247cabad4ef" formatted="false">"備份包含非法路徑"</string>
+    <string name="copy_6de0f1b822ca" formatted="false">"备份条目重复或过多"</string>
+    <string name="copy_966c8caa9287" formatted="false">"備份解壓縮內容超過 500 MB"</string>
+    <string name="copy_6d08619204d7" formatted="false">"不支援此備份格式"</string>
+    <string name="copy_a5a226f944d3" formatted="false">"備份資料校驗失敗"</string>
+    <string name="copy_2788db1c98b6" formatted="false">"備份版本過新"</string>
+    <string name="copy_31d04e45d531" formatted="false">"附件清單不一致"</string>
+    <string name="copy_0712352da89d" formatted="false">"備份包含多餘條目"</string>
+    <string name="copy_37e9f234707b" formatted="false">"附件校驗失敗：{0}"</string>
+    <string name="copy_f6fca3a16787" formatted="false">"備份任務數量太多"</string>
+    <string name="copy_14c2d26931a4" formatted="false">"任務標識重複"</string>
+    <string name="copy_adb4b672b1cb" formatted="false">"重複實例標識衝突"</string>
+    <string name="copy_703d2bf5564a" formatted="false">"待辦索引與內容不一致"</string>
+    <string name="copy_bc62d1b6b936" formatted="false">"工作"</string>
+    <string name="copy_15d208d1b4c9" formatted="false">"生活"</string>
+    <string name="copy_2118cbc10988" formatted="false">"學習"</string>
+    <string name="copy_92c2958ca3b2" formatted="false">"全部日期"</string>
+    <string name="copy_15f26621cdce" formatted="false">"截止時間"</string>
+    <string name="copy_d5f5a7a01073" formatted="false">"今天"</string>
+    <string name="copy_f744e49b97fd" formatted="false">"今天及逾期"</string>
+    <string name="copy_da7ecec544ad" formatted="false">"逾期"</string>
+    <string name="copy_7c525e53e2eb" formatted="false">"未安排"</string>
+    <string name="copy_565d64601d4d" formatted="false">"優先權"</string>
+    <string name="copy_07ec86e0f1d4" formatted="false">"創建時間"</string>
+    <string name="copy_e83654164a44" formatted="false">"名稱不能為空"</string>
+    <string name="copy_54b89f901274" formatted="false">"未分類"</string>
+    <string name="copy_cdb297fa6051" formatted="false">"未分類用於收納沒有分組的待辦，請使用其他名稱"</string>
+    <string name="copy_bbd74b42ac32" formatted="false">"這個名稱已經存在"</string>
+    <string name="copy_24ef36ae15c4" formatted="false">"{0} 年工作日安排未確認，請先在設定中匯入年度日曆"</string>
+    <string name="copy_eeba5c9ff347" formatted="false">"此規則沒有有效發生日期，請調整首次日期或結束條件"</string>
+    <string name="copy_b185c074e86e" formatted="false">"指定延后时间需在未来 7 天内"</string>
+    <string name="copy_b9d8853e0ce7" formatted="false">"已到期"</string>
+    <string name="copy_4f22584c1682" formatted="false">"剩餘 {0} 天"</string>
+    <string name="copy_355fc0d6e3cd" formatted="false">"剩餘 {0} 小時"</string>
+    <string name="copy_12b3f4a16dad" formatted="false">"剩餘 {0} 分鐘"</string>
+    <string name="copy_94dcac0978b9" formatted="false">"请输入标题（最多 500 字）"</string>
+    <string name="copy_5069df792774" formatted="false">"优先级或催办间隔无效"</string>
+    <string name="copy_bc8a95000f81" formatted="false">"重复间隔应为 1–1000"</string>
+    <string name="copy_52d2880d8268" formatted="false">"年度重复间隔最多 100 年"</string>
+    <string name="copy_195e0300c385" formatted="false">"重複次數無效"</string>
+    <string name="copy_c33194be23b6" formatted="false">"重複星期無效"</string>
+    <string name="copy_93a7613f870e" formatted="false">"月週順序無效"</string>
+    <string name="copy_931467630b2e" formatted="false">"月星期無效"</string>
+    <string name="copy_49d985a47306" formatted="false">"最多 20 個提醒，提前時間最多一年"</string>
+    <string name="copy_e54a2ce8b71f" formatted="false">"提醒時間無效"</string>
+    <string name="copy_5367db9bbb2f" formatted="false">"請選擇日期"</string>
+    <string name="copy_738773d86cb1" formatted="false">"重複結束日期不能早於第一期"</string>
+    <string name="copy_f1b55342a763" formatted="false">"獨立提醒最多提前一年"</string>
+    <string name="copy_65de720b8457" formatted="false">"請選擇開始日期"</string>
+    <string name="copy_346d142274fb" formatted="false">"截止時間必須晚於開始時間"</string>
+    <string name="copy_b60c578b678e" formatted="false">"重複待辦需要日期"</string>
+    <string name="copy_8e2bad7ea6ca" formatted="false">"年度或版本無效"</string>
+    <string name="copy_5253f47cb256" formatted="false">"需提供政府網站來源"</string>
+    <string name="copy_d5e960a40846" formatted="false">"日期與年度不一致"</string>
+    <string name="copy_d426d964a1d0" formatted="false">"同一日期不能同時放假和上班"</string>
+    <string name="copy_b75bf007a1e7" formatted="false">"國辦發明電〔2025〕7號"</string>
+    <string name="copy_90d1d9a4a590" formatted="false">"已有一組正在計時，請先返回目前計時"</string>
+    <string name="copy_9d9152e04110" formatted="false">"請先查看並完成上一組的結果"</string>
+    <string name="copy_30e497e039ce" formatted="false">"關聯待辦已完成或刪除，請重新選擇"</string>
+    <string name="copy_41d42ade41e8" formatted="false">"專注"</string>
+    <string name="copy_d1befcabb947" formatted="false">"短暫休息"</string>
+    <string name="copy_d5e1aed34f39" formatted="false">"長休息"</string>
+    <string name="copy_a307261f358d" formatted="false">"自由專注"</string>
+    <string name="copy_60c5316cac48" formatted="false">"本組專注已提前結束"</string>
+    <string name="copy_54d5e204e5a0" formatted="false">"上一版計時已結束"</string>
+    <string name="copy_b37e4de6e3ce" formatted="false">"本組專注已完成"</string>
+    <string name="copy_f2e7f8467db1" formatted="false">"{0}已結束，開始{1}"</string>
+    <string name="copy_0da069aa811a" formatted="false">"目前沒有可調整的專注計劃"</string>
+    <string name="copy_9f1e90a86098" formatted="false">"總輪數應為 1–99"</string>
+    <string name="copy_ab43b4eee272" formatted="false">"新輪數不大於已完成輪數，需確認後提早結束"</string>
+    <string name="copy_9a86da03a656" formatted="false">"專注計時"</string>
+    <string name="copy_22910666c60b" formatted="false">"顯示專注或休息階段與剩餘時間"</string>
+    <string name="copy_a945f9876c6b" formatted="false">"番茄鐘結束提醒"</string>
+    <string name="copy_b6c7847b3675" formatted="false">"專注或休息結束時提醒"</string>
+    <string name="copy_1dca27a69ae1" formatted="false">"專注中"</string>
+    <string name="copy_7e9d957de79b" formatted="false">"短休息中"</string>
+    <string name="copy_d605f6443279" formatted="false">"長休息中"</string>
+    <string name="copy_a4f06b708c62" formatted="false">"{0} · 已暫停"</string>
+    <string name="copy_94e854bb2b65" formatted="false">"{0}\n本階段結束後查看結果"</string>
+    <string name="copy_568c1e74fb06" formatted="false">"剩餘時間"</string>
+    <string name="copy_05122b0c8ce0" formatted="false">"剩餘 {0}"</string>
+    <string name="copy_8f168e0bb7ea" formatted="false">"{0}\n剩餘 {1}"</string>
+    <string name="copy_8d12fc0d4eb2" formatted="false">"暫停"</string>
+    <string name="copy_7c9691192f1b" formatted="false">"繼續"</string>
+    <string name="copy_8696f3b50fd9" formatted="false">"{0}已結束"</string>
+    <string name="copy_523fb6184d48" formatted="false">"{0} 秒"</string>
+    <string name="copy_c65627ead130" formatted="false">"{0} 分鐘"</string>
+    <string name="copy_cbdefbb50780" formatted="false">"{0} · 完成 {1} 輪 · {2} 專注"</string>
+    <string name="copy_ab246190e3c4" formatted="false">"{0} · {1}正在計時"</string>
+    <string name="copy_66f401e484b5" formatted="false">"點擊看番茄鐘"</string>
+    <string name="copy_3bd1735392fa" formatted="false">"第 {0} / {1} 輪專注"</string>
+    <string name="copy_74af7bda1721" formatted="false">"已完成 {0} / {1} 輪專注"</string>
+    <string name="copy_217cfe7db1e3" formatted="false">"跟隨系統"</string>
+    <string name="copy_9937e365aaf3" formatted="false">"簡體中文"</string>
+    <string name="copy_1c95ab9b144e" formatted="false">"繁體中文"</string>
+    <string name="copy_77710aedc74e" formatted="false">"日本語"</string>
+    <string name="copy_1625179badc0" formatted="false">"月"</string>
+    <string name="copy_85217f7aff77" formatted="false">"日"</string>
+    <string name="copy_9b56bad3d3c6" formatted="false">"待辦提醒"</string>
+    <string name="copy_3ae8b0a8a544" formatted="false">"有待辦事項需要處理"</string>
+    <string name="copy_2b4df9eea51c" formatted="false">"正在讀取提醒…"</string>
+    <string name="copy_1be1416e08a8" formatted="false">"請解鎖查看待辦"</string>
+    <string name="copy_b88f02974ea0" formatted="false">"上一項"</string>
+    <string name="copy_5ac26f694d7a" formatted="false">"{0}/{1} 項提醒"</string>
+    <string name="copy_f8baad25a051" formatted="false">"下一項"</string>
+    <string name="copy_c0b3fbff51cc" formatted="false">"完成"</string>
+    <string name="copy_1acbfd6b9c0f" formatted="false">"稍後 {0} 分鐘"</string>
+    <string name="copy_118d9c4da3a5" formatted="false">"停止響鈴"</string>
+    <string name="copy_38844b135cf7" formatted="false">"更多"</string>
+    <string name="copy_99a129116543" formatted="false">"待辦詳情"</string>
+    <string name="copy_59cde070b585" formatted="false">"選擇延遲時間"</string>
+    <string name="copy_7e68aa2516e5" formatted="false">"停止本期後續提醒"</string>
+    <string name="copy_aae244afe6cc" formatted="false">"跳過本期"</string>
+    <string name="copy_b033a8231037" formatted="false">"通知未開啟"</string>
+    <string name="copy_2783e2ab39ba" formatted="false">"準確提醒未開啟，提醒可能延遲"</string>
+    <string name="copy_28e0395d53b6" formatted="false">"強提醒通知頻道未允許彈出"</string>
+    <string name="copy_87cd564b7bd9" formatted="false">"全螢幕提醒權限未開啟"</string>
+    <string name="copy_e5c7d10cf609" formatted="false">"上層顯示權限未開啟"</string>
+    <string name="copy_f3a03c4259d0" formatted="false">"鬧鐘音量為零"</string>
+    <string name="copy_e910f6aa132c" formatted="false">"普通提醒通知頻道已關閉"</string>
+    <string name="copy_ac5b18ecddcd" formatted="false">"未能開啟系統設置，請手動進入設定搜尋「待辦」。"</string>
+    <string name="copy_a35c13292047" formatted="false">"小米 / Redmi / POCO"</string>
+    <string name="copy_be548deba4a0" formatted="false">"榮耀"</string>
+    <string name="copy_5ed54f93d640" formatted="false">"一加"</string>
+    <string name="copy_cde6f1cf9f0d" formatted="false">"其他品牌"</string>
+    <string name="copy_8f330c4b3ded" formatted="false">"自啟動與背景運行"</string>
+    <string name="copy_2ee9216bc618" formatted="false">"在設定中搜尋“自啟動”，允許待辦自啟動；在應用電池設定中按需選擇無限制。"</string>
+    <string name="copy_827c9b6dfd42" formatted="false">"後台彈出與鎖定螢幕顯示"</string>
+    <string name="copy_443d4e2783e4" formatted="false">"在應用程式權限或其他權限中檢查後台彈出式介面、鎖定螢幕顯示；強烈提醒還需檢查顯示在其他應用程式上層。"</string>
+    <string name="copy_e69968577d33" formatted="false">"最近任務"</string>
+    <string name="copy_62d102f718cd" formatted="false">"如提醒仍受後台清理影響，可在最近任務中鎖定待辦。"</string>
+    <string name="copy_6120f3900439" formatted="false">"自啟動"</string>
+    <string name="copy_a7d591a2d135" formatted="false">"在設定中搜尋“自啟動”，或進入應用程式與權限、權限管理，允許待辦自啟動。"</string>
+    <string name="copy_5eb2f18cda40" formatted="false">"後台耗電管理"</string>
+    <string name="copy_aae00a44b7e7" formatted="false">"在電池設定中尋找後台耗電管理 / 後台高耗電，允許待辦繼續在背景運作。"</string>
+    <string name="copy_d7a747102b76" formatted="false">"通知與後台顯示"</string>
+    <string name="copy_c6008548e8bb" formatted="false">"在應用通知設定中檢查提醒分類、鎖定畫面與懸浮通知；強烈提醒檢查後台彈出或懸浮窗設定。"</string>
+    <string name="copy_823dd38da929" formatted="false">"應用程式啟動管理"</string>
+    <string name="copy_8528ca249ba6" formatted="false">"在設定中搜尋“應用程式啟動管理”，將待辦改為手動管理，檢查允許自啟動、關聯啟動和背景活動。"</string>
+    <string name="copy_611a29319d5e" formatted="false">"電池與最近任務"</string>
+    <string name="copy_2d1d47994178" formatted="false">"檢查後台限制；需要時在多任務介面鎖定待辦。"</string>
+    <string name="copy_d9a3e7077fa4" formatted="false">"通知與顯示"</string>
+    <string name="copy_fc0759554c4b" formatted="false">"檢查提醒分類、鎖定畫面與橫幅通知；強烈提醒檢查顯示在其他應用程式上層。"</string>
+    <string name="copy_056b8ecbdbdf" formatted="false">"自啟動與關聯啟動"</string>
+    <string name="copy_9dbf1873d95f" formatted="false">"在設定中搜尋“自啟動”或“應用程式啟動”，在目前系統提供的應用程式管理選項中允許待辦運行。"</string>
+    <string name="copy_ce4fa29cf7ec" formatted="false">"應用電池管理"</string>
+    <string name="copy_e7ae0a239642" formatted="false">"從應用程式詳情尋找電池使用或耗電管理，依實際選單允許背景活動；檢查自動優化是否限制提醒。"</string>
+    <string name="copy_bad95d0c146b" formatted="false">"檢查提醒分類、鎖定畫面與橫幅通知；強烈提醒檢查懸浮窗及後台彈出選項（如係統提供）。"</string>
+    <string name="copy_517484e7f247" formatted="false">"後台運行"</string>
+    <string name="copy_223ebc055cfb" formatted="false">"從應用程式詳情進入電池或後台活動設置，檢查是否限制待辦運行。"</string>
+    <string name="copy_61c609e185f4" formatted="false">"檢查提醒分類、鎖定畫面及彈出通知；強烈提醒檢查特殊顯示權限。"</string>
+    <string name="copy_52fdbbaeda4c" formatted="false">"待辦"</string>
+    <string name="copy_0c184871f658" formatted="false">"昨天"</string>
+    <string name="copy_b1d841b978fb" formatted="false">"明天"</string>
+    <string name="copy_3af10e41b881" formatted="false">"M月d日"</string>
+    <string name="copy_e4425c70f88c" formatted="false">"yyyy年M月d日"</string>
+    <string name="copy_bc1998527e22" formatted="false">"（全天）"</string>
+    <string name="copy_36ea314015fd" formatted="false">"截止{0}{1} · {2}"</string>
+    <string name="copy_326a19bcba2e" formatted="false">"延遲提醒"</string>
+    <string name="copy_036405eba3a5" formatted="false">"普通待辦提醒"</string>
+    <string name="copy_8c54ad12120d" formatted="false">"鬧鐘式提醒"</string>
+    <string name="copy_996bcf91877b" formatted="false">"由應用程式播放鬧鐘鈴聲；權限允許時自動顯示全螢幕提醒"</string>
+    <string name="copy_ca5d9106b90c" formatted="false">"有待辦到期"</string>
+    <string name="copy_d9a51b8ccae3" formatted="false">"解鎖後查看待辦內容"</string>
+    <string name="copy_ba8ec4237ab5" formatted="false">"待辦到期"</string>
+    <string name="copy_876d80cccc0c" formatted="false">"延遲"</string>
+    <string name="copy_879d8543c3f3" formatted="false">"稍後提醒"</string>
+    <string name="copy_56f252b08c5a" formatted="false">"關閉提醒"</string>
+    <string name="copy_306954a70509" formatted="false">"通知未獲準或發送失敗"</string>
+    <string name="copy_bd60bff394f6" formatted="false">"強提醒服務未啟動，請開啟應用程式檢查權限"</string>
+    <string name="copy_f56b5260e13e" formatted="false">"未安排截止時間"</string>
+    <string name="copy_8ae2c2b57311" formatted="false">"{0} · 全天"</string>
+    <string name="copy_c50fa44962c1" formatted="false">" · 還有 {0} 項提醒"</string>
+    <string name="copy_3278eee86af6" formatted="false">"待辦 · {0}"</string>
+    <string name="copy_48628cf034f0" formatted="false">"雙方已確認配對碼，正在繼續…"</string>
+    <string name="copy_29c63d1029c3" formatted="false">"本機已確認，等待對方確認配對碼…"</string>
+    <string name="copy_2686cf4c0b1b" formatted="false">"請連接相同 Wi-Fi、熱點或區域網路；訪客網路可能禁止裝置互訪"</string>
+    <string name="copy_48b768778eac" formatted="false">"雙方開啟此頁面後連接，每次接收都需要確認。"</string>
+    <string name="copy_b32f226516c8" formatted="false">"正在連接選取的裝置…"</string>
+    <string name="copy_c88e5827c4c6" formatted="false">"這是本機二維碼，請掃描另一台設備"</string>
+    <string name="copy_d0c9670cf56b" formatted="false">"設備無法連接，請檢查同一區域網路、網路隔離及雙方頁面是否保持開啟"</string>
+    <string name="copy_9b33c60b3d43" formatted="false">"對方取消了配對"</string>
+    <string name="copy_6e27d220b1ba" formatted="false">"對方已確認，請你核對配對碼後確認。"</string>
+    <string name="copy_134cec519144" formatted="false">"已取消配對"</string>
+    <string name="copy_110925d43d6a" formatted="false">"選擇本機要傳送的內容。刪除記錄必須單獨勾選。"</string>
+    <string name="copy_09bc25e9a4a9" formatted="false">"裝置身分不匹配，請重新配對"</string>
+    <string name="copy_29ae01efc4a8" formatted="false">"請將雙方應用程式升級至 V1.1.0-beta2 或更高版本後重新連接"</string>
+    <string name="copy_082d0f2183d4" formatted="false">"配對二維碼已過期，請重新掃描"</string>
+    <string name="copy_7bcfcdd23718" formatted="false">"已配對設備也需要雙方確認本次配對碼。"</string>
+    <string name="copy_19b445d0e53c" formatted="false">"請檢查兩台裝置顯示的六位配對碼一致，再各自點選確認。"</string>
+    <string name="copy_fce24ff3e43d" formatted="false">"等待對方選擇內容…"</string>
+    <string name="copy_a4219b32756d" formatted="false">"正在發送待辦與分組內容…"</string>
+    <string name="copy_5785917abff8" formatted="false">"正在接收對方內容…"</string>
+    <string name="copy_4c84ff45df0a" formatted="false">"正在接收待辦與分組內容…"</string>
+    <string name="copy_c48dee8399cc" formatted="false">"正在傳送本機內容…"</string>
+    <string name="copy_133ccfc2891a" formatted="false">"正在比對待辦與分組…"</string>
+    <string name="copy_2c13aa045aaa" formatted="false">"對方發送了未選擇的待辦"</string>
+    <string name="copy_72a00be31a90" formatted="false">"比較雙方內容，逐項決定衝突處理方式。"</string>
+    <string name="copy_8739d0d0f771" formatted="false">"核對本次同步結果，然後發送給對方確認。"</string>
+    <string name="copy_19bf05c94fdb" formatted="false">"已取消同步"</string>
+    <string name="copy_a28edd4cd069" formatted="false">"等待對方確認同步預覽…"</string>
+    <string name="copy_56f35743eedc" formatted="false">"對方取消了同步，待辦尚未寫入"</string>
+    <string name="copy_e260ebab388a" formatted="false">"等待發起方處理衝突…"</string>
+    <string name="copy_a2e20918cd78" formatted="false">"同步計劃校驗失敗，未寫入數據"</string>
+    <string name="copy_1ef46c20faf9" formatted="false">"請核對發起方處理後的結果。確認後才傳送附件並寫入待辦。"</string>
+    <string name="copy_e14df74d116a" formatted="false">"已取消同步，待辦尚未寫入"</string>
+    <string name="copy_1c36a5d66787" formatted="false">"雙方有資料變化，請重新同步"</string>
+    <string name="copy_898c320c3f44" formatted="false">"正在檢查本機附件…"</string>
+    <string name="copy_035312fe1824" formatted="false">"正在校驗並儲存附件…"</string>
+    <string name="copy_c1e85018ace2" formatted="false">"附件保存失敗"</string>
+    <string name="copy_3930c2bb559e" formatted="false">"等待對方保存並確認…"</string>
+    <string name="copy_77a9e66de713" formatted="false">"正在保存本機待辦與分組…"</string>
+    <string name="copy_207cf3e6eca3" formatted="false">"等待發起方提交同步…"</string>
+    <string name="copy_537a87a42a84" formatted="false">"本機已保存，等待對方確認…"</string>
+    <string name="copy_35cb9dc5c7e1" formatted="false">"雙方已儲存，正在核對同步結果…"</string>
+    <string name="copy_947e8cc1c442" formatted="false">"同步完成。已過去的提醒不會補發，未來提醒依本機權限安排。"</string>
+    <string name="copy_2cd0f3be8738" formatted="false">"取消"</string>
+    <string name="copy_d3fcfe869cdb" formatted="false">"同步中斷。最後階段："</string>
+    <string name="copy_d8252ad9f989" formatted="false">"連線未正常結束，請核對雙方資料。"</string>
+    <string name="copy_b2a01d157dbe" formatted="false">"無需發送新附件"</string>
+    <string name="copy_2cbb375ba543" formatted="false">"正在發送附件…"</string>
+    <string name="copy_8a30203a41d1" formatted="false">"對方請求了未選擇的附件"</string>
+    <string name="copy_4d313c0487ea" formatted="false">"本機附件缺失或損壞，請修復後重試"</string>
+    <string name="copy_d2bb78d0eb84" formatted="false">"無需接收新配件"</string>
+    <string name="copy_a7499dcc602b" formatted="false">"正在接收併校驗附件…"</string>
+    <string name="copy_df9fa037ea7d" formatted="false">"應用程式已離開前台，本次同步已停止。"</string>
+    <string name="copy_28c6d9ec9cdc" formatted="false">"已取消本次同步。"</string>
+    <string name="copy_c65a2f749015" formatted="false">"可能已在一端寫入，請重新連接並核對雙方資料。"</string>
+    <string name="copy_c58610600f3a" formatted="false">"尚未開始寫入待辦與分組。"</string>
+    <string name="copy_67eac0480306" formatted="false">"連線逾時，請確認對方仍開啟同步頁面"</string>
+    <string name="copy_2c1efe1e885b" formatted="false">"加密連線校驗失敗，請檢查雙方裝置時間並重新配對"</string>
+    <string name="copy_f733f213431d" formatted="false">"區域網路存取被系統拒絕，請檢查網路權限"</string>
+    <string name="copy_351b02996776" formatted="false">"同步連線中斷或資料校驗失敗"</string>
+    <string name="copy_4c063869d75c" formatted="false">"。連線可能在一端寫入後中斷，請重新連接核對結果；不要重複手動匯入。"</string>
+    <string name="copy_9fcaa19caad6" formatted="false">"。確認之前不會寫入待辦資料。"</string>
+    <string name="copy_7491318b83e3" formatted="false">"請將雙方應用程式升級至 V1.1.0-beta2 或更高版本後重新掃碼"</string>
+    <string name="copy_72899886740a" formatted="false">"二維碼必須指向區域網路設備"</string>
+    <string name="copy_bdbe0807a348" formatted="false">"不是本應用程式的配對二維碼"</string>
+    <string name="copy_c41a18d015c8" formatted="false">"同步協定步驟不一致"</string>
+    <string name="copy_3f29b4201af8" formatted="false">"本次內容過多，請分批同步"</string>
+    <string name="copy_f4612962cbcf" formatted="false">"同步資料長度無效"</string>
+    <string name="copy_2b510aeebd18" formatted="false">"附件傳輸中斷，未收到完整文件"</string>
+    <string name="copy_30153015e80d" formatted="false">"附件校驗失敗，尚未寫入待辦"</string>
+    <string name="copy_c9bb4f676c54" formatted="false">"發送資料逾時，請檢查對方連接"</string>
+    <string name="copy_053461ce86d2" formatted="false">"成功"</string>
+    <string name="copy_28384d7afd2e" formatted="false">"失敗"</string>
+    <string name="copy_f9d19345a067" formatted="false">"中斷"</string>
+    <string name="copy_b2a9bea70745" formatted="false">"進程在同步結束前退出，最終結果尚未確認，請檢查雙方資料。"</string>
+    <string name="copy_f28461bb49c8" formatted="false">"已完成"</string>
+    <string name="copy_fb7e71452c04" formatted="false">"結果未知"</string>
+    <string name="copy_231fe2204265" formatted="false">"未執行"</string>
+    <string name="copy_2f9daa828907" formatted="false">"刪除"</string>
+    <string name="copy_0006d696d8e1" formatted="false">"新增"</string>
+    <string name="copy_37090f456516" formatted="false">"修改"</string>
+    <string name="copy_693ffaf442d8" formatted="false">"上次同步未正常結束。已確認的寫入會標為已完成，其餘請核對雙方資料。"</string>
+    <string name="copy_8923b3572895" formatted="false">"已刪除 · {0}"</string>
+    <string name="copy_b90adabf1da5" formatted="false">"已刪除的{0} · {1}"</string>
+    <string name="copy_399ee6934772" formatted="false">"分組"</string>
+    <string name="copy_2456d25d0190" formatted="false">"{0} 年工作日行事曆"</string>
+    <string name="copy_53dcb88604db" formatted="false">"同步身分無效"</string>
+    <string name="copy_f0ff899e7cc1" formatted="false">"同步分組必須使用關聯身份"</string>
+    <string name="copy_0a192383fdae" formatted="false">"附件描述無效"</string>
+    <string name="copy_6668f82774a2" formatted="false">"請先處理全部衝突"</string>
+    <string name="copy_5fe7c11e7085" formatted="false">"年度日曆只能保留一個版本"</string>
+    <string name="copy_da63dd2e83e3" formatted="false">"（副本 {0}）"</string>
+    <string name="copy_858722fb4e85" formatted="false">"不支援的副本"</string>
+    <string name="copy_ce814ccb4537" formatted="false">"預覽期間本機資料發生變化，請重新同步"</string>
+    <string name="copy_01438a07fcc5" formatted="false">"分組名稱衝突，請重新選擇處理方式"</string>
+    <string name="copy_4c8900527d9f" formatted="false">"分類關聯缺失"</string>
+    <string name="copy_d78171a4c0d4" formatted="false">"標籤關聯缺失"</string>
+    <string name="copy_d2a5f0da30ab" formatted="false">"缺少重複規則所需的工作日日曆"</string>
+    <string name="copy_5905f6d4a94e" formatted="false">"待辦規則缺失"</string>
+    <string name="copy_4d0d348e9dc9" formatted="false">"附件未完成傳輸"</string>
+    <string name="copy_e23237c9557a" formatted="false">"繁體中文、英語、日語語言選項"</string>
+    <string name="copy_37a693925054" formatted="false">"修復"</string>
+    <string name="copy_26139254df02" formatted="false">"「液態玻璃」主題下方首頁底部操作列（四聯功能列）跟手控制邊緣的折射效果消失的問題"</string>
+    <string name="copy_b1e8ff839326" formatted="false">"「待辦專注統計」功能"</string>
+    <string name="copy_1ef7e9ff591d" formatted="false">"「專注結束後快速完成待辦」功能"</string>
+    <string name="copy_bbf63fe0987b" formatted="false">"“區域網路同步歷史”功能"</string>
+    <string name="copy_e1d83f877f7f" formatted="false">"最佳化"</string>
+    <string name="copy_68f138e4b925" formatted="false">"「關於」頁面換新"</string>
+    <string name="copy_3702149ffd9f" formatted="false">"新增液態玻璃與磨砂玻璃材質主題，Android 13 以上可在設定中切換；材質預覽採用真實組件和柔和流動背景。"</string>
+    <string name="copy_fe1ffe9a4147" formatted="false">"新增專注番茄鐘，支援自訂時間、關聯待辦、專注標題、重複輪數、全螢幕計時、自動階段切換及專注記錄。"</string>
+    <string name="copy_087c6501c2fd" formatted="false">"新增待辦事項完成熱力圖，支援查看最近 12 個月的完成情況及每日完成事項。"</string>
+    <string name="copy_4e9326253261" formatted="false">"新增附件中心，統一管理文件來源、關聯待辦、分享匯出和保留 7 天的附件回收站。"</string>
+    <string name="copy_2625127055e9" formatted="false">"優化底欄按壓跟手效果、專注頁面與更多選單的佈局和互動體驗。"</string>
+    <string name="copy_b8c7beb3ece8" formatted="false">"調整專注 Live Updates 緊湊信息，專注時顯示“專注中”，休息時顯示對應狀態；展開通知保留剩餘倒數計時。"</string>
+    <string name="copy_942bbd5bd2f9" formatted="false">"Android 13 以下隱藏「材質主題」入口，並固定使用磨砂玻璃主題，繼續採用實色相容外觀。"</string>
+    <string name="copy_52d25a9e30ba" formatted="false">"關於"</string>
+    <string name="copy_a26425ec0b8e" formatted="false">"目前應用圖示"</string>
+    <string name="copy_a4556dce71af" formatted="false">"讓每一天，更有條理。"</string>
+    <string name="copy_1acda6ce5433" formatted="false">"預發布"</string>
+    <string name="copy_93a48223a516" formatted="false">"正式版"</string>
+    <string name="copy_7f68ebad19ba" formatted="false">"檢查更新"</string>
+    <string name="copy_de6811e73d40" formatted="false">"更新日誌"</string>
+    <string name="copy_a55f5981d5c1" formatted="false">"V2.0.0 · 正式版"</string>
+    <string name="copy_cb2bec93a8f8" formatted="false">"更新設定"</string>
+    <string name="copy_68cd8c0b232a" formatted="false">"致謝與開源許可"</string>
+    <string name="copy_f9751e177fcf" formatted="false">"特別感謝"</string>
+    <string name="copy_75d82736a9cc" formatted="false">"用戶 Rihang737"</string>
+    <string name="copy_11f5f02e9017" formatted="false">"開源專案"</string>
+    <string name="copy_a99474f206d1" formatted="false">"開源元件與許可"</string>
+    <string name="copy_d758b4d9f1c8" formatted="false">"重新觀看功能引導"</string>
+    <string name="copy_7ff74ec6e8da" formatted="false">"待辦 · 用清晰的待辦與提醒，安排每一天"</string>
+    <string name="copy_187b02ba7a20" formatted="false">"資料保存在本機"</string>
+    <string name="copy_3fd47edce45b" formatted="false">"關閉"</string>
+    <string name="copy_df647b73b990" formatted="false">"已展開"</string>
+    <string name="copy_ee60469308d3" formatted="false">"已折疊"</string>
+    <string name="copy_b6050ccef309" formatted="false">"回上一頁"</string>
+    <string name="copy_4b29ce8e4093" formatted="false">"取消編輯"</string>
+    <string name="copy_5d5736a4015e" formatted="false">"全部附件"</string>
+    <string name="copy_4d690d9bb398" formatted="false">"所有類型"</string>
+    <string name="copy_b35798841847" formatted="false">"附件已匯出"</string>
+    <string name="copy_2c87b282d9f2" formatted="false">"附件讀取失敗"</string>
+    <string name="copy_fa48e8938940" formatted="false">"使用中"</string>
+    <string name="copy_74d87a481b5d" formatted="false">"待辦回收站"</string>
+    <string name="copy_b2e145d39a89" formatted="false">"附件回收站"</string>
+    <string name="copy_d24c10d37db0" formatted="false">"圖片"</string>
+    <string name="copy_c20f7618d330" formatted="false">"影片"</string>
+    <string name="copy_296c632ec857" formatted="false">"音訊"</string>
+    <string name="copy_09e5fa69b799" formatted="false">"文件與其他"</string>
+    <string name="copy_2f38d5e75875" formatted="false">"附件詳情"</string>
+    <string name="copy_95d30bca3924" formatted="false">"已選 {0} 項"</string>
+    <string name="copy_6cc77ae8b906" formatted="false">"附件中心"</string>
+    <string name="copy_3a5040b68abf" formatted="false">"全選"</string>
+    <string name="copy_461e085d5ca2" formatted="false">"多選"</string>
+    <string name="copy_9f9e191e6581" formatted="false">"該附件已被清理或關聯已變更。"</string>
+    <string name="copy_8b33fb525348" formatted="false">"返回附件中心"</string>
+    <string name="copy_6a06f79a96b8" formatted="false">"文件與空間"</string>
+    <string name="copy_c1ecd83cab1a" formatted="false">"實際佔用"</string>
+    <string name="copy_dfb5fb063d55" formatted="false">"同一文件合併展示，空間依實際文件去重統計。"</string>
+    <string name="copy_cdd029f1546b" formatted="false">"搜尋文件、待辦或來源"</string>
+    <string name="copy_9a8457b3dc84" formatted="false">"文件類型"</string>
+    <string name="copy_7ec8487372dd" formatted="false">"{0} 個文件"</string>
+    <string name="copy_a0ee79519814" formatted="false">"解除的關聯保留 7 天。到期即不可恢復，系統允許在後台運行時清理；仍被其他待辦引用的文件保留。"</string>
+    <string name="copy_02bf66a1e360" formatted="false">"清空附件回收站"</string>
+    <string name="copy_b8784c8dd563" formatted="false">"重試"</string>
+    <string name="copy_099b0fedd0eb" formatted="false">"暫無附件"</string>
+    <string name="copy_28f1c917655d" formatted="false">"沒有符合的附件"</string>
+    <string name="copy_e9b201c28bf4" formatted="false">"在待辦中新增圖片或文件後，可在此統一管理。"</string>
+    <string name="copy_e0534b8a4e46" formatted="false">"恢復"</string>
+    <string name="copy_4e01a4d26a03" formatted="false">"永久刪除"</string>
+    <string name="copy_ca8bc647daf3" formatted="false">"已移除 {0} 處附件關聯，可在附件回收站恢復"</string>
+    <string name="copy_89df091d4f82" formatted="false">"永久刪除 {0} 個檔案的回收記錄？"</string>
+    <string name="copy_1df81484f561" formatted="false">"確認永久刪除"</string>
+    <string name="copy_080043406998" formatted="false">"此操作不可恢復。仍被待辦或重複規則引用的文件保留。"</string>
+    <string name="copy_6ceea3a04cd5" formatted="false">"已永久刪除 {0} 筆附件回收記錄"</string>
+    <string name="copy_2e87081fa2f0" formatted="false">"已恢復 {0} 處附件關聯；無法復原的記錄仍保留，可選擇其他待辦或匯出"</string>
+    <string name="copy_a3a3524b8a17" formatted="false">"原待辦已不存在，請選擇其他待辦或匯出文件"</string>
+    <string name="copy_5671014c49df" formatted="false">"無法預覽這張圖片，可匯出後使用其他應用程式查看。"</string>
+    <string name="copy_1eb05d311508" formatted="false">"關閉預覽"</string>
+    <string name="copy_568b673f1157" formatted="false">"多選附件"</string>
+    <string name="copy_18d88ff265d2" formatted="false">"文件缺失，可移除關聯"</string>
+    <string name="copy_4ce6e5627da1" formatted="false">"{0} 筆回收記錄 · 最早 {1} 清理"</string>
+    <string name="copy_720412db94e7" formatted="false">"{0} 處關聯"</string>
+    <string name="copy_7b1e6e43e319" formatted="false">" · 含待辦回收站"</string>
+    <string name="copy_a737fd72b016" formatted="false">"已選取"</string>
+    <string name="copy_0e0c21de6988" formatted="false">"未選取"</string>
+    <string name="copy_800e19b42961" formatted="false">"文件訊息"</string>
+    <string name="copy_84a87cde9320" formatted="false">"獲取方式"</string>
+    <string name="copy_ec33a2bfde0a" formatted="false">"文件已缺失"</string>
+    <string name="copy_dcf709c5cb33" formatted="false">"預覽／打開"</string>
+    <string name="copy_2f76d2c42024" formatted="false">"匯出到設備"</string>
+    <string name="copy_132cfea0ff8a" formatted="false">"目前關聯 · {0} 處"</string>
+    <string name="copy_58956d29f098" formatted="false">"目前沒有可定位的待辦期次；可在刪除關聯時單獨管理此規則的附件。"</string>
+    <string name="copy_8d7e6f6d4c11" formatted="false">"已移除的關聯"</string>
+    <string name="copy_4be67edb92f8" formatted="false">"刪除於 {0} · {1} 到期"</string>
+    <string name="copy_712d68c2afcf" formatted="false">"另有 {0} 處關聯，恢復時一併處理。"</string>
+    <string name="copy_5d35eb4c35a8" formatted="false">"恢復附件關聯"</string>
+    <string name="copy_5c8e8291b376" formatted="false">"永久刪除回收記錄"</string>
+    <string name="copy_eb0b3329ebf0" formatted="false">"刪除附件關聯"</string>
+    <string name="copy_16f334f19f3a" formatted="false">"選擇受影響的待辦或重複規則。刪除後可在附件回收站恢復，保留 7 天。未勾選的關聯不變。"</string>
+    <string name="copy_f4d4bae588c4" formatted="false">"取消全選"</string>
+    <string name="copy_316526557574" formatted="false">"選擇全部關聯（含待辦回收站）"</string>
+    <string name="copy_40313f17db2a" formatted="false">"移除 {0} 處關聯"</string>
+    <string name="copy_149081054dc2" formatted="false">"預設恢復原關聯，保留待辦原狀態。原待辦已永久刪除時，可選擇其他待辦；也可返回詳情匯出檔案。"</string>
+    <string name="copy_0d7ee0ee3182" formatted="false">"改為恢復原關聯"</string>
+    <string name="copy_9eae0434418b" formatted="false">"選擇其他待辦"</string>
+    <string name="copy_3ee3017b28bc" formatted="false">"搜尋目標待辦"</string>
+    <string name="copy_32279927bbc3" formatted="false">"本次 {0} 個文件；缺失或超過保留期的文件不能恢復。"</string>
+    <string name="copy_51e44d56ec90" formatted="false">"確認恢復"</string>
+    <string name="copy_21cc62dcf662" formatted="false">"M月d日 HH:mm"</string>
+    <string name="copy_81c233a996df" formatted="false">"重複規則"</string>
+    <string name="copy_97139f9a0d64" formatted="false">"後續重複規則"</string>
+    <string name="copy_4fbb4458eb2a" formatted="false">"退出多選"</string>
+    <string name="copy_724dc0cc1f9a" formatted="false">"長按多選 · 點選切換選擇"</string>
+    <string name="copy_a2a0d29b1b2b" formatted="false">"正在載入完整篩選結果…"</string>
+    <string name="copy_c92179b74af6" formatted="false">"取消置頂"</string>
+    <string name="copy_173f88d28ebf" formatted="false">"置頂"</string>
+    <string name="copy_94efe277bf8a" formatted="false">"標記完成"</string>
+    <string name="copy_96f8e7620317" formatted="false">"確認批量刪除"</string>
+    <string name="copy_089708aaace2" formatted="false">"刪除 {0} 項待辦？"</string>
+    <string name="copy_82eb2d3ba27c" formatted="false">"以及另外 {0} 項"</string>
+    <string name="copy_2bf09f2a0d13" formatted="false">"刪除後移入回收站並保留 7 天；僅處理選取的期次，後續重複繼續保留。"</string>
+    <string name="copy_a3ea3c17b401" formatted="false">"確認刪除"</string>
+    <string name="copy_4fd4f40094d4" formatted="false">"正在刪除…"</string>
+    <string name="copy_a6926595ce6b" formatted="false">"取消刪除"</string>
+    <string name="copy_df234fcf7ea6" formatted="false">" · {0} 項安排"</string>
+    <string name="copy_4fc53f5be9c8" formatted="false">"這一天還沒有安排"</string>
+    <string name="copy_8c15c13d8f08" formatted="false">"留一點時間給自己，也可以安排新的待辦"</string>
+    <string name="copy_e5a3b673ed3a" formatted="false">"為這天添加待辦"</string>
+    <string name="copy_2ff932bc6373" formatted="false">"全天事項"</string>
+    <string name="copy_033f07147757" formatted="false">"定時事項"</string>
+    <string name="copy_d1ca633d7826" formatted="false">"完成 {0}"</string>
+    <string name="copy_ca978ba3b1f7" formatted="false">"重新開啟 {0}"</string>
+    <string name="copy_6ebab715a828" formatted="false">"跨日"</string>
+    <string name="copy_558db8d9fad2" formatted="false">"強提醒"</string>
+    <string name="copy_eb0c326b60ae" formatted="false">"已暫停"</string>
+    <string name="copy_13c68d134847" formatted="false">"已逾期"</string>
+    <string name="copy_3ffb92d505ae" formatted="false">"{0}/{1} 子任務"</string>
+    <string name="copy_370fa0acd79f" formatted="false">"重複待辦"</string>
+    <string name="copy_0b97c851e4a7" formatted="false">"全天"</string>
+    <string name="copy_d218c99ef8a3" formatted="false">"{0}月{1}日 — {2}月{3}日"</string>
+    <string name="copy_074183017116" formatted="false">"左右滑動查看整週 · 點擊事項查看詳情"</string>
+    <string name="copy_5c553ec3f6db" formatted="false">"週"</string>
+    <string name="copy_ca0b0bcdbd53" formatted="false">"{0} 年"</string>
+    <string name="copy_2d2b3316b4b0" formatted="false">"上一{0}"</string>
+    <string name="copy_67a63885c72c" formatted="false">"下一{0}"</string>
+    <string name="copy_12bd3e7d2bee" formatted="false">"班"</string>
+    <string name="copy_158000d7736c" formatted="false">"休"</string>
+    <string name="copy_cc0c25cb29e0" formatted="false">"yyyy年M月d日 EEEE"</string>
+    <string name="copy_5d67e3542da1" formatted="false">"，{0} 項待辦"</string>
+    <string name="copy_ccbc7c4b44f3" formatted="false">"調休上班"</string>
+    <string name="copy_956e218d61f6" formatted="false">"法定休假"</string>
+    <string name="copy_70d0c1b33626" formatted="false">"日期"</string>
+    <string name="copy_c098e854e60b" formatted="false">"未確認"</string>
+    <string name="copy_709b90ebf308" formatted="false">"週末"</string>
+    <string name="copy_57b9bda5931b" formatted="false">"全天 · {0} 項待辦"</string>
+    <string name="copy_c4f4f7d3b344" formatted="false">"+{0} 項"</string>
+    <string name="copy_482c1f602357" formatted="false">"重疊安排"</string>
+    <string name="copy_1066f1fdd6d0" formatted="false">" · {0} 項待辦"</string>
+    <string name="copy_60e7cc7a73ce" formatted="false">"{0} 項待辦"</string>
+    <string name="copy_b680986b3d88" formatted="false">"{0} 項完成"</string>
+    <string name="copy_2e41743f7531" formatted="false">"活躍 {0} 天"</string>
+    <string name="copy_51a75f4634df" formatted="false">"一"</string>
+    <string name="copy_a4c3313deb18" formatted="false">"三"</string>
+    <string name="copy_c9b87f516a38" formatted="false">"五"</string>
+    <string name="copy_7bb5de20f656" formatted="false">"{0}月"</string>
+    <string name="copy_0d8d24951747" formatted="false">"完成熱力圖，最近12個月共完成 {0} 項。可使用下方日期按鈕選擇日期。"</string>
+    <string name="copy_aeda05015daf" formatted="false">"已選擇 {0}，完成 {1} 項"</string>
+    <string name="copy_f8b47cee72cd" formatted="false">"顏色由淺到深表示：0項、1項、2至3項、4至7項、8項及以上"</string>
+    <string name="copy_62f99c9a0c50" formatted="false">"少"</string>
+    <string name="copy_1940119f0571" formatted="false">"多"</string>
+    <string name="copy_8b0f9494ec48" formatted="false">"前一天"</string>
+    <string name="copy_af19ac0d4d33" formatted="false">"後一天"</string>
+    <string name="copy_8422c4258492" formatted="false">"下班後去散步"</string>
+    <string name="copy_4e50faa62a4e" formatted="false">"讀幾頁喜歡的書"</string>
+    <string name="copy_12502c5616ef" formatted="false">"每天留一點時間給自己。"</string>
+    <string name="copy_3e4ccd99921d" formatted="false">"示範介面尚未準備好，請重播此步驟。"</string>
+    <string name="copy_698d7282876d" formatted="false">"點選右下角的彩色玻璃按鈕，開始新建待辦。"</string>
+    <string name="copy_a5c28d4dd63d" formatted="false">"填寫標題，簡潔地寫下要做的事。"</string>
+    <string name="copy_da740494c9a6" formatted="false">"設定截止日期和時間。例：明天 18:00。"</string>
+    <string name="copy_80a3e829ef86" formatted="false">"展開提醒時間，設定到期前 10 分鐘提醒。"</string>
+    <string name="copy_5862b5773ff2" formatted="false">"點選右上角的勾號儲存。實際使用時會按需引導開啟提醒權限。"</string>
+    <string name="copy_b5dbff3f7252" formatted="false">"儲存後，待辦會出現在清單中。"</string>
+    <string name="copy_d40d3476155e" formatted="false">"點擊卡片即可查看完整內容。"</string>
+    <string name="copy_4beaf4a26aa5" formatted="false">"詳情中可以查看標題、分類和優先順序。"</string>
+    <string name="copy_be3d53fbd209" formatted="false">"在時間與提醒板塊查看截止時間和提醒點。"</string>
+    <string name="copy_7fac6fc1c0c6" formatted="false">"查看後點擊返回，回到原來的列表位置。"</string>
+    <string name="copy_cb4eebe8e9aa" formatted="false">"向右滑到卡片寬度的三分之一，出現「放手完成」後抬手。"</string>
+    <string name="copy_a0edc3952f91" formatted="false">"完成後會出現「已完成」提示，並提供撤銷入口。"</string>
+    <string name="copy_cb3d2c60b377" formatted="false">"如果不小心標記完成，請及時點擊「撤銷」。"</string>
+    <string name="copy_c152ddc834df" formatted="false">"待辦已恢復，可以繼續處理。實際使用時撤銷提示只會短暫保留。"</string>
+    <string name="copy_ed36e95686ae" formatted="false">"完成狀態儲存失敗，請再次點選「我明白了」。"</string>
+    <string name="copy_e0398ce835bc" formatted="false">"新建你的待辦"</string>
+    <string name="copy_e5b0411f582c" formatted="false">"安排時間與提醒"</string>
+    <string name="copy_df97afe9af08" formatted="false">"查看待辦詳情"</string>
+    <string name="copy_d09a29e2175f" formatted="false">"右滑即可完成"</string>
+    <string name="copy_50218e5125f5" formatted="false">"撤銷與復原"</string>
+    <string name="copy_857c5cb59926" formatted="false">"示範未完成，請重播此步驟。"</string>
+    <string name="copy_f012174f9e88" formatted="false">"功能引導 · {0} / {1}"</string>
+    <string name="copy_60cb0a3c8b08" formatted="false">"暫時退出引導"</string>
+    <string name="copy_056b3b4ed2c0" formatted="false">"正在準備示範…"</string>
+    <string name="copy_714691efed22" formatted="false">"範例演示，不會修改你的待辦或觸發提醒"</string>
+    <string name="copy_47c160e1b3d0" formatted="false">"重播本步驟"</string>
+    <string name="copy_6bdb4435095e" formatted="false">"正在保存…"</string>
+    <string name="copy_ea66d23efe6c" formatted="false">"我明白了"</string>
+    <string name="copy_acfc4e74a650" formatted="false">"下一步"</string>
+    <string name="copy_71951628d19c" formatted="false">"請先看完本步演示"</string>
+    <string name="copy_a00f295cfbb0" formatted="false">"日曆"</string>
+    <string name="copy_c6cfa48fb251" formatted="false">"請輸入有效整數：專注 1–180 分、短休息 1–60 分、長休息 1–120 分、間隔 1–12 輪、總計 1–99 輪"</string>
+    <string name="copy_ce45430cb069" formatted="false">"無法開始，請重試"</string>
+    <string name="copy_e8e80749cf13" formatted="false">"本組已提前結束"</string>
+    <string name="copy_0d5f7c94ee97" formatted="false">"計時已完成"</string>
+    <string name="copy_cf96318bafa7" formatted="false">"{0}已暫停"</string>
+    <string name="copy_eac8b86d36d2" formatted="false">"{0}進行中"</string>
+    <string name="copy_f3b95e600fa7" formatted="false">"你的專注進度已儲存"</string>
+    <string name="copy_2907227ddee0" formatted="false">"已完成 {0}{1} 輪 · {2}"</string>
+    <string name="copy_91554852cd23" formatted="false">"返回計時"</string>
+    <string name="copy_d06bc6efdd8c" formatted="false">"查看結果"</string>
+    <string name="copy_5ff681188c65" formatted="false">"離開全螢幕後繼續計時，階段結束會自動銜接。"</string>
+    <string name="copy_627cdafbe31b" formatted="false">"查看結果並點擊完成後，即可配置新一組專注。"</string>
+    <string name="copy_7718477cf6e3" formatted="false">"專注節奏"</string>
+    <string name="copy_d9f8ba6b642a" formatted="false">"一段專注，一次適時的休息"</string>
+    <string name="copy_9c01acb1a4db" formatted="false">"專注時長（分鐘）"</string>
+    <string name="copy_07e8258655d9" formatted="false">"短休息（分鐘）"</string>
+    <string name="copy_7cbf9db608c6" formatted="false">"長休息（分鐘）"</string>
+    <string name="copy_4e06a2807b69" formatted="false">"專注 / 分"</string>
+    <string name="copy_1b2a5fb9c6a7" formatted="false">"短休息 / 分"</string>
+    <string name="copy_cd03eae1f6d0" formatted="false">"長休息 / 分"</string>
+    <string name="copy_9690bd524cf0" formatted="false">"長休息間隔 / 輪"</string>
+    <string name="copy_359eb10d89b6" formatted="false">"本次總輪數"</string>
+    <string name="copy_63091d69cc3b" formatted="false">"本組 {0} 分鐘專注 · 階段自動銜接"</string>
+    <string name="copy_9e39792b590d" formatted="false">"設定時長與輪數，安排本次專注"</string>
+    <string name="copy_6d3085a847a2" formatted="false">"本次安排"</string>
+    <string name="copy_44d14c89dfa2" formatted="false">"給這段時間一個清晰的目標"</string>
+    <string name="copy_a53a718ab120" formatted="false">"專注標題（選填）"</string>
+    <string name="copy_7af0b9a8f42c" formatted="false">"留空使用關聯待辦事項標題"</string>
+    <string name="copy_082b8bcc948b" formatted="false">"關聯待辦（選填）"</string>
+    <string name="copy_1ff382d3f8d4" formatted="false">"不關聯也可以獨立專注"</string>
+    <string name="copy_a47ec80e50f3" formatted="false">"正在開始…"</string>
+    <string name="copy_70a19605ec9d" formatted="false">"確認並開始專注"</string>
+    <string name="copy_56c5c6a09619" formatted="false">"最後一輪專注後結束 · 計時中可調整輪數"</string>
+    <string name="copy_7584afeca802" formatted="false">"後台提醒未就緒：{0}"</string>
+    <string name="copy_4d3b1ad8c04d" formatted="false">"番茄鐘通知類別被關閉"</string>
+    <string name="copy_4bee8b571272" formatted="false">"準確提醒未開啟，階段切換可能延遲"</string>
+    <string name="copy_4c5087e43fd9" formatted="false">"檢查提醒權限"</string>
+    <string name="copy_e113c7d13e87" formatted="false">"操作失敗，請重試"</string>
+    <string name="copy_b7e691a59567" formatted="false">"本組結果"</string>
+    <string name="copy_cbcc82c19ef8" formatted="false">"休息片刻"</string>
+    <string name="copy_b91579f283ac" formatted="false">"專注空間"</string>
+    <string name="copy_d878efe56016" formatted="false">"返回專注頁"</string>
+    <string name="copy_c414434c0ab6" formatted="false">"調整重複輪數"</string>
+    <string name="copy_a861a8c555a7" formatted="false">"關聯待辦 · {0}"</string>
+    <string name="copy_ca8a6a0de0f1" formatted="false">"上一版計時 · 保留目前階段"</string>
+    <string name="copy_ff9ec1ec1210" formatted="false">"本輪結束，完成整組專注"</string>
+    <string name="copy_f42a61962cbb" formatted="false">"接下來 · {0} {1} 分鐘"</string>
+    <string name="copy_fecf44fadea1" formatted="false">"調整輪數"</string>
+    <string name="copy_b33cc0563cad" formatted="false">"結束本組"</string>
+    <string name="copy_ea240da68564" formatted="false">"本階段結束後查看結果，再配置新一組。"</string>
+    <string name="copy_f15f689c6b97" formatted="false">"放鬆一下，準備好後繼續"</string>
+    <string name="copy_b727644635cb" formatted="false">"專心當下，其他的稍後再說"</string>
+    <string name="copy_eabe37386f2b" formatted="false">"讓注意力休息一下"</string>
+    <string name="copy_9304b63105bd" formatted="false">"已提前結束"</string>
+    <string name="copy_2d545b3943c7" formatted="false">"本階段已結束"</string>
+    <string name="copy_74e3003f580d" formatted="false">"實際專注時長"</string>
+    <string name="copy_e2b9574e1885" formatted="false">"已完成輪數"</string>
+    <string name="copy_a44c044b707c" formatted="false">"記錄已保存，未完成的專注階段不計入完成輪數。"</string>
+    <string name="copy_c8777ca2b1e8" formatted="false">"專注記錄已儲存，關聯待辦的完成狀態保持不變。"</string>
+    <string name="copy_3d72ff2ec580" formatted="false">"結束本組專注？"</string>
+    <string name="copy_7b57eb54b5cd" formatted="false">"目前未完成的專注將按實際時長儲存為中斷；已完成的輪次保留。休息和暫停時間不計入。"</string>
+    <string name="copy_28bed534e816" formatted="false">"確認結束本組"</string>
+    <string name="copy_6a7f18c685f6" formatted="false">"繼續目前計時"</string>
+    <string name="copy_de0cd5a7bc8d" formatted="false">"剩餘 {0} 分 {1} 秒"</string>
+    <string name="copy_4372b8b632cd" formatted="false">"今日專注"</string>
+    <string name="copy_3db2deb72e77" formatted="false">"完成輪數"</string>
+    <string name="copy_ddcf4a8bcfbb" formatted="false">"只記錄投入的時間，不含暫停與休息"</string>
+    <string name="copy_3b4dd0d8e122" formatted="false">"專注記錄"</string>
+    <string name="copy_3eb2f2845265" formatted="false">"從第一段專注開始"</string>
+    <string name="copy_cfbe2d0d7c52" formatted="false">"每一次投入，都值得記錄"</string>
+    <string name="copy_51a031040375" formatted="false">"查看更多記錄"</string>
+    <string name="copy_5c823925111f" formatted="false">"{0} 小時 {1} 分"</string>
+    <string name="copy_ecc44a4e55b9" formatted="false">"提前結束本組？"</string>
+    <string name="copy_927ec5862893" formatted="false">"已完成 {0} 輪，總輪數將改為 {1} 輪。確認後立即結束本組，目前未完成的專注以實際時長儲存為中斷。"</string>
+    <string name="copy_4bbaa8686dbf" formatted="false">"確認提前結束"</string>
+    <string name="copy_3160fc9159f0" formatted="false">"返回修改"</string>
+    <string name="copy_0ba087b831d6" formatted="false">"已完成 {0} 輪。調整總輪數不會重置目前階段和剩餘時間。"</string>
+    <string name="copy_848af5c37432" formatted="false">"本次總輪數（1–99）"</string>
+    <string name="copy_9269c986253c" formatted="false">"請輸入 1–99 的整數"</string>
+    <string name="copy_63c73c4730f4" formatted="false">"應用"</string>
+    <string name="copy_6f0251e273e1" formatted="false">"關聯待辦"</string>
+    <string name="copy_2ff27c4cd719" formatted="false">"搜尋未完成待辦"</string>
+    <string name="copy_faac5559c726" formatted="false">"不關聯待辦，獨立專注"</string>
+    <string name="copy_2c9b44700e40" formatted="false">"沒有找到未完成待辦。"</string>
+    <string name="copy_af90a08fec8e" formatted="false">"加載更多"</string>
+    <string name="copy_69bc6fd84762" formatted="false">"第 {0} 輪 · "</string>
+    <string name="copy_1d0fd5f9336d" formatted="false">"標籤"</string>
+    <string name="copy_515559957fd3" formatted="false">"分類"</string>
+    <string name="copy_24e74914b271" formatted="false">"{0} 個{1}"</string>
+    <string name="copy_823537118321" formatted="false">"編輯 {0}"</string>
+    <string name="copy_c208d87c0687" formatted="false">"刪除分組 {0}"</string>
+    <string name="copy_010f9c39b1c1" formatted="false">"為待辦新增標籤，方便尋找。"</string>
+    <string name="copy_0432f176fb07" formatted="false">"建立分類，整理不同場景的安排。"</string>
+    <string name="copy_040692852ad5" formatted="false">"新標籤"</string>
+    <string name="copy_3d49d9fcb6d1" formatted="false">"新建分組"</string>
+    <string name="copy_0c3b4cf7aa25" formatted="false">"操作失敗"</string>
+    <string name="copy_4c2d848272bb" formatted="false">"新建{0}"</string>
+    <string name="copy_ada049ccb659" formatted="false">"編輯{0}"</string>
+    <string name="copy_d44e9b3d3b31" formatted="false">"名稱"</string>
+    <string name="copy_a3030bf8f16d" formatted="false">"儲存"</string>
+    <string name="copy_64c3878b7399" formatted="false">"刪除“{0}”？"</string>
+    <string name="copy_2fe195aa8da5" formatted="false">"移除這個標籤，已有待辦仍保留。"</string>
+    <string name="copy_f404ea134c8f" formatted="false">"分組中的待辦將移至未分類，已有提醒與歷史保留。"</string>
+    <string name="copy_da9054ac44be" formatted="false">"應用程式語言"</string>
+    <string name="copy_1d891b115a71" formatted="false">"切換後立即生效，專注計時和區域網路同步不會中斷。"</string>
+    <string name="copy_45b4c1eb2456" formatted="false">"不支援的系統語言使用簡體中文"</string>
+    <string name="copy_741100b0f2ac" formatted="false">"傳輸階段已結束。"</string>
+    <string name="copy_b39374c12be7" formatted="false">"掃描另一台裝置的待辦配對二維碼"</string>
+    <string name="copy_0f2215296960" formatted="false">"未授予相機權限，請開啟相機權限後掃碼，或選擇已配對裝置連線。"</string>
+    <string name="copy_ec4895a77c70" formatted="false">"取消本次同步？"</string>
+    <string name="copy_cd34dde11a50" formatted="false">"取消目前連線。若已開始儲存，請重新連接並核對雙方結果。"</string>
+    <string name="copy_5034ddc8102c" formatted="false">"取消同步"</string>
+    <string name="copy_fd4adea33813" formatted="false">"繼續同步"</string>
+    <string name="copy_6ecb847eb4fe" formatted="false">"同步歷史"</string>
+    <string name="copy_58d0399c5d1a" formatted="false">"最近 90 天的本機同步結果"</string>
+    <string name="copy_962d327a5ae0" formatted="false">"區域網路同步"</string>
+    <string name="copy_de32e20193ad" formatted="false">"知道了"</string>
+    <string name="copy_07e55ef4b291" formatted="false">"區域網路存取"</string>
+    <string name="copy_7fbd2b418aaf" formatted="false">"僅在此頁面發現並連接你選擇的設備，資料不會上傳到雲端。"</string>
+    <string name="copy_8dc5f2ab0603" formatted="false">"允許區域網路訪問"</string>
+    <string name="copy_ae5f0898ac61" formatted="false">"開啟系統權限設定"</string>
+    <string name="copy_1722b54d9ca8" formatted="false">"同步方式"</string>
+    <string name="copy_3ca7f17512ba" formatted="false">"本次操作"</string>
+    <string name="copy_3bd92a9264c0" formatted="false">"雙向同步"</string>
+    <string name="copy_5c4d828d44ee" formatted="false">"僅發送"</string>
+    <string name="copy_b431a37597fc" formatted="false">"掃碼連接"</string>
+    <string name="copy_d479643417d6" formatted="false">"掃描對方二維碼"</string>
+    <string name="copy_37a8f8e7708a" formatted="false">"讓另一台裝置掃描此配對二維碼"</string>
+    <string name="copy_2b5b736ca4c9" formatted="false">"掃碼後雙方核對配對碼，並各自點選確認。二維碼僅在本次開啟頁面期間有效。"</string>
+    <string name="copy_e44a5ab7d1c2" formatted="false">"同步預覽"</string>
+    <string name="copy_e735cb1dad78" formatted="false">"本機變更"</string>
+    <string name="copy_112bf21428f3" formatted="false">"{0} 項；對方變更 {1} 項"</string>
+    <string name="copy_cc60a0e60c69" formatted="false">"勾選刪除會將對方對應待辦移入回收站；分類刪除僅移至未分類。重複規則同步後會繼續產生未來期次。"</string>
+    <string name="copy_8a94c4a1cdbd" formatted="false">"本機"</string>
+    <string name="copy_ddfdac569e37" formatted="false">"對方"</string>
+    <string name="copy_6f251056da49" formatted="false">"繼續顯示（還有 {0} 項）"</string>
+    <string name="copy_3b798708cf42" formatted="false">"本機提醒未就緒：{0}。資料仍可同步。"</string>
+    <string name="copy_e9b3388b4271" formatted="false">"發送預覽供對方確認"</string>
+    <string name="copy_75a2b10e3776" formatted="false">"確認接收並同步"</string>
+    <string name="copy_94aa7c80250b" formatted="false">"已傳輸 {0} KB"</string>
+    <string name="copy_51d17c539aa8" formatted="false">"取消本次同步"</string>
+    <string name="copy_678b02618ee7" formatted="false">"同步完成"</string>
+    <string name="copy_328257927000" formatted="false">"同步未完成"</string>
+    <string name="copy_4816b5feb170" formatted="false">"返回設備列表"</string>
+    <string name="copy_218bc702b98d" formatted="false">"重複與提醒規則"</string>
+    <string name="copy_eb0b4e37fd12" formatted="false">"平日日曆"</string>
+    <string name="copy_bf60d69a96ff" formatted="false">"確認配對碼"</string>
+    <string name="copy_e1c88d9cf8e3" formatted="false">"配對碼："</string>
+    <string name="copy_c27909700be7" formatted="false">"請核對兩台裝置上的配對碼一致。雙方都點擊確認後才能繼續。"</string>
+    <string name="copy_fdb94f18c2f0" formatted="false">"已確認，等待對方"</string>
+    <string name="copy_3687f953cfe8" formatted="false">"取消連線"</string>
+    <string name="copy_d56a511f498f" formatted="false">"已確認"</string>
+    <string name="copy_e5d2184f2fed" formatted="false">"等待確認"</string>
+    <string name="copy_0ed3af1e1341" formatted="false">"移除已配對裝置？"</string>
+    <string name="copy_6db162c3ccea" formatted="false">"將移除與 {0} 的配對。待辦和分組不會被刪除，再次連線時需要重新確認配對。"</string>
+    <string name="copy_e961c3f3e875" formatted="false">"移除裝置"</string>
+    <string name="copy_ed269d5a696c" formatted="false">"已配對裝置"</string>
+    <string name="copy_aed4c551c494" formatted="false">"尚無已配對設備。掃碼並在雙方確認配對碼後，會自動記住設備。"</string>
+    <string name="copy_17b2589028e1" formatted="false">"未發現 · 請讓對方開啟同步頁面"</string>
+    <string name="copy_6043b97c2ec8" formatted="false">"可連接"</string>
+    <string name="copy_a5574109f020" formatted="false">"連接"</string>
+    <string name="copy_c55be61cc229" formatted="false">"刪除設備 {0}"</string>
+    <string name="copy_53f886c7bfa9" formatted="false">"選擇同步內容"</string>
+    <string name="copy_b3879f16b046" formatted="false">"發送給 {0}"</string>
+    <string name="copy_d2d3649ee59c" formatted="false">"選擇本機要傳送的內容"</string>
+    <string name="copy_2fe7c38d04ca" formatted="false">"選擇分組會同時選取群組內待辦；刪除記錄需另外勾選。"</string>
+    <string name="copy_a809b09d9825" formatted="false">"搜尋待辦、分組或刪除記錄"</string>
+    <string name="copy_880bc6e9bdd1" formatted="false">"全選內容"</string>
+    <string name="copy_5288519d856d" formatted="false">"清除選擇"</string>
+    <string name="copy_5e415ae2bb86" formatted="false">"待辦事項"</string>
+    <string name="copy_f2cf9101bb2d" formatted="false">"刪除記錄"</string>
+    <string name="copy_9b585259057d" formatted="false">"僅同步已勾選的刪除操作；對方待辦會移入回收站。"</string>
+    <string name="copy_772768f534e3" formatted="false">"{0} 項待辦 · 同時選擇群組內內容"</string>
+    <string name="copy_480da2989ca1" formatted="false">"刪除操作 · 需單獨確認"</string>
+    <string name="copy_425c38816419" formatted="false">"沒有可發送的內容，可保持空選以接收對方的內容。"</string>
+    <string name="copy_44837fd15466" formatted="false">"沒有符合的內容，請調整搜尋關鍵字。"</string>
+    <string name="copy_5e38f9d8d8d8" formatted="false">"確認所選內容"</string>
+    <string name="copy_1a65ac5b8fc1" formatted="false">"處理衝突"</string>
+    <string name="copy_e7bf34973e8b" formatted="false">"{0} 項衝突 · 已處理 {1} 項"</string>
+    <string name="copy_308754957840" formatted="false">"保留本機"</string>
+    <string name="copy_be3f3de24ac5" formatted="false">"採用對方"</string>
+    <string name="copy_9fba03c981e1" formatted="false">"保留兩份"</string>
+    <string name="copy_9e09420bc999" formatted="false">"處理方式"</string>
+    <string name="copy_04fbe1f84206" formatted="false">"待選擇"</string>
+    <string name="copy_138ce70f22f4" formatted="false">"應用在本次同類衝突"</string>
+    <string name="copy_2b82c95569e5" formatted="false">"繼續顯示衝突（還有 {0} 項）"</string>
+    <string name="copy_5cb7a5d5a791" formatted="false">"查看同步預覽"</string>
+    <string name="copy_167e2e484cae" formatted="false">"{0} · 完整備註"</string>
+    <string name="copy_077a6d37719a" formatted="false">"已刪除"</string>
+    <string name="copy_daede9881787" formatted="false">"備註"</string>
+    <string name="copy_b87fe71e1cd2" formatted="false">"閱讀完整備註"</string>
+    <string name="copy_c3405f8c7d9d" formatted="false">"標題"</string>
+    <string name="copy_6320b4a8722a" formatted="false">"狀態"</string>
+    <string name="copy_4d2eb3e4598a" formatted="false">"分組類型"</string>
+    <string name="copy_8445d1bad03f" formatted="false">"無備註"</string>
+    <string name="copy_e87ec60c449c" formatted="false">"已移除分類"</string>
+    <string name="copy_4e61f10b5997" formatted="false">"已移除標籤"</string>
+    <string name="copy_c25b85ec7166" formatted="false">"無標籤"</string>
+    <string name="copy_fb37c61898d5" formatted="false">"截止"</string>
+    <string name="copy_8f5e2b1dc48e" formatted="false">"無日期"</string>
+    <string name="copy_d2bb025a2e51" formatted="false">"開始"</string>
+    <string name="copy_b5d72c5c00f2" formatted="false">"時區"</string>
+    <string name="copy_484d55613910" formatted="false">"無"</string>
+    <string name="copy_aa9e366f68d3" formatted="false">"低"</string>
+    <string name="copy_a567bdaa1136" formatted="false">"中"</string>
+    <string name="copy_b1c27820fec2" formatted="false">"高"</string>
+    <string name="copy_8f29b3132ccf" formatted="false">"提醒"</string>
+    <string name="copy_9545ff3ccb46" formatted="false">"一般通知"</string>
+    <string name="copy_98b552661af4" formatted="false">"提醒時間"</string>
+    <string name="copy_9b3232aca0f3" formatted="false">"{0} {1} 分鐘"</string>
+    <string name="copy_8cfad3d3aca5" formatted="false">"開始前"</string>
+    <string name="copy_ffbb05f871cb" formatted="false">"截止前"</string>
+    <string name="copy_fc7a98a68bf6" formatted="false">"無提醒"</string>
+    <string name="copy_e297fae4731f" formatted="false">"全天提醒時間"</string>
+    <string name="copy_54b068e1aaa9" formatted="false">"催辦間隔"</string>
+    <string name="copy_0b2e7b3846fc" formatted="false">"{0} · 間隔 {1}"</string>
+    <string name="copy_9e2edeb71949" formatted="false">" · 星期 {0}"</string>
+    <string name="copy_9b48f3fde9ae" formatted="false">" · 共 {0} 次"</string>
+    <string name="copy_3ae5435c44b4" formatted="false">" · 截至 {0}"</string>
+    <string name="copy_19dce44e562a" formatted="false">" · 月末"</string>
+    <string name="copy_71fcef1826a7" formatted="false">" · 第 {0} 週／星期 {1}"</string>
+    <string name="copy_188bc79127e8" formatted="false">"清單"</string>
+    <string name="copy_41d52e3839fb" formatted="false">"無清單"</string>
+    <string name="copy_dab990264bb3" formatted="false">"無附件"</string>
+    <string name="copy_4406da63c583" formatted="false">"完成狀態"</string>
+    <string name="copy_6707de42c29d" formatted="false">"未完成"</string>
+    <string name="copy_71e95b289aad" formatted="false">"已跳過"</string>
+    <string name="copy_f50276449943" formatted="false">"結束時間"</string>
+    <string name="copy_fb47db5e65ff" formatted="false">"已置頂"</string>
+    <string name="copy_46609b4aa1ff" formatted="false">"未置頂"</string>
+    <string name="copy_4a59bd0d7fd9" formatted="false">"暫停提醒"</string>
+    <string name="copy_53b3c040d3bd" formatted="false">"未暫停"</string>
+    <string name="copy_1d9f701743a9" formatted="false">"未延後"</string>
+    <string name="copy_21576c3eb322" formatted="false">"未來重複"</string>
+    <string name="copy_ca4d973c0b00" formatted="false">"停止"</string>
+    <string name="copy_72db5c129fd3" formatted="false">"生效範圍"</string>
+    <string name="copy_d4a60e3f7c78" formatted="false">"日曆版本"</string>
+    <string name="copy_69e84c1e259b" formatted="false">"休假日期"</string>
+    <string name="copy_ebdc3594be5c" formatted="false">"不重複"</string>
+    <string name="copy_fd7b67c923cd" formatted="false">"每日"</string>
+    <string name="copy_92845d3b531d" formatted="false">"每週"</string>
+    <string name="copy_68b21af949de" formatted="false">"每月"</string>
+    <string name="copy_3fd8936ffb47" formatted="false">"每年"</string>
+    <string name="copy_fa3094617d23" formatted="false">"法定工作日"</string>
+    <string name="copy_3055a035f0eb" formatted="false">"更新"</string>
+    <string name="copy_01679253dade" formatted="false">"正在同步"</string>
+    <string name="copy_0cceeead9097" formatted="false">"連線與確認"</string>
+    <string name="copy_531e4bdee604" formatted="false">"不限開始"</string>
+    <string name="copy_2dffb30ff752" formatted="false">"不限結束"</string>
+    <string name="copy_5825a3a7afdd" formatted="false">"本次同步已取消"</string>
+    <string name="copy_2d88d503d0ff" formatted="false">"正在發送"</string>
+    <string name="copy_5f8b6cd3635a" formatted="false">"正在接收"</string>
+    <string name="copy_570d60206779" formatted="false">"正在保存"</string>
+    <string name="copy_c412380d930b" formatted="false">"等待對方確認"</string>
+    <string name="copy_322bbee21e17" formatted="false">"正在校驗"</string>
+    <string name="copy_555c343c0c7a" formatted="false">"區域網路同步傳輸"</string>
+    <string name="copy_b978abc53572" formatted="false">"雙方已完成"</string>
+    <string name="copy_db6343cfca18" formatted="false">"需核對"</string>
+    <string name="copy_d79b1d0e5c61" formatted="false">"已結束"</string>
+    <string name="copy_be648fe46b68" formatted="false">"前台同步"</string>
+    <string name="copy_6497b82f90fa" formatted="false">"取消同步確認"</string>
+    <string name="copy_0a041f457ef7" formatted="false">"取消會結束目前連線。若已開始儲存，請重新連接並核對雙方資料。"</string>
+    <string name="copy_25af2a9ae8dd" formatted="false">"雙方已確認完成"</string>
+    <string name="copy_fc0c09b77b9c" formatted="false">"數據向外流動"</string>
+    <string name="copy_2c18e9ff8177" formatted="false">"資料正在匯入"</string>
+    <string name="copy_06f9657bc10f" formatted="false">"寫入本機數據"</string>
+    <string name="copy_36f88f904273" formatted="false">"核對同步狀態"</string>
+    <string name="copy_8a3b38322eac" formatted="false">"此傳輸階段已結束，正在顯示下一步"</string>
+    <string name="copy_eac0c609a506" formatted="false">"本方向附件進度"</string>
+    <string name="copy_30b7a5d7edaa" formatted="false">"當前階段"</string>
+    <string name="copy_694b71bc8013" formatted="false">"處理中"</string>
+    <string name="copy_19c129d4d31e" formatted="false">"傳輸操作已結束。"</string>
+    <string name="copy_aa01e2b2f69a" formatted="false">"正在接收內容，數量將在校驗後確認。"</string>
+    <string name="copy_8701879b4877" formatted="false">"請保持雙方應用在前台打開。本版不提供後台持續同步。"</string>
+    <string name="copy_c8110901222b" formatted="false">"本次實際變更"</string>
+    <string name="copy_52bc75cb7a62" formatted="false">"發送 · 對方應用"</string>
+    <string name="copy_c2f394ed2f0e" formatted="false">"接收 · 本機應用"</string>
+    <string name="copy_ab5879530aef" formatted="false">"附件：已發送 {0} 個（{1}），已接收並校驗 {2} 個（{3}）"</string>
+    <string name="copy_1fa6970b768f" formatted="false">"已存在且校驗一致的附件不重複傳輸。"</string>
+    <string name="copy_6062a8af951b" formatted="false">"分組關聯調整不重複計入待辦更新。"</string>
+    <string name="copy_2c1d5a1a69b4" formatted="false">"本機：{0} · 對方：{1}"</string>
+    <string name="copy_1bd91a7d0c53" formatted="false">"已儲存"</string>
+    <string name="copy_28a690c46b2a" formatted="false">"未確認保存"</string>
+    <string name="copy_2ab713bb0da8" formatted="false">"已確認保存"</string>
+    <string name="copy_d939fa27ceb0" formatted="false">"本階段內容"</string>
+    <string name="copy_c31107a0de41" formatted="false">"待辦 {0} · 分組 {1} · 附件 {2}"</string>
+    <string name="copy_40c38bf59992" formatted="false">"待辦：新增 {0} · 更新 {1} · 刪除 {2}"</string>
+    <string name="copy_1c8ed6194b6c" formatted="false">"分組：新增 {0} · 更新 {1} · 刪除 {2}"</string>
+    <string name="copy_f482cb6fc793" formatted="false">"發送至"</string>
+    <string name="copy_9b6a4a82e39d" formatted="false">"來自"</string>
+    <string name="copy_de1d5dd076fb" formatted="false">"與"</string>
+    <string name="copy_b8d2388abbcc" formatted="false">"已選設備"</string>
+    <string name="copy_c9a2c66ad6c5" formatted="false">" 同步"</string>
+    <string name="copy_c96905bc77d7" formatted="false">"應用程式圖示"</string>
+    <string name="copy_02c8d40594ec" formatted="false">"目前使用 {0} · {1}"</string>
+    <string name="copy_0545f5b1d42c" formatted="false">"正在使用"</string>
+    <string name="copy_fadea6378d74" formatted="false">"預設方案"</string>
+    <string name="copy_f4dfe64726ba" formatted="false">"點擊切換"</string>
+    <string name="copy_b1c9c1d036e2" formatted="false">"液態玻璃"</string>
+    <string name="copy_0e6375836e2c" formatted="false">"磨砂玻璃"</string>
+    <string name="copy_1c056a57a552" formatted="false">"目前設備使用實色外觀"</string>
+    <string name="copy_cb529369bddb" formatted="false">"選擇材質主題"</string>
+    <string name="copy_09aee47599d6" formatted="false">"Android 13 以下固定使用實色背景，保留互動動畫；兩種玻璃主題需要 Android 13 以上。"</string>
+    <string name="copy_837ca079c19c" formatted="false">"目前設備屬於低內存設備，液態玻璃已使用實色降級以保持流暢；所選主題仍會保存。"</string>
+    <string name="copy_da3f532c913e" formatted="false">"兩組相同的範例，體驗不同的光感。點擊或拖曳預覽只示範效果，點擊「使用此材質」才會套用並記住。"</string>
+    <string name="copy_0f046a9f3c48" formatted="false">"清透折射 · 彈性透鏡"</string>
+    <string name="copy_a6b1faf06ace" formatted="false">"柔和模糊 · 經典光感"</string>
+    <string name="copy_525d013e08d2" formatted="false">"當前材質"</string>
+    <string name="copy_b075fa094c91" formatted="false">"此系統暫不支援"</string>
+    <string name="copy_d9e7fea3bef0" formatted="false">"使用此材質"</string>
+    <string name="copy_016ba1ac82ff" formatted="false">"範例資料 · 點擊或拖曳底欄體驗"</string>
+    <string name="copy_3a48de5d8357" formatted="false">"專心閱讀 30 分鐘"</string>
+    <string name="copy_159bca8337d4" formatted="false">"留一點時間，給正在做的事"</string>
+    <string name="copy_ce9b12499c47" formatted="false">"閱讀"</string>
+    <string name="copy_71ad0260a247" formatted="false">"預覽選取：{0}"</string>
+    <string name="copy_5c55a67935af" formatted="false">"全部"</string>
+    <string name="copy_d6ce4307d1a2" formatted="false">"這是實際待辦卡片，預覽不會打開真實待辦"</string>
+    <string name="copy_204f9529c0e2" formatted="false">"範例已完成 · 再次右滑可重新打開"</string>
+    <string name="copy_b25326bb3c59" formatted="false">"範例已重新開啟"</string>
+    <string name="copy_6d0207179dc5" formatted="false">"預覽新建按鈕"</string>
+    <string name="copy_a94fd310711b" formatted="false">"新建按鈕效果預覽，不會建立真實待辦"</string>
+    <string name="copy_b91e92919150" formatted="false">"打開我的"</string>
+    <string name="copy_7f1d9dd04cd1" formatted="false">"我的"</string>
+    <string name="copy_e319124a36c7" formatted="false">"統計與常用功能"</string>
+    <string name="copy_a000f0396cc3" formatted="false">"待辦工具"</string>
+    <string name="copy_96a5252eb680" formatted="false">"篩選與排序"</string>
+    <string name="copy_d3860ff78b74" formatted="false">"返回待辦"</string>
+    <string name="copy_6941fb405a30" formatted="false">"完成歷史"</string>
+    <string name="copy_0493da6ad41f" formatted="false">"管理與設定"</string>
+    <string name="copy_52531a025dbe" formatted="false">"管理分類與標籤"</string>
+    <string name="copy_df3d58c7d84b" formatted="false">"設定"</string>
+    <string name="copy_05592c1d1058" formatted="false">"本地資料概覽"</string>
+    <string name="copy_1bad83c67d4f" formatted="false">"累計完成"</string>
+    <string name="copy_8f085ae128f3" formatted="false">"統計覆蓋全部待辦事項，不包含回收站；累計完成為目前保留的已完成事項。"</string>
+    <string name="copy_700043e4a5c9" formatted="false">"完成熱力圖"</string>
+    <string name="copy_699d0941f8b8" formatted="false">"最近 12 個月 · 依實際完成日期統計"</string>
+    <string name="copy_d75254d8f344" formatted="false">"正在加載完成記錄…"</string>
+    <string name="copy_1d3db3b58aef" formatted="false">"當天完成 {0} 項"</string>
+    <string name="copy_49f270c694d7" formatted="false">"這一天還沒有完成記錄。"</string>
+    <string name="copy_5e622d3161aa" formatted="false">"正在加載當天待辦…"</string>
+    <string name="copy_db7625a723ea" formatted="false">"查看更多（已顯示 {0} 項）"</string>
+    <string name="copy_88c4627019bc" formatted="false">"常用功能"</string>
+    <string name="copy_51eb37aad48a" formatted="false">"備份／恢復"</string>
+    <string name="copy_63121332e047" formatted="false">"保存或恢復完整本地數據"</string>
+    <string name="copy_6beda481d19d" formatted="false">"備份與還原"</string>
+    <string name="copy_ba35dc23b245" formatted="false">"回收站"</string>
+    <string name="copy_b3d4c868ee63" formatted="false">"恢復刪除的事項 · 保留 7 天"</string>
+    <string name="copy_b1c3619b41a7" formatted="false">"提醒能力檢查"</string>
+    <string name="copy_04b4316c5048" formatted="false">"檢查權限並測試提醒"</string>
+    <string name="copy_6f901d023fa9" formatted="false">"外觀、提醒與資料管理"</string>
+    <string name="copy_f876d2f64813" formatted="false">"提醒與備份狀態"</string>
+    <string name="copy_e4c43faf5e50" formatted="false">"普通提醒"</string>
+    <string name="copy_ab27f80d046f" formatted="false">"已就緒"</string>
+    <string name="copy_ffcf372a457f" formatted="false">"需檢查"</string>
+    <string name="copy_5f6ae689f837" formatted="false">"最近成功備份"</string>
+    <string name="copy_9ef5f33e93c8" formatted="false">"暫無備份記錄"</string>
+    <string name="copy_b8160bc62732" formatted="false">"yyyy年M月d日 HH:mm"</string>
+    <string name="copy_d51fb61f526a" formatted="false">"從本版本起記錄成功匯出的備份；取消或失敗不會更新記錄。"</string>
+    <string name="copy_724e384c3cdf" formatted="false">"{0} {1} 項"</string>
+    <string name="copy_49ccde43a154" formatted="false">"項"</string>
+    <string name="copy_c800045ff21c" formatted="false">"{0}月{1}日完成 {2} 項"</string>
+    <string name="copy_a2e417f6433e" formatted="false">"{0}月{1}日 · {2} 項"</string>
+    <string name="copy_351cbe0862c6" formatted="false">"回收站為空"</string>
+    <string name="copy_644d03a36904" formatted="false">"從本版本起刪除的待辦將在此保留 7 天"</string>
+    <string name="copy_345fcbfd7446" formatted="false">"恢復待辦"</string>
+    <string name="copy_58601cf0c9cc" formatted="false">"選擇待辦"</string>
+    <string name="copy_bd5a99662df5" formatted="false">"原待辦已置頂"</string>
+    <string name="copy_ff16a21fbbaa" formatted="false">"選擇：{0}"</string>
+    <string name="copy_57333299161d" formatted="false">"刪除於 "</string>
+    <string name="copy_7ea98484a6a0" formatted="false">"已刪除待辦"</string>
+    <string name="copy_aef5ae126f7f" formatted="false">"刪除訊息"</string>
+    <string name="copy_b0d53c3b5c4c" formatted="false">"刪除時間"</string>
+    <string name="copy_febfb3b1ccf1" formatted="false">"自動清理時間"</string>
+    <string name="copy_b97bf3bf8319" formatted="false">"恢復保留原狀態、分組和置頂資訊；過去的提醒不會補發。"</string>
+    <string name="copy_acc4d9751520" formatted="false">"原安排"</string>
+    <string name="copy_8b6ff498515b" formatted="false">"時間"</string>
+    <string name="copy_3c5b356351cc" formatted="false">"{0} {1} 至 {2} {3}"</string>
+    <string name="copy_f0b19fcb3a58" formatted="false">"點擊查看"</string>
+    <string name="copy_7928290ee89e" formatted="false">"永久刪除 {0} 項待辦？"</string>
+    <string name="copy_184ce909c9b5" formatted="false">"刪除後無法從回收站恢復。僅處理本次確認的事項，不影響其他待辦事項和後續重複。"</string>
+    <string name="copy_4b6ded8a7f18" formatted="false">"通知"</string>
+    <string name="copy_8dc1da489126" formatted="false">"允許接收待辦提醒"</string>
+    <string name="copy_0216db1fe820" formatted="false">"待辦可以儲存；需要通知時可點選上方入口在系統設定中開啟。"</string>
+    <string name="copy_36e27aa0b206" formatted="false">"準確提醒"</string>
+    <string name="copy_1c9b7d7bc24d" formatted="false">"此系統無需單獨申請準確提醒權限"</string>
+    <string name="copy_5f5553d41cd6" formatted="false">"按設定時間觸發；未開啟時可能延遲"</string>
+    <string name="copy_f9de4023dfd4" formatted="false">"強提醒通知分類"</string>
+    <string name="copy_00350066d1b9" formatted="false">"普通提醒通知分類"</string>
+    <string name="copy_405f3a14e974" formatted="false">"允許該通知分類顯示和彈出"</string>
+    <string name="copy_efd863f12f76" formatted="false">"檢查該通知分類是否已關閉"</string>
+    <string name="copy_22e826e9b679" formatted="false">"全螢幕提醒"</string>
+    <string name="copy_3abfac565bf5" formatted="false">"允許系統顯示全螢幕提醒"</string>
+    <string name="copy_25f5124eff60" formatted="false">"由通知與系統顯示策略控制，無獨立授權開關"</string>
+    <string name="copy_822e976484e3" formatted="false">"顯示在其他應用程式上層"</string>
+    <string name="copy_40a49fd7beaf" formatted="false">"使用其他應用程式時請求顯示強提醒頁面"</string>
+    <string name="copy_b8fdd9b135bc" formatted="false">"鬧鐘音量"</string>
+    <string name="copy_61dd9376e956" formatted="false">"目前音量 {0}；應用程式不會自動調高音量"</string>
+    <string name="copy_72b21b0c9bd0" formatted="false">"電池優化"</string>
+    <string name="copy_c22b7fe03c77" formatted="false">"選購：檢查後台省電限制，廠商設定仍需單獨確認"</string>
+    <string name="copy_3d70ed7a2897" formatted="false">"{0} · 後台設定"</string>
+    <string name="copy_740eb2e6fc9e" formatted="false">"不同機型、系統版本和地區的選單可能不同，請按關鍵字搜尋。以下入口開啟系統頁面，由你檢查對應設定。"</string>
+    <string name="copy_ae31ac00b0cc" formatted="false">"打開應用程式詳情"</string>
+    <string name="copy_ea891ab8a3e4" formatted="false">"開啟電池設定"</string>
+    <string name="copy_e29254a22bf4" formatted="false">"開啟系統設定搜尋"</string>
+    <string name="copy_b1070658013a" formatted="false">"本機人工確認"</string>
+    <string name="copy_0d09314d7f0b" formatted="false">"我已檢查本機後台設置"</string>
+    <string name="copy_a8b0bd9c65f7" formatted="false">"待確認"</string>
+    <string name="copy_a28206c7279d" formatted="false">"已記錄人工確認，建議再執行提醒測試。"</string>
+    <string name="copy_5dcd87093d9d" formatted="false">"待人工確認，不代表應用能偵測廠商開關。"</string>
+    <string name="copy_82cecb8ea893" formatted="false">"換機恢復備份或系統版本變更後需重新確認。強制停止、關機及廠商省電限制仍會影響提醒。"</string>
+    <string name="copy_354c7c77dd85" formatted="false">"設定強提醒"</string>
+    <string name="copy_2e94f66f2cf7" formatted="false">"設定待辦提醒"</string>
+    <string name="copy_219190773115" formatted="false">"按使用場景申請權限。你可以先儲存待辦，之後再補充設定；應用程式會標明未就緒的提醒能力。"</string>
+    <string name="copy_a9d6ebf06a86" formatted="false">"繼續保存待辦"</string>
+    <string name="copy_fd4b9e3b6c68" formatted="false">"繼續編輯"</string>
+    <string name="copy_16b38790d59b" formatted="false">"返回編輯"</string>
+    <string name="copy_4c9befbd0f3c" formatted="false">"強提醒未就緒"</string>
+    <string name="copy_13d034779e40" formatted="false">"提醒未就緒"</string>
+    <string name="copy_c8c7053feafa" formatted="false">"搜尋標題與備註"</string>
+    <string name="copy_7bf03ba61d4c" formatted="false">"搜尋已展開"</string>
+    <string name="copy_da90e7e7120f" formatted="false">"搜尋正在展開"</string>
+    <string name="copy_717b57bec909" formatted="false">"搜尋正在收回"</string>
+    <string name="copy_074e4aa46df6" formatted="false">"搜尋已收起"</string>
+    <string name="copy_ab008ef18dac" formatted="false">"關閉搜尋"</string>
+    <string name="copy_786e97a37aca" formatted="false">"搜尋待辦"</string>
+    <string name="copy_ad45789de631" formatted="false">"備份已匯出"</string>
+    <string name="copy_a9573b29dadd" formatted="false">介面風格</string>
+    <string name="copy_86a63f23a076" formatted="false">"外觀"</string>
+    <string name="copy_ce47fc9667cd" formatted="false">"已切換為 {0} · {1}"</string>
+    <string name="copy_788db1cfec2a" formatted="false">"主題"</string>
+    <string name="copy_8b91a131263f" formatted="false">"顯示模式"</string>
+    <string name="copy_aa0819dfc4d8" formatted="false">"淺色"</string>
+    <string name="copy_a6b75d068032" formatted="false">"深色"</string>
+    <string name="copy_d21ab44086db" formatted="false">"文字與顏色"</string>
+    <string name="copy_f71561b5af0a" formatted="false">"號碼"</string>
+    <string name="copy_23e2319252f6" formatted="false">"跟隨設備系統設定"</string>
+    <string name="copy_0f132a452ea8" formatted="false">"主題色"</string>
+    <string name="copy_9bc4605998d4" formatted="false">"冰藍色"</string>
+    <string name="copy_32d346909dba" formatted="false">"提醒預設值"</string>
+    <string name="copy_282b5f5eca7a" formatted="false">"到期提醒上島"</string>
+    <string name="copy_7abff2a74fc0" formatted="false">"提醒方式"</string>
+    <string name="copy_4ab6588f5746" formatted="false">"預設使用強提醒"</string>
+    <string name="copy_f90b63d8c88f" formatted="false">"強提醒振動"</string>
+    <string name="copy_20714d950588" formatted="false">"時間與延遲"</string>
+    <string name="copy_ea47f501fdbb" formatted="false">"上次延後間隔（分鐘）"</string>
+    <string name="copy_473400815c0f" formatted="false">"聲音"</string>
+    <string name="copy_0271339c0331" formatted="false">"選擇鬧鐘鈴聲"</string>
+    <string name="copy_65e8e0a61be2" formatted="false">"即時更新權限"</string>
+    <string name="copy_070b3e3715ca" formatted="false">"系統即時更新"</string>
+    <string name="copy_ca571030f6a4" formatted="false">"使用普通通知"</string>
+    <string name="copy_a3121d439e6f" formatted="false">"已獲準"</string>
+    <string name="copy_762328d14b7d" formatted="false">"未獲準"</string>
+    <string name="copy_29351c1dcf2c" formatted="false">"提醒權限"</string>
+    <string name="copy_ce1c8653e4d8" formatted="false">"勿擾規則"</string>
+    <string name="copy_8eb4191ed24b" formatted="false">"勿擾設置訪問"</string>
+    <string name="copy_11260e96eb12" formatted="false">"測試普通提醒"</string>
+    <string name="copy_ef752074e1bf" formatted="false">"普通提醒測試"</string>
+    <string name="copy_b245d4d879a0" formatted="false">"已建立 15 秒後的普通提醒測試，可切換應用程式或鎖定螢幕驗證"</string>
+    <string name="copy_ffea721cf189" formatted="false">"已儲存普通提醒測試；請先開啟通知及一般提醒通知分類，再重新測試"</string>
+    <string name="copy_bcd280bf1d3c" formatted="false">"建立普通提醒測試"</string>
+    <string name="copy_16eed9cf7c52" formatted="false">"通知尚未就緒，請先檢查上方通知權限。"</string>
+    <string name="copy_4de382d9c5c8" formatted="false">"調度檢查：{0}"</string>
+    <string name="copy_23dfaf74a96d" formatted="false">"測試強提醒"</string>
+    <string name="copy_b8590fd35081" formatted="false">"全螢幕強提醒測試"</string>
+    <string name="copy_e1f7901420e0" formatted="false">"已建立 15 秒後的強提醒測試，可切換到其他應用或鎖定螢幕驗證"</string>
+    <string name="copy_543ce519267b" formatted="false">"建立強提醒測試"</string>
+    <string name="copy_8ca26763031f" formatted="false">"設備後台設定"</string>
+    <string name="copy_1c9b201f3f4b" formatted="false">"Xiaomi 後台設置"</string>
+    <string name="copy_3fcdff867739" formatted="false">"分類與標籤"</string>
+    <string name="copy_9857a25aebce" formatted="false">"法定工作日日曆"</string>
+    <string name="copy_6a810fc71450" formatted="false">"已導入年度"</string>
+    <string name="copy_e233cfb5eb07" formatted="false">"暫無年度日曆，請匯入後使用法定工作日重複。"</string>
+    <string name="copy_783acfb2167c" formatted="false">"導入年度行事曆"</string>
+    <string name="copy_b856e9ba4508" formatted="false">"導入年度 JSON 日曆"</string>
+    <string name="copy_e9d3dd690a4e" formatted="false">"匯出備份"</string>
+    <string name="copy_d83dd6782107" formatted="false">"待辦-{0}.todopack"</string>
+    <string name="copy_9c282c544089" formatted="false">"匯出完整備份"</string>
+    <string name="copy_1ae486278078" formatted="false">"恢復備份"</string>
+    <string name="copy_cd684a792b52" formatted="false">"選擇備份並檢查"</string>
+    <string name="copy_b1dcf25a251f" formatted="false">"完全本地存儲"</string>
+    <string name="copy_5f76b2bf82dd" formatted="false">"版本"</string>
+    <string name="copy_384e7fbc5a65" formatted="false">"確認恢復備份"</string>
+    <string name="copy_54d61733b995" formatted="false">"檢查通過：{0} 條任務規則，{1} 期待辦，{2} 個附件。\n恢復將替換當前資料；過去的提醒不會補響。"</string>
+    <string name="copy_8e712ccb0f0f" formatted="false">"備份已恢復"</string>
+    <string name="copy_cbcdd6bd765d" formatted="false">"替換並恢復"</string>
+    <string name="copy_ee8fb554585f" formatted="false">"導入 {0} 年曆"</string>
+    <string name="copy_2340c70beeb6" formatted="false">"{0}\n休假 {1} 天，調休上班 {2} 天。\n資料來源：{3}\n請確認文件內容符合該年度官方安排。"</string>
+    <string name="copy_afc5a944d129" formatted="false">"將取消 {0} 個尚未到期的自動工作日期次；已完成、逾期、正在響鈴及單獨修改的事項保留。"</string>
+    <string name="copy_4e0da9d8693d" formatted="false">"另有 {0} 個期次"</string>
+    <string name="copy_210b9d46f5d9" formatted="false">"年度日曆已導入"</string>
+    <string name="copy_4a8d6841b402" formatted="false">"確認導入"</string>
+    <string name="copy_8a4ef3e48e4e" formatted="false">"已開啟"</string>
+    <string name="copy_d4cf4dc9f15b" formatted="false">"使用體驗"</string>
+    <string name="copy_2fb02b8320be" formatted="false">"提醒與後台"</string>
+    <string name="copy_725d596d035b" formatted="false">"整理與數據"</string>
+    <string name="copy_31d713a6f810" formatted="false">"應用程式資訊"</string>
+    <string name="copy_cb62ebd689ee" formatted="false">"目前"</string>
+    <string name="copy_90bb34c2f1de" formatted="false">"收起面板"</string>
+    <string name="copy_41457ebc161b" formatted="false">"展開面板"</string>
+    <string name="copy_2353806e2538" formatted="false">"同步記錄"</string>
+    <string name="copy_1ef3de06b32e" formatted="false">"清空"</string>
+    <string name="copy_33bbe7534899" formatted="false">"記錄僅保存在本機，保留最近 90 天；雙方實際結果可能不同。刪除歷史不影響同步資料。"</string>
+    <string name="copy_004381383055" formatted="false">"暫無同步歷史"</string>
+    <string name="copy_f59ef25d802d" formatted="false">"開始同步後，這裡會保存本機的實際結果。"</string>
+    <string name="copy_f68d42b59abc" formatted="false">"看變更明細"</string>
+    <string name="copy_6a9906c79f26" formatted="false">"開始時間"</string>
+    <string name="copy_1121471a0ff4" formatted="false">"方向"</string>
+    <string name="copy_0b895c66fe66" formatted="false">"本機寫入"</string>
+    <string name="copy_a181777d3247" formatted="false">"結果未知，請核對"</string>
+    <string name="copy_11afe61319d1" formatted="false">"對方寫入"</string>
+    <string name="copy_e323b43b113e" formatted="false">"附件傳輸"</string>
+    <string name="copy_105eae2208d9" formatted="false">"發送 {0} 個（{1} KB） · 校驗接收 {2} 個（{3} KB）"</string>
+    <string name="copy_3d91b21c178c" formatted="false">"傳送位元組是本機已傳送的數據，不代表對方已儲存；接收位元組可能包含未校驗完成的部分。"</string>
+    <string name="copy_95a5af50e177" formatted="false">"該歷史記錄已被清理。"</string>
+    <string name="copy_4752ef4eec50" formatted="false">"清空同步歷史？"</string>
+    <string name="copy_9dfecb48bf1e" formatted="false">"刪除這歷史？"</string>
+    <string name="copy_5fc300b0fe54" formatted="false">"只刪除本機的歷史記錄和變更明細，不影響已同步的待辦、分組和附件。此操作無法撤銷。"</string>
+    <string name="copy_09e7b98edc4d" formatted="false">"清理失敗"</string>
+    <string name="copy_3f41ea1bcab2" formatted="false">"變更明細"</string>
+    <string name="copy_f291e2bf7b68" formatted="false">"發送 {0} {1} 項 · 接收 {2} {3} 項"</string>
+    <string name="copy_d8e6c5f8b5e4" formatted="false">"尚未產生可寫入的變更計劃，或本次沒有待辦與分組變更。"</string>
+    <string name="copy_8081bc26ea60" formatted="false">"以下是計畫中的有效變更，逐項狀態以雙方寫入確認結果為準。"</string>
+    <string name="copy_0274e1cf0f3e" formatted="false">"繼續載入（{0} / {1}）"</string>
+    <string name="copy_cd4bf97f70f3" formatted="false">"yyyy年M月d日 HH:mm:ss"</string>
+    <string name="copy_e648b9f7e3f4" formatted="false">"僅發送至對方"</string>
+    <string name="copy_12df5bd7557f" formatted="false">"接收對方發送"</string>
+    <string name="copy_dce212bd5ca0" formatted="false">"本機發送"</string>
+    <string name="copy_6302ae57b5af" formatted="false">"本機接收"</string>
+    <string name="copy_051836569928" formatted="false">"編輯"</string>
+    <string name="copy_42e4cd33e559" formatted="false">"待完成 · 後續提醒已暫停"</string>
+    <string name="copy_7f750504c5ba" formatted="false">"待完成"</string>
+    <string name="copy_f5b4fbac2d41" formatted="false">"{0}於 {1}"</string>
+    <string name="copy_fc50a99caae0" formatted="false">"跳過"</string>
+    <string name="copy_2c5e4be9d3bd" formatted="false">"時間與提醒"</string>
+    <string name="copy_dcd8f5c6b669" formatted="false">"開始至到期"</string>
+    <string name="copy_9ca4b75d0326" formatted="false">"到期時間"</string>
+    <string name="copy_3731a95d170f" formatted="false">"本期後續提醒已停止，可在下方恢復。"</string>
+    <string name="copy_4629b76e023a" formatted="false">"子任務"</string>
+    <string name="copy_ea946bf50828" formatted="false">"{0} / {1} 已完成"</string>
+    <string name="copy_9d9382cf8476" formatted="false">"提醒操作"</string>
+    <string name="copy_2cdb11bd5dbc" formatted="false">"延後本次提醒"</string>
+    <string name="copy_6293c129733d" formatted="false">"保留待辦事項和後續提醒"</string>
+    <string name="copy_e1f960d2638d" formatted="false">"恢復本期後續提醒"</string>
+    <string name="copy_56b2b6ee8791" formatted="false">"後續重複仍繼續"</string>
+    <string name="copy_9d366d53c345" formatted="false">"刪除待辦"</string>
+    <string name="copy_574ec7517de1" formatted="false">"正在處理…"</string>
+    <string name="copy_9f24062367f0" formatted="false">"重新開啟"</string>
+    <string name="copy_562662d770fa" formatted="false">"{0} KB · 點選開啟"</string>
+    <string name="copy_90b42904a41d" formatted="false">"{0} 分"</string>
+    <string name="copy_a18e901a0115" formatted="false">"自訂分鐘（最多 10080）"</string>
+    <string name="copy_819f43fd5e77" formatted="false">"或指定日期與時間"</string>
+    <string name="copy_aee0a303a4ca" formatted="false">"請選擇未來 7 天內的時間"</string>
+    <string name="copy_f05ba07e356b" formatted="false">"延後到指定時間"</string>
+    <string name="copy_db50888f3992" formatted="false">"按分鐘延遲"</string>
+    <string name="copy_1f29b74ad60c" formatted="false">"到期"</string>
+    <string name="copy_b5d8bd5ae20b" formatted="false">"時提醒"</string>
+    <string name="copy_7dcf78142cb0" formatted="false">"前 {0} 分鐘"</string>
+    <string name="copy_4ad395c5e5b8" formatted="false">"附件新增失敗"</string>
+    <string name="copy_8d71b5a996b5" formatted="false">"待辦已保存；{0}：{1}"</string>
+    <string name="copy_6309a3bb5ba4" formatted="false">"保存失敗"</string>
+    <string name="copy_6cb1f607afcb" formatted="false">"新建待辦"</string>
+    <string name="copy_2c279284f7d1" formatted="false">"編輯待辦"</string>
+    <string name="copy_7a688306423b" formatted="false">"內容"</string>
+    <string name="copy_184ca9518614" formatted="false">"輸入待辦標題"</string>
+    <string name="copy_4c5ce16c86a0" formatted="false">"補充說明…"</string>
+    <string name="copy_895e92a5ce74" formatted="false">"時間類型"</string>
+    <string name="copy_6ac8b7718121" formatted="false">"日期時間"</string>
+    <string name="copy_7c3873c69792" formatted="false">"起止時間"</string>
+    <string name="copy_f2d789476659" formatted="false">"無截止時間"</string>
+    <string name="copy_959467e6294a" formatted="false">"待辦日期"</string>
+    <string name="copy_ef0859bc1b40" formatted="false">"提醒與重複"</string>
+    <string name="copy_b7b1cfe47a69" formatted="false">"{0} 個提醒點"</string>
+    <string name="copy_fc66757c4858" formatted="false">"可設定多個提醒點；提前時間以分鐘填寫"</string>
+    <string name="copy_2fe2f650cef5" formatted="false">"刪除此提醒點"</string>
+    <string name="copy_7fcbcf170e10" formatted="false">"基準"</string>
+    <string name="copy_c5353e52db53" formatted="false">"提前分鐘"</string>
+    <string name="copy_7a8a11ead507" formatted="false">"添加"</string>
+    <string name="copy_b43da524b034" formatted="false">"獨立提醒時間"</string>
+    <string name="copy_ed78f126763f" formatted="false">"新增獨立提醒"</string>
+    <string name="copy_609cf2fdf6ff" formatted="false">"重複"</string>
+    <string name="copy_eea1694c235b" formatted="false">"每天"</string>
+    <string name="copy_5e91ccab7d26" formatted="false">"間隔（{0}）"</string>
+    <string name="copy_62ef900a8f5d" formatted="false">"年"</string>
+    <string name="copy_49da61ceeea2" formatted="false">"天"</string>
+    <string name="copy_9cdb2082936f" formatted="false">"月規則"</string>
+    <string name="copy_5580a2a50c90" formatted="false">"對應日期（月底截斷）"</string>
+    <string name="copy_9de7e7f4357a" formatted="false">"每月最後一天"</string>
+    <string name="copy_5415c9dd46f8" formatted="false">"第幾個星期"</string>
+    <string name="copy_9249ca6c2aab" formatted="false">"順序"</string>
+    <string name="copy_09fb114b459d" formatted="false">"第1個"</string>
+    <string name="copy_934def9c8c58" formatted="false">"第2個"</string>
+    <string name="copy_6384eb2ea8d4" formatted="false">"第3個"</string>
+    <string name="copy_8cbf731905f9" formatted="false">"第4個"</string>
+    <string name="copy_13dfaa709740" formatted="false">"最後一個"</string>
+    <string name="copy_64dff664710e" formatted="false">"第{0}個"</string>
+    <string name="copy_c398134d7d1f" formatted="false">"星期"</string>
+    <string name="copy_c430f4c12eaa" formatted="false">"週一"</string>
+    <string name="copy_d1378a68e620" formatted="false">"週二"</string>
+    <string name="copy_2961168962be" formatted="false">"週三"</string>
+    <string name="copy_e9d3b01a5a00" formatted="false">"週四"</string>
+    <string name="copy_572388f3b096" formatted="false">"週五"</string>
+    <string name="copy_f9aa11dbb15c" formatted="false">"週六"</string>
+    <string name="copy_ee239f394329" formatted="false">"週日"</string>
+    <string name="copy_0738fed8d4d9" formatted="false">"總發生次數（0 為不限）"</string>
+    <string name="copy_a12fddd39c4c" formatted="false">"結束日期：{0}"</string>
+    <string name="copy_f203d577d142" formatted="false">"不限"</string>
+    <string name="copy_bce2377283c2" formatted="false">"清除"</string>
+    <string name="copy_539fbf15d34d" formatted="false">"最近發生：{0}"</string>
+    <string name="copy_8f659d2b2637" formatted="false">"{0} 年工作日安排未確認，將暫停生成"</string>
+    <string name="copy_ff0934736802" formatted="false">"整理"</string>
+    <string name="copy_2f5f1d6fbfb0" formatted="false">"未設定"</string>
+    <string name="copy_6202bbfd455f" formatted="false">"無分類"</string>
+    <string name="copy_34544a92724c" formatted="false">"標籤（逗號分隔）"</string>
+    <string name="copy_ce85dd8c8ffc" formatted="false">"收起更多選項"</string>
+    <string name="copy_c611656faf0c" formatted="false">"更多選項"</string>
+    <string name="copy_62dad5cb90e7" formatted="false">"子任務、附件、逾期處理"</string>
+    <string name="copy_487c4971e94d" formatted="false">"移除子任務"</string>
+    <string name="copy_0a1bfdb2cf6f" formatted="false">"新子任務"</string>
+    <string name="copy_7ee8b2d0ae7a" formatted="false">"移除附件"</string>
+    <string name="copy_7962947ea56f" formatted="false">"新增圖片或文件"</string>
+    <string name="copy_4382ef935f0a" formatted="false">"修改範圍"</string>
+    <string name="copy_60051593d445" formatted="false">"本期及以後"</string>
+    <string name="copy_d3497647c9d4" formatted="false">"僅本期"</string>
+    <string name="copy_02f057dfa913" formatted="false">"重複次數從本期重新計數，先前的歷史保持原樣"</string>
+    <string name="copy_ebdc1e7907b0" formatted="false">"逾期催辦間隔（分鐘，0 為僅標記逾期）"</string>
+    <string name="copy_2c70fdd26136" formatted="false">"省電狀態下普通通知可能延遲，無法保證此間隔"</string>
+    <string name="copy_79df8dea7d52" formatted="false">"引導記錄保存失敗"</string>
+    <string name="copy_84d6bc820a4f" formatted="false">"保留修改？"</string>
+    <string name="copy_71744988ba24" formatted="false">"目前內容尚未儲存。"</string>
+    <string name="copy_1942a38eed31" formatted="false">"丟棄修改"</string>
+    <string name="copy_7d58b6422cac" formatted="false">"時"</string>
+    <string name="copy_464c14c1d28f" formatted="false">"待辦專注統計"</string>
+    <string name="copy_e9f64f95d0f3" formatted="false">"當前期次"</string>
+    <string name="copy_342c639760cf" formatted="false">"整個系列"</string>
+    <string name="copy_b94b32df39ba" formatted="false">"累計專注時長"</string>
+    <string name="copy_1dfdbbcc104a" formatted="false">"完整番茄數"</string>
+    <string name="copy_b6d462f70c4c" formatted="false">"統計本機已保存記錄；不含休息和暫停，中斷僅計實際時長。"</string>
+    <string name="copy_6b75f8205bff" formatted="false">"關聯專注已暫停"</string>
+    <string name="copy_a0dfa7d4fea3" formatted="false">"關聯專注進行中"</string>
+    <string name="copy_005fd6b29397" formatted="false">"關聯專注正在休息"</string>
+    <string name="copy_58648b544e69" formatted="false">"本階段尚未入帳 · {0}"</string>
+    <string name="copy_276249bb64b5" formatted="false">"還沒有保存的專注記錄"</string>
+    <string name="copy_8ee3a256338b" formatted="false">"查看更多記錄（{0}）"</string>
+    <string name="copy_7eb2c00ca068" formatted="false">"完成關聯待辦"</string>
+    <string name="copy_367008554c8c" formatted="false">"關聯待辦已完成"</string>
+    <string name="copy_7795340a4b85" formatted="false">"關聯待辦已刪除或不可用；專注記錄已保留。"</string>
+    <string name="copy_168ac54f371d" formatted="false">"已撤銷完成"</string>
+    <string name="copy_df2d3c5155ac" formatted="false">"待辦已有其他修改，無法撤銷"</string>
+    <string name="copy_00af4f1097e7" formatted="false">"撤銷完成"</string>
+    <string name="copy_603a74c99023" formatted="false">"完成關聯待辦？"</string>
+    <string name="copy_5cf30c1d7f99" formatted="false">"待辦狀態已變化，未重複完成"</string>
+    <string name="copy_588815962b9c" formatted="false">"待辦已完成，可撤銷"</string>
+    <string name="copy_8fac14d4b362" formatted="false">"確認完成"</string>
+    <string name="copy_4db13808ac5e" formatted="false">"所選待辦事項已發生變化，沒有需要處理的事項"</string>
+    <string name="copy_f4409ba5b828" formatted="false">"已完成 {0} 項待辦"</string>
+    <string name="copy_9ea12cf17653" formatted="false">"已刪除 {0} 項待辦"</string>
+    <string name="copy_926a50b98ece" formatted="false">"撤銷"</string>
+    <string name="copy_200d6250f654" formatted="false">"批次操作失敗，請重試"</string>
+    <string name="copy_24fb0fcee6af" formatted="false">"請先儲存或關閉目前編輯"</string>
+    <string name="copy_09cb889f18c7" formatted="false">"該待辦已不存在"</string>
+    <string name="copy_0a379c1e7398" formatted="false">"全部狀態"</string>
+    <string name="copy_9b0dc0647a70" formatted="false">"選擇一個待辦"</string>
+    <string name="copy_b1050fddc297" formatted="false">"在左側查看安排，右側處理詳情"</string>
+    <string name="copy_3c38868a5ba5" formatted="false">"{0} 項 · 刪除後保留 7 天"</string>
+    <string name="copy_08735ac0d2d4" formatted="false">"清空回收站"</string>
+    <string name="copy_cfa14350814a" formatted="false">"{0} 項搜尋結果"</string>
+    <string name="copy_5349e6db31ac" formatted="false">"M月d日 EEEE"</string>
+    <string name="copy_fbcc0453ddd2" formatted="false">" · {0} 項{1}"</string>
+    <string name="copy_b0385cfe4b42" formatted="false">"歷史"</string>
+    <string name="copy_657d9cbf45ec" formatted="false">"清除篩選"</string>
+    <string name="copy_734754ce2d6f" formatted="false">"{0} 年工作日未確認 · 匯入行事曆"</string>
+    <string name="copy_530689ddf133" formatted="false">"沒有找到相關待辦"</string>
+    <string name="copy_b9e4d07e4fcf" formatted="false">"暫無完成紀錄"</string>
+    <string name="copy_e5bf582f5e57" formatted="false">"暫無待辦"</string>
+    <string name="copy_b47c2d696bda" formatted="false">"試試其他關鍵字，或調整篩選條件"</string>
+    <string name="copy_c79a32e4e240" formatted="false">"完成或跳過的待辦會顯示在這裡"</string>
+    <string name="copy_618c9ea1ff87" formatted="false">"新增待辦，安排時間與提醒"</string>
+    <string name="copy_7cca554dcc83" formatted="false">"繼續載入 · 已顯示 {0} / {1} 項"</string>
+    <string name="copy_f8ef14428ca7" formatted="false">"新增待辦"</string>
+    <string name="copy_73385818c366" formatted="false">"全部優先級"</string>
+    <string name="copy_b709cb12f0ab" formatted="false">"全部標籤"</string>
+    <string name="copy_a96c9a854190" formatted="false">"排序"</string>
+    <string name="copy_8dedc0332f89" formatted="false">"只看重複"</string>
+    <string name="copy_b7be19c20923" formatted="false">"完成篩選"</string>
+    <string name="copy_35d720b4db73" formatted="false">"刪除僅影響本期；也可以停止此規則的未來重複。"</string>
+    <string name="copy_60117f3a97c4" formatted="false">"刪除「{0}」後可在回收站恢復，保留 7 天。"</string>
+    <string name="copy_438f26769a0a" formatted="false">"僅刪除本期"</string>
+    <string name="copy_7a62ffae412f" formatted="false">"停止未來重複"</string>
+    <string name="copy_e6ad7a1dbc1e" formatted="false">"以後"</string>
+    <string name="copy_8fa49b1fec79" formatted="false">"暫無分組"</string>
+    <string name="copy_3952ddb95f0f" formatted="false">"為待辦建立分組，方便整理"</string>
+    <string name="copy_683e44913e21" formatted="false">"新增第一個分組"</string>
+    <string name="copy_cbfb6bbdb8f5" formatted="false">"今天到期 {0}"</string>
+    <string name="copy_a49d020f9e76" formatted="false">"逾期 {0}"</string>
+    <string name="copy_0aabe7b1b17c" formatted="false">"放手完成"</string>
+    <string name="copy_6b4acf41eec6" formatted="false">"右滑完成"</string>
+    <string name="copy_1942873824f8" formatted="false">"放手重新打開"</string>
+    <string name="copy_7cc04b83ac25" formatted="false">"右滑重新打開"</string>
+    <string name="copy_979a332955c8" formatted="false">"詳情"</string>
+    <string name="copy_af5a4452d62f" formatted="false">"多選待辦"</string>
+    <string name="copy_f4bbea8aa88e" formatted="false">"完成待辦"</string>
+    <string name="copy_e76336008353" formatted="false">"重新打開待辦"</string>
+    <string name="copy_168b218cb403" formatted="false">"高優先級"</string>
+    <string name="copy_56fbc5065c65" formatted="false">"中優先級"</string>
+    <string name="copy_fe1f521da6ac" formatted="false">"低優先級"</string>
+    <string name="copy_2e108871b957" formatted="false">"取消勾選：{0}"</string>
+    <string name="copy_666575d9be80" formatted="false">"選取：{0}"</string>
+    <string name="copy_5b00733302b8" formatted="false">"逾期 {0} 分鐘"</string>
+    <string name="copy_4781f51ef6b2" formatted="false">"逾期 {0} 小時"</string>
+    <string name="copy_369fee7918c1" formatted="false">"逾期 {0} 天"</string>
+    <string name="copy_3dc54aedba44" formatted="false">"新增任務，設定日期和提醒"</string>
+    <string name="copy_da172ef489bd" formatted="false">"已恢復 {0} 項待辦"</string>
+    <string name="copy_4c6e6df340d5" formatted="false">"已永久刪除 {0} 項待辦"</string>
+    <string name="copy_12aeff11cde0" formatted="false">"部分待辦已到期或狀態已變化，未恢復"</string>
+    <string name="copy_b78df84b5b29" formatted="false">"回收站操作失敗，請重試"</string>
+    <string name="copy_051587643ffd" formatted="false">"已{0} {1} 項待辦"</string>
+    <string name="copy_206742bb92ba" formatted="false">"置頂操作失敗，請重試"</string>
+    <string name="copy_52fa25d8c166" formatted="false">"已撤銷 {0} 項完成{1}"</string>
+    <string name="copy_e5720d9d9ac7" formatted="false">"，已修改的待辦維持現狀"</string>
+    <string name="copy_ea519ad97fcc" formatted="false">"撤銷失敗，請重試"</string>
+    <string name="copy_66891e15bd35" formatted="false">"正在檢查新版本…"</string>
+    <string name="copy_bc41060ec19d" formatted="false">"下載中 · {0} / {1}"</string>
+    <string name="copy_c84d73657549" formatted="false">"正在校驗安裝包…"</string>
+    <string name="copy_26259af68582" formatted="false">"新版本已下載，點選安裝"</string>
+    <string name="copy_6a82ac84aecd" formatted="false">"下載失敗，點擊重試"</string>
+    <string name="copy_1b9e9d2bae45" formatted="false">"目前版本 {0}"</string>
+    <string name="copy_cccd9dcb9122" formatted="false">"{0} 來源"</string>
+    <string name="copy_4244476d1981" formatted="false">"接收預發布更新"</string>
+    <string name="copy_64c230d22567" formatted="false">"應用程式更新"</string>
+    <string name="copy_a9cd6e9d619b" formatted="false">"GitHub 更新來源 · Gitee 暫停使用"</string>
+    <string name="copy_9229e5de26a2" formatted="false">"使用GitHub更新來源需啟用魔法（七根木棍）才能正常使用。無法使用魔法（7根木棍）的用戶請在粉絲交流群內手動下載最新.apk軟體包更新。"</string>
+    <string name="copy_81dee8a82284" formatted="false">"未允許安裝更新。你可稍後點選「立即安裝」繼續，應用程式仍可正常使用。"</string>
+    <string name="copy_0855a7d27715" formatted="false">"無法開啟安裝介面，請稍後重試"</string>
+    <string name="copy_42bcba9a9f19" formatted="false">"正在下載更新"</string>
+    <string name="copy_3f095fdf88bb" formatted="false">"正在校驗安裝包"</string>
+    <string name="copy_fecd2f255c23" formatted="false">"更新已準備好"</string>
+    <string name="copy_fa4f9e37c609" formatted="false">"更新暫未完成"</string>
+    <string name="copy_0d47abe618eb" formatted="false">"正在檢查更新"</string>
+    <string name="copy_ac217e4d1ca4" formatted="false">"發現新版本"</string>
+    <string name="copy_6c89d3260903" formatted="false">"更新內容"</string>
+    <string name="copy_7306a12090f2" formatted="false">"稍後也可在設定 → 關於中查看進度。"</string>
+    <string name="copy_14d1e349b140" formatted="false">"取消下載"</string>
+    <string name="copy_3cb931c15a0c" formatted="false">"安裝將由安卓系統確認。"</string>
+    <string name="copy_efe7c7260d3a" formatted="false">"下一步可能需要允許此應用程式安裝更新，然後由安卓系統確認。"</string>
+    <string name="copy_88eab834cb5f" formatted="false">"立即安裝"</string>
+    <string name="copy_ff8d2afbf63e" formatted="false">"重新下載"</string>
+    <string name="copy_12487befb4ba" formatted="false">"立即更新"</string>
+    <string name="copy_c25fb86b1e96" formatted="false">"重新檢查"</string>
+    <string name="copy_9d2ca261281a" formatted="false">"稍後"</string>
+    <string name="copy_c748fafe62d1" formatted="false">"忽略此版本"</string>
+    <string name="copy_cd6f61ce9cd1" formatted="false">"Beta 預發布"</string>
+    <string name="copy_79cc20b391f4" formatted="false">"無法讀取安裝包"</string>
+    <string name="copy_570d1e4903e8" formatted="false">"安裝包的應用識別不符"</string>
+    <string name="copy_3c2b814022fb" formatted="false">"安裝包版本不符或不是更新版本"</string>
+    <string name="copy_ce3b90b93942" formatted="false">"安裝套件版本資訊不符"</string>
+    <string name="copy_ed56861d8d3a" formatted="false">"安裝包系統要求不符"</string>
+    <string name="copy_667b95ed5671" formatted="false">"安裝包簽名不符，已停止安裝"</string>
+    <string name="copy_41141151cd13" formatted="false">"GitHub 更新來源無法訪問，或版本清單無效；請檢查網路或手動下載安裝包"</string>
+    <string name="copy_920209a13dfd" formatted="false">"更新來源重定向次數過多"</string>
+    <string name="copy_d3a449a587d3" formatted="false">"更新源跳轉位址缺失"</string>
+    <string name="copy_df360eb85093" formatted="false">"更新來源暫不可用"</string>
+    <string name="copy_76d9229391af" formatted="false">"版本資訊過大"</string>
+    <string name="copy_078db1f09015" formatted="false">"無法儲存下載狀態"</string>
+    <string name="copy_fd02770f5351" formatted="false">"{0} 首選來源暫不可用；{1} 備用來源清單中沒有更新版本"</string>
+    <string name="copy_7cb6cfd686b3" formatted="false">"目前已是所選頻道的最新版本"</string>
+    <string name="copy_dffe3964762b" formatted="false">"檢查來源：{0}{1}"</string>
+    <string name="copy_54e8ac5e407b" formatted="false">"（備用電源）"</string>
+    <string name="copy_8564a33df6c8" formatted="false">"無法連線更新服務，請檢查網路後重試"</string>
+    <string name="copy_dbc13694715f" formatted="false">"無法開始下載，請檢查儲存空間和系統下載管理器後重試"</string>
+    <string name="copy_a553da04bca3" formatted="false">"下載儲存不可用"</string>
+    <string name="copy_a67f66ee70a6" formatted="false">"首選下載來源不可用，已自動切換至 {0} 備用來源"</string>
+    <string name="copy_40649dcb5fd8" formatted="false">"下載來源：{0}{1}"</string>
+    <string name="copy_75c5e8e7b28b" formatted="false">"儲存空間不足，請清理後重試"</string>
+    <string name="copy_a3842ae78c92" formatted="false">"下載儲存不可用，請檢查後重試"</string>
+    <string name="copy_803b370e022a" formatted="false">"下載來源返回 HTTP {0}，請檢查發行版附件或稍後再試"</string>
+    <string name="copy_56c9fa3659cf" formatted="false">"下載失敗（系統錯誤 {0}），請檢查網路後重試"</string>
+    <string name="copy_412827813b04" formatted="false">"下載已取消"</string>
+    <string name="copy_d7553b25bb19" formatted="false">"下載記錄已遺失，請重新下載"</string>
+    <string name="copy_527cb4704619" formatted="false">"等待網路或系統恢復下載"</string>
+    <string name="copy_2caea48dd23e" formatted="false">"無法讀取下載進度，請重試"</string>
+    <string name="copy_7c3dd26833a7" formatted="false">"無法儲存安裝包"</string>
+    <string name="copy_c06dc8b0ac66" formatted="false">"安裝套件校驗失敗，請重新下載"</string>
+    <string name="copy_d8c0c291d02a" formatted="false">"請先下載更新"</string>
+    <string name="copy_d75c92e455ad" formatted="false">"安裝包尚未完成校驗"</string>
+    <string name="copy_11b62a8d2fa9" formatted="false">"待辦 {0} 已下載"</string>
+    <string name="copy_f09745887483" formatted="false">"校驗通過，點選安裝更新"</string>
+    <string name="copy_d1bba28b3496" formatted="false">"版本清單格式無效"</string>
+    <string name="copy_b4d848a4b97d" formatted="false">"暫不支援該版本資訊格式"</string>
+    <string name="copy_d837a70c334d" formatted="false">"更新套件不屬於此應用"</string>
+    <string name="copy_824f021b1250" formatted="false">"更新下載地址無效"</string>
+    <string name="copy_de16901257cb" formatted="false">"更新來源重定向不支援"</string>
+    <string name="copy_8f3dba09007d" formatted="false">"安裝套件大小不符，請重新下載"</string>
+    <string name="copy_7681a9454ba0" formatted="false">"安裝包下載不完整，請重新下載"</string>
+    <string name="copy_40ec0c946384" formatted="false">"待辦 {0}"</string>
+    <string name="copy_49d7df6607ed" formatted="false">"正在下載更新，完成後將校驗安裝包"</string>
+    <string name="copy_243713af43ce" formatted="false">"解鎖後查看"</string>
+    <string name="copy_71b4a91e0593" formatted="false">"選擇分組"</string>
+    <string name="copy_c609fcead036" formatted="false">"隨時記下一件事"</string>
+    <string name="copy_6eaa1cd43492" formatted="false">"點擊安排下一件事"</string>
+    <string name="copy_860405500a51" formatted="false">"{0} 項未完成"</string>
+    <string name="copy_2275d61156c9" formatted="false">"{0} 項逾期"</string>
+    <string name="copy_8fa6754f9d88" formatted="false">"內容已隱藏 · 開啟應用程式查看"</string>
+    <string name="copy_cf9e4c0d50cc" formatted="false">"解鎖後恢復內容"</string>
+    <string name="copy_517335fae0de" formatted="false">"設定{0}"</string>
+    <string name="copy_fb46ad9671a9" formatted="false">"內容已隱藏"</string>
+    <string name="copy_ed0afb120608" formatted="false">"點擊進入應用程式查看"</string>
+    <string name="copy_fdd1750a34ec" formatted="false">"解鎖後恢復本地待辦"</string>
+    <string name="copy_0a4ebbfd2d32" formatted="false">"原待辦已刪除"</string>
+    <string name="copy_7ce5bea516d3" formatted="false">"請選擇分組"</string>
+    <string name="copy_9b904c0e2faf" formatted="false">"重新選擇"</string>
+    <string name="copy_e32328c24445" formatted="false">"{0} 截止"</string>
+    <string name="copy_a0d4a8b575f5" formatted="false">"暫無截止時間"</string>
+    <string name="copy_2e4c8dca79a6" formatted="false">"未設定截止時間"</string>
+    <string name="copy_84b058156452" formatted="false">"{0} 天"</string>
+    <string name="copy_a61e557c4827" formatted="false">"估算{0} · {1} {2}"</string>
+    <string name="copy_26b731ce8606" formatted="false">" · 時:分"</string>
+    <string name="copy_aba054bfc734" formatted="false">"{0} / {1} 子項完成{2}"</string>
+    <string name="copy_0c4799438089" formatted="false">" · 待辦已完成"</string>
+    <string name="copy_6dd485aaf1b8" formatted="false">"勾選只修改子項"</string>
+    <string name="copy_286cd6471bcb" formatted="false">"下次 {0}"</string>
+    <string name="copy_4c62bd72a8b9" formatted="false">"本期已完成"</string>
+    <string name="copy_c0b6ee07240e" formatted="false">"{0}月{1}日 · 餘 {2} 項"</string>
+    <string name="copy_1f43fd48119f" formatted="false">"看全部 {0} 項"</string>
+    <string name="copy_22711efe1a49" formatted="false">"下次提醒"</string>
+    <string name="copy_1e271426d73e" formatted="false">"截止 {0}"</string>
+    <string name="copy_73201667202e" formatted="false">"提醒設定"</string>
+    <string name="copy_1fdb858996f4" formatted="false">"{0} 項待重新安排"</string>
+    <string name="copy_fd094431c8ca" formatted="false">"調整時間"</string>
+    <string name="copy_778083df2cbd" formatted="false">"依截止日期統計 · 開啟週日曆"</string>
+    <string name="copy_30c3a962a150" formatted="false">"今天 {0} 項"</string>
+    <string name="copy_11ba42139af9" formatted="false">"今日安排 · {0} 項"</string>
+    <string name="copy_20b62f66a117" formatted="false">"新建今日待辦"</string>
+    <string name="copy_af79670ae4e2" formatted="false">"新建分組待辦"</string>
+    <string name="copy_c0c83f419cde" formatted="false">"近 7 日完成 {0} 項"</string>
+    <string name="copy_684134665ec0" formatted="false">"最近完成"</string>
+    <string name="copy_e369852ced8e" formatted="false">"看完成歷史"</string>
+    <string name="copy_5343f747e30e" formatted="false">"已完成 · 撤銷"</string>
+    <string name="copy_50ef2f4cf6a4" formatted="false">"新建"</string>
+    <string name="copy_5c9cf5e0dd47" formatted="false">"今日"</string>
+    <string name="copy_b4c6c3eb0bce" formatted="false">"本週"</string>
+    <string name="copy_5040a46d88d4" formatted="false">"月曆"</string>
+    <string name="copy_a14f23af7016" formatted="false">"行程"</string>
+    <string name="copy_1fe9d18bb48b" formatted="false">"回顧"</string>
+    <string name="copy_dfa428f1046e" formatted="false">"請重新選擇待辦"</string>
+    <string name="copy_46e2d091abfd" formatted="false">"記下一件事"</string>
+    <string name="copy_81f8b3c0292e" formatted="false">"{0} / {1} 項完成"</string>
+    <string name="copy_d3b3879757f8" formatted="false">"未設定時間"</string>
+    <string name="copy_99b32a4fd49f" formatted="false">"剩下 {0} 天"</string>
+    <string name="copy_f6b5da8bc039" formatted="false">"剩 {0} 小時"</string>
+    <string name="copy_d9cacd8f0afe" formatted="false">"剩下 {0} 分鐘"</string>
+    <string name="copy_cfa76aeb19cb" formatted="false">"本週 {0} 項"</string>
+    <string name="copy_635a1bc60e8c" formatted="false">"{0} / {1} 子項完成"</string>
+    <string name="copy_84e507e3a097" formatted="false">"完成 {0} 項"</string>
+    <string name="copy_ec5b34f12b4c" formatted="false">"{0}月 · 今天 {1} 項"</string>
+    <string name="copy_312907c41d2c" formatted="false">" 提醒"</string>
+    <string name="copy_0f0d8276fbee" formatted="false">"暫無提醒"</string>
+    <string name="copy_c580dc6b6d49" formatted="false">"完成待辦：{0}"</string>
+    <string name="copy_87effae88f01" formatted="false">"{0} 全天"</string>
+    <string name="copy_a67fad3c1856" formatted="false">"點擊開啟應用"</string>
+    <string name="copy_2223de9a94a5" formatted="false">"項未完成"</string>
+    <string name="copy_8825f72aead5" formatted="false">"已完成 {0} / {1} · {2}%"</string>
+    <string name="copy_fd7c76b07c51" formatted="false">"完成 {0} / {1} · 餘 {2} 項"</string>
+    <string name="copy_22e6944dc051" formatted="false">"已完成 {0} / {1}"</string>
+    <string name="copy_80caf9b17cf2" formatted="false">"一二三四五六日"</string>
+    <string name="copy_35442c038db9" formatted="false">"取消勾選"</string>
+    <string name="copy_c6cdcd00b6a5" formatted="false">"勾選"</string>
+    <string name="copy_1e14beaf4938" formatted="false">"隨手新建"</string>
+    <string name="copy_5554a1567ad6" formatted="false">"下一件事"</string>
+    <string name="copy_1015db4ed063" formatted="false">"接下來沒有安排"</string>
+    <string name="copy_808aa34ba174" formatted="false">"今日餘裕"</string>
+    <string name="copy_2a125896f3d6" formatted="false">"今天已全部完成"</string>
+    <string name="copy_bcee8e977ea5" formatted="false">"逾期待辦"</string>
+    <string name="copy_235f747f0b33" formatted="false">"沒有逾期，很好"</string>
+    <string name="copy_f9b9e94fa346" formatted="false">"分組入口"</string>
+    <string name="copy_94a7fcb72b6e" formatted="false">"分組暫無待辦"</string>
+    <string name="copy_13dae241b5f8" formatted="false">"今日進度"</string>
+    <string name="copy_72f123360542" formatted="false">"今天自由安排"</string>
+    <string name="copy_eb29f04a417e" formatted="false">"置頂事項"</string>
+    <string name="copy_79b9686f3cf6" formatted="false">"選擇一件重要的事"</string>
+    <string name="copy_1b35a08131bf" formatted="false">"截止倒數計時"</string>
+    <string name="copy_0a8d16c04425" formatted="false">"清單速覽"</string>
+    <string name="copy_3b12ff121783" formatted="false">"選擇一條有清單的待辦"</string>
+    <string name="copy_8698cd6eb46c" formatted="false">"重複安排"</string>
+    <string name="copy_efec0fbe81d9" formatted="false">"選擇一條重複待辦"</string>
+    <string name="copy_8ecc1c9957a6" formatted="false">"今日安排"</string>
+    <string name="copy_39c15a0fa623" formatted="false">"今天沒有待辦"</string>
+    <string name="copy_2255b0e578df" formatted="false">"沒有已安排的提醒"</string>
+    <string name="copy_990ba4d4fcf5" formatted="false">"逾期整理"</string>
+    <string name="copy_481868c4832f" formatted="false">"一週安排"</string>
+    <string name="copy_024ec485ebe1" formatted="false">"本週自由安排"</string>
+    <string name="copy_14fbca6c032f" formatted="false">"分組速達"</string>
+    <string name="copy_0dfdc032906a" formatted="false">"選擇常用分組"</string>
+    <string name="copy_ffbbdf7bb8a1" formatted="false">"月曆日程"</string>
+    <string name="copy_4935a2a5ec66" formatted="false">"今天沒有安排"</string>
+    <string name="copy_3761294f1ae3" formatted="false">"今日時間軸"</string>
+    <string name="copy_f565a6046e06" formatted="false">"分組工作台"</string>
+    <string name="copy_0f896f0d4213" formatted="false">"清單工作台"</string>
+    <string name="copy_4b892b5f040f" formatted="false">"完成回顧"</string>
+    <string name="copy_8253c39a48b2" formatted="false">"完成待辦後在這裡回顧"</string>
+    <string name="copy_5cdf559d7d79" formatted="false">"無法讀取待辦，請重新開啟設定頁"</string>
+    <string name="copy_c0eadef3383b" formatted="false">"取消配置"</string>
+    <string name="copy_722d55135b74" formatted="false">"組件設定"</string>
+    <string name="copy_407a8f72df4e" formatted="false">"每個桌面組件獨立儲存設定。"</string>
+    <string name="copy_d4725372cad5" formatted="false">"隱藏具體內容"</string>
+    <string name="copy_a5bd1324b404" formatted="false">"選擇最多 3 個常用分組"</string>
+    <string name="copy_1905ea724b6c" formatted="false">"固定分組"</string>
+    <string name="copy_0bdf350d7fc6" formatted="false">"統計／預設分組"</string>
+    <string name="copy_140e85a15cfe" formatted="false">"全部分組"</string>
+    <string name="copy_2444aa8b7780" formatted="false">"餘量包含逾期事項"</string>
+    <string name="copy_1761842b009c" formatted="false">"新建時提醒方式"</string>
+    <string name="copy_8d10b01f6240" formatted="false">"跟隨應用程式預設"</string>
+    <string name="copy_9ecd0c10f1cc" formatted="false">"倒數計時內容"</string>
+    <string name="copy_5984e8b36e2b" formatted="false">"最近到期待辦"</string>
+    <string name="copy_8ade30750209" formatted="false">"固定一條待辦"</string>
+    <string name="copy_d30a299c3bde" formatted="false">"選擇固定待辦"</string>
+    <string name="copy_4ac5d790df7a" formatted="false">"暫無符合資格的待辦，請先在應用程式中新增。"</string>
+    <string name="copy_fc8fad4b11b4" formatted="false">"倒數計時為估算值，刷新受系統後台調度影響；截止時間始終保留，提醒仍按應用設定觸發。"</string>
+    <string name="copy_3e7e4fdba7c5" formatted="false">"請選擇有效的待辦"</string>
+    <string name="copy_f42a1238b44a" formatted="false">"儲存失敗，請重試"</string>
+    <string name="copy_a7ec01a65f09" formatted="false">"儲存並應用"</string>
+    <string name="copy_58b6df105908" formatted="false">" · 已完成"</string>
+    <string name="copy_bf25a728aa45" formatted="false">"待辦列表"</string>
+    <string name="copy_211d36ccbe1e" formatted="false">"今日概覽"</string>
+    <string name="copy_291350f7bb48" formatted="false">"待辦 · 隨手新建"</string>
+    <string name="copy_2d959dd14891" formatted="false">"隨手新建，2×1，一個明確入口，想起就記下，不在桌面內輸入。"</string>
+    <string name="copy_990fb9a65cca" formatted="false">"待辦 · 下一件事"</string>
+    <string name="copy_56beeb84f103" formatted="false">"下一件事，2×1，僅展示最近一個未完成待辦，時間先於標題。"</string>
+    <string name="copy_8360751ddd68" formatted="false">"待辦 · 今日餘裕"</string>
+    <string name="copy_c623b4cebec7" formatted="false">"今日餘裕，2×1，突出今天尚未完成的數量，適合極簡桌面。"</string>
+    <string name="copy_3fe2c1e558fc" formatted="false">"待辦 · 逾期待辦"</string>
+    <string name="copy_d5e7432d8c3f" formatted="false">"逾期待辦，2×1，用數量與文字共同提示逾期，不用大面積紅色製造焦慮。"</string>
+    <string name="copy_7a2f2634e6ca" formatted="false">"待辦 · 分組入口"</string>
+    <string name="copy_9341f0e183b8" formatted="false">"分組入口，2×1，固定常用分組，顯示名稱和剩餘數量。"</string>
+    <string name="copy_66161e18ddcc" formatted="false">"待辦 · 今日進度"</string>
+    <string name="copy_ba04e85a45dd" formatted="false">"今日進度，2×2，完成比例、已完成數與餘量一眼可見。"</string>
+    <string name="copy_896415d1c29a" formatted="false">"待辦事項 · 置頂事項"</string>
+    <string name="copy_880cbe2d58a0" formatted="false">"置頂事項，2×2，固定一條重要待辦事項，突出截止時間和標題。"</string>
+    <string name="copy_918651c1cda3" formatted="false">"待辦 · 截止倒數計時"</string>
+    <string name="copy_2228b9330fbd" formatted="false">"截止倒數計時，2×2，顯示距離下一截止的小時/分鐘，同時保留絕對截止時間。"</string>
+    <string name="copy_31f14e94a8bc" formatted="false">"待辦 · 清單速覽"</string>
+    <string name="copy_15731d0fe8b2" formatted="false">"清單速覽，2×2，顯示一項待辦的清單摘要與進度，空間小時不放逐項操作。"</string>
+    <string name="copy_7e3da53bd306" formatted="false">"待辦 · 重複安排"</string>
+    <string name="copy_36721c0bb285" formatted="false">"重複安排，2×2，只看重複待辦的下一期，區分今天與下次發生日期。"</string>
+    <string name="copy_e2c500f64dae" formatted="false">"待辦 · 今日安排"</string>
+    <string name="copy_2ddb8bb2c25e" formatted="false">"今日安排，4×2，按截止時間排列當前最相關事項，不在組件內滾動。"</string>
+    <string name="copy_6f316dedc5ce" formatted="false">"待辦 · 下次提醒"</string>
+    <string name="copy_d967c9e437d4" formatted="false">"下次提醒，4×2，區分提醒觸發時間與待辦截止時間，避免把提前提醒看成截止。"</string>
+    <string name="copy_0e8e40b10949" formatted="false">"待辦 · 逾期整理"</string>
+    <string name="copy_bfaad12217ab" formatted="false">"逾期整理，4×2，顯示最需處理的逾期待辦和逾期時長，給予調整時間入口。"</string>
+    <string name="copy_745cd77df2ec" formatted="false">"待辦 · 一週安排"</string>
+    <string name="copy_752e1b51f5d0" formatted="false">"一週安排，4×2，展示本週每日未完成數量，今天明確高亮。"</string>
+    <string name="copy_0c3ae528ee18" formatted="false">"待辦 · 分組速達"</string>
+    <string name="copy_318ff5691990" formatted="false">"分組速達，4×2，三個常用分組分列，名稱、數量、今日到期分層展示。"</string>
+    <string name="copy_06be5fcce6d3" formatted="false">"待辦 · 月曆日程"</string>
+    <string name="copy_369d56eed895" formatted="false">"月曆日程，4×4，月視圖與今日安排上下分區，日期標記和時間資訊各有層級。"</string>
+    <string name="copy_66f06c72f821" formatted="false">"待辦 · 今日時間軸"</string>
+    <string name="copy_039359a8972b" formatted="false">"今日時間軸，4×4，全天與定時事項分區，時間獨立成列，支援少量直接完成。"</string>
+    <string name="copy_31f02d462d45" formatted="false">"待辦 · 分組工作台"</string>
+    <string name="copy_b6345f929f03" formatted="false">"分組工作台，4×4，一個分組的進度、臨近截止值與待辦清單總結。"</string>
+    <string name="copy_3315b47cd02e" formatted="false">"待辦 · 清單工作台"</string>
+    <string name="copy_f767f832c0db" formatted="false">"清單工作台，4×4，固定含清單的待辦，直接勾選子項，不等同完成整個待辦。"</string>
+    <string name="copy_2b9ac998a8b8" formatted="false">"待辦事項 · 完成回顧"</string>
+    <string name="copy_a850e596f8d5" formatted="false">"完成回顧，4×4，查看近 7 日完成量、每日分佈和今日完成記錄。"</string>
+    <string name="copy_ce3ba078aa59" formatted="false">"開始時提醒"</string>
+    <string name="copy_6146c625a990" formatted="false">"到期時提醒"</string>
+    <string name="copy_0ca3f5ba8663" formatted="false">"開始前 {0} 分鐘"</string>
+    <string name="copy_0a44c192f0bc" formatted="false">"到期前 {0} 分鐘"</string>
+    <string name="copy_64d59358e075" formatted="false">"「液態玻璃」主題下主頁底部操作列（四聯功能列）跟手控制項邊緣的折射效果在選取狀態時依然存在"</string>
+    <string name="copy_2202b3be2410" formatted="false">"Liquid Glass 效果"</string>
+    <string name="copy_20ebd964a666" formatted="false">"英語語言下的部分單字／句子未正確顯示首字母大寫"</string>
+    <string name="copy_074e10c73813" formatted="false">"調整LiquidGlass的效果"</string>
+    <string name="copy_cbbdf615ed86" formatted="false">"範例開關"</string>
+    <string name="copy_a5a2b049f3c6" formatted="false">"範例進度"</string>
+    <string name="copy_b72242399e55" formatted="false">"LiquidGlass 材質效果與控制項互動動效"</string>
+    <string name="copy_bdde3ac2a341" formatted="false">"「關於」頁面"</string>
+    <string name="copy_536eba1de44a" formatted="false">"英語介面部分文字大小寫及長文字排版問題"</string>
+    <string name="copy_ba2842bb5a37" formatted="false">"調整部分板塊UI"</string>
+    <string name="copy_5fd27a1aa2f7" formatted="false">"已將舊專注設定就近調整至新的範圍與步長，進行中的計時保持不變。"</string>
+    <string name="copy_58ad2b41710d" formatted="false">"原計畫為 {0} 輪，僅在點擊套用後才會修改。"</string>
+    <string name="copy_38f60c0c8fdc" formatted="false">"調整部分UI的顯示問題"</string>
+    <string name="copy_b57ea410fd96" formatted="false">"解決了在LiquidGlass主題下的部分UI特性及效能問題"</string>
+    <string name="copy_1e4ada925c3f" formatted="false">"解決了在LiquidGlass主題下底欄的跟手控制項在特定位置下觸發的閃退BUG"</string>
+    <string name="copy_79c5fffcb18e" formatted="false">"「專注」功能"</string>
+    <string name="copy_ad32092ddf6b" formatted="false">"今日已專注 {0}"</string>
+    <string name="copy_6039b1f3996f" formatted="false">"{0} 個完整番茄"</string>
+    <string name="copy_0d73ace99c4a" formatted="false">"{0} 輪"</string>
+    <string name="copy_24c6aef03f67" formatted="false">"本次目標 · 選填"</string>
+    <string name="copy_190b65cc145f" formatted="false">"未關聯待辦"</string>
+    <string name="copy_fc107498ec60" formatted="false">"已完成 {0} / {1} 輪"</string>
+    <string name="copy_a52d704cc3ac" formatted="false">"接下來"</string>
+    <string name="copy_eff6e7c48311" formatted="false">"本組完成"</string>
+    <string name="copy_85b2e0a42ae4" formatted="false">"{0} · {1} 分鐘"</string>
+    <string name="copy_eec6a07009e1" formatted="false">"不再進入休息"</string>
+    <string name="copy_2db293717d59" formatted="false">"自動銜接"</string>
+    <string name="copy_ff8e5bfec5d2" formatted="false">"第 {0} 輪"</string>
+    <string name="copy_ef74cd8e3a76" formatted="false">"專注設定"</string>
+    <string name="copy_6b40fb2a1a96" formatted="false">"本組已結束"</string>
+    <string name="copy_c423b928ff63" formatted="false">"每 {0} 輪長休息"</string>
+    <string name="copy_3688a7a2bd79" formatted="false">"最後一輪後結束"</string>
+    <string name="copy_a0c09e12077a" formatted="false">"開始 {0} 分鐘專注"</string>
+    <string name="copy_447f9d7d10ee" formatted="false">"{0} 輪 · 預計 {1}，含休息"</string>
+    <string name="copy_480ec60efd25" formatted="false">"專注 {0} 分鐘 · 短休息 {1} 分鐘 · 長休息 {2} 分鐘"</string>
+    <string name="copy_895d417f08a0" formatted="false">"本組時長保持不變，可調整總輪數。"</string>
+    <string name="copy_759233fe1fa3" formatted="false">"留一點時間，慢慢恢復。"</string>
+    <string name="copy_99ada8bde17f" formatted="false">"站起來，鬆一口氣。"</string>
+    <string name="copy_459910616ac9" formatted="false">"本輪休息結束後自動進入專注"</string>
+    <string name="copy_df739b017fd3" formatted="false">"返回後仍繼續計時"</string>
+    <string name="copy_5764123ffb38" formatted="false">"這一段專注，完成了。"</string>
+    <string name="copy_4903f0b653d6" formatted="false">"個完整番茄"</string>
+    <string name="copy_f420130123ce" formatted="false">"記錄已儲存，休息和暫停不計入專注時長。"</string>
+    <string name="copy_fff33732fc97" formatted="false">"休息"</string>
+    <string name="copy_c3e860113dc3" formatted="false">"輪數"</string>
+    <string name="copy_a47e7eb4dfa5" formatted="false">"共 {0} 輪 · {1} 專注"</string>
+    <string name="copy_0998163f6395" formatted="false">"含休息預計 {0}"</string>
+    <string name="copy_c8550237ba70" formatted="false">"儲存設定"</string>
+    <string name="copy_e19cceef030c" formatted="false">"不關聯，獨立專注"</string>
+    <string name="copy_b03af623d4cd" formatted="false">"取消關聯待辦"</string>
+    <string name="copy_231530ddc697" formatted="false">"儲存安排"</string>
+    <string name="copy_e5fd7b780170" formatted="false">"共 {0} 輪 · 餘 {1} 輪"</string>
+    <string name="copy_6f63cc088c7e" formatted="false">"關閉專注設定"</string>
+    <string name="copy_1c41b97dea29" formatted="false">"下拉關閉"</string>
+    <string name="copy_062448a34286" formatted="false">"「專注設定」頁面佈局"</string>
+    <string name="copy_1d72728923bb" formatted="false">"專注過程中在應用主頁的呈現"</string>
+    <string name="copy_2af738221d61" formatted="false">"專注設定頁面"</string>
+    <string name="copy_233185bc06e5" formatted="false">"專注時在主頁的提醒的視覺元素"</string>
+    <string name="copy_79cd8b92c344" formatted="false">"在部分搭載4奈米晶片的平板裝置上使用LiquidGlass主題時的效能問題"</string>
+</resources>

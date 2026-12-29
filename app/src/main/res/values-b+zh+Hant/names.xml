@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name" formatted="false">"待辦"</string>
+    <string name="widget_list" formatted="false">"待辦列表"</string>
+    <string name="widget_overview" formatted="false">"今日概覽"</string>
+    <string name="widget_s01" formatted="false">"待辦 · 隨手新建"</string>
+    <string name="widget_s01_description" formatted="false">"隨手新建，2×1，一個明確入口，想起就記下，不在桌面內輸入。"</string>
+    <string name="widget_s02" formatted="false">"待辦 · 下一件事"</string>
+    <string name="widget_s02_description" formatted="false">"下一件事，2×1，僅展示最近一個未完成待辦，時間先於標題。"</string>
+    <string name="widget_s03" formatted="false">"待辦 · 今日餘裕"</string>
+    <string name="widget_s03_description" formatted="false">"今日餘裕，2×1，突出今天尚未完成的數量，適合極簡桌面。"</string>
+    <string name="widget_s04" formatted="false">"待辦 · 逾期待辦"</string>
+    <string name="widget_s04_description" formatted="false">"逾期待辦，2×1，用數量與文字共同提示逾期，不用大面積紅色製造焦慮。"</string>
+    <string name="widget_s05" formatted="false">"待辦 · 分組入口"</string>
+    <string name="widget_s05_description" formatted="false">"分組入口，2×1，固定常用分組，顯示名稱和剩餘數量。"</string>
+    <string name="widget_m01" formatted="false">"待辦 · 今日進度"</string>
+    <string name="widget_m01_description" formatted="false">"今日進度，2×2，完成比例、已完成數與餘量一眼可見。"</string>
+    <string name="widget_m02" formatted="false">"待辦事項 · 置頂事項"</string>
+    <string name="widget_m02_description" formatted="false">"置頂事項，2×2，固定一條重要待辦事項，突出截止時間和標題。"</string>
+    <string name="widget_m03" formatted="false">"待辦 · 截止倒數計時"</string>
+    <string name="widget_m03_description" formatted="false">"截止倒數計時，2×2，顯示距離下一截止的小時/分鐘，同時保留絕對截止時間。"</string>
+    <string name="widget_m04" formatted="false">"待辦 · 清單速覽"</string>
+    <string name="widget_m04_description" formatted="false">"清單速覽，2×2，顯示一項待辦的清單摘要與進度，空間小時不放逐項操作。"</string>
+    <string name="widget_m05" formatted="false">"待辦 · 重複安排"</string>
+    <string name="widget_m05_description" formatted="false">"重複安排，2×2，只看重複待辦的下一期，區分今天與下次發生日期。"</string>
+    <string name="widget_w01" formatted="false">"待辦 · 今日安排"</string>
+    <string name="widget_w01_description" formatted="false">"今日安排，4×2，按截止時間排列當前最相關事項，不在組件內滾動。"</string>
+    <string name="widget_w02" formatted="false">"待辦 · 下次提醒"</string>
+    <string name="widget_w02_description" formatted="false">"下次提醒，4×2，區分提醒觸發時間與待辦截止時間，避免把提前提醒看成截止。"</string>
+    <string name="widget_w03" formatted="false">"待辦 · 逾期整理"</string>
+    <string name="widget_w03_description" formatted="false">"逾期整理，4×2，顯示最需處理的逾期待辦和逾期時長，給予調整時間入口。"</string>
+    <string name="widget_w04" formatted="false">"待辦 · 一週安排"</string>
+    <string name="widget_w04_description" formatted="false">"一週安排，4×2，展示本週每日未完成數量，今天明確高亮。"</string>
+    <string name="widget_w05" formatted="false">"待辦 · 分組速達"</string>
+    <string name="widget_w05_description" formatted="false">"分組速達，4×2，三個常用分組分列，名稱、數量、今日到期分層展示。"</string>
+    <string name="widget_l01" formatted="false">"待辦 · 月曆日程"</string>
+    <string name="widget_l01_description" formatted="false">"月曆日程，4×4，月視圖與今日安排上下分區，日期標記和時間資訊各有層級。"</string>
+    <string name="widget_l02" formatted="false">"待辦 · 今日時間軸"</string>
+    <string name="widget_l02_description" formatted="false">"今日時間軸，4×4，全天與定時事項分區，時間獨立成列，支援少量直接完成。"</string>
+    <string name="widget_l03" formatted="false">"待辦 · 分組工作台"</string>
+    <string name="widget_l03_description" formatted="false">"分組工作台，4×4，一個分組的進度、臨近截止值與待辦清單總結。"</string>
+    <string name="widget_l04" formatted="false">"待辦 · 清單工作台"</string>
+    <string name="widget_l04_description" formatted="false">"清單工作台，4×4，固定含清單的待辦，直接勾選子項，不等同完成整個待辦。"</string>
+    <string name="widget_l05" formatted="false">"待辦事項 · 完成回顧"</string>
+    <string name="widget_l05_description" formatted="false">"完成回顧，4×4，查看近 7 日完成量、每日分佈和今日完成記錄。"</string>
+</resources>

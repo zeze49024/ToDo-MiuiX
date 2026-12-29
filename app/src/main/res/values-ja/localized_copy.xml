@@ -1,0 +1,1532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="copy_283f8f5a55df" formatted="false">"チェックリスト"</string>
+    <string name="copy_daf4e1096bfa" formatted="false">"犬耳付箋"</string>
+    <string name="copy_26b5766ede1f" formatted="false">"リマインダーベル"</string>
+    <string name="copy_c8f92ea764c2" formatted="false">"カレンダーの目盛り"</string>
+    <string name="copy_50d6d0e6338e" formatted="false">"軽い仕上がり"</string>
+    <string name="copy_3b009a147281" formatted="false">"ネイティブに追加"</string>
+    <string name="copy_da8f42f79faf" formatted="false">"LAN受信"</string>
+    <string name="copy_2adce37b548b" formatted="false">"バックアップと復元"</string>
+    <string name="copy_f122d6a5758c" formatted="false">"出典不明 (歴史的添付ファイル)"</string>
+    <string name="copy_3c06068519fa" formatted="false">" · 繰り返しルール"</string>
+    <string name="copy_c2a4f150f308" formatted="false">"同じ ID でコンテンツが異なる添付ファイルが既に関連付けられています。別の To Do ファイルまたはエクスポート ファイルを選択してください。"</string>
+    <string name="copy_6d0e1afa9e18" formatted="false">"既存の To Do を選択してください"</string>
+    <string name="copy_1c48a43b4add" formatted="false">"添付ファイルが欠落しているか破損しているため、復元できません"</string>
+    <string name="copy_4ae9b2d603b8" formatted="false">"添付ファイルのクリーニングに失敗しました。後で再試行します"</string>
+    <string name="copy_102785cdcc7d" formatted="false">"添付ファイルはもう存在しません"</string>
+    <string name="copy_c7225dbf105e" formatted="false">"付属品"</string>
+    <string name="copy_1a72fdbc6da4" formatted="false">"添付ファイルを共有する"</string>
+    <string name="copy_90c800d436bc" formatted="false">"添付ファイルを保存できません"</string>
+    <string name="copy_6a586e00a65f" formatted="false">"添付ファイルのパスが無効です"</string>
+    <string name="copy_7f6ffd25ee9e" formatted="false">"アタッチメントのクリーニングを再試行する必要があります"</string>
+    <string name="copy_3ca062d6bac1" formatted="false">"ファイルが許可されたサイズを超えています"</string>
+    <string name="copy_f90d90601fba" formatted="false">"データが現在のバックアップ形式のサイズ制限を超えています"</string>
+    <string name="copy_4fe74a485fdf" formatted="false">"添付ファイルが見つからないか破損しています: {0}"</string>
+    <string name="copy_8247cabad4ef" formatted="false">"バックアップに不正なパスが含まれています"</string>
+    <string name="copy_6de0f1b822ca" formatted="false">"バックアップ エントリが重複しているか多すぎる"</string>
+    <string name="copy_966c8caa9287" formatted="false">"バックアップ解凍コンテンツが 500 MB を超える"</string>
+    <string name="copy_6d08619204d7" formatted="false">"このバックアップ形式はサポートされていません"</string>
+    <string name="copy_a5a226f944d3" formatted="false">"バックアップデータの検証に失敗しました"</string>
+    <string name="copy_2788db1c98b6" formatted="false">"バックアップバージョンが新しすぎます"</string>
+    <string name="copy_31d04e45d531" formatted="false">"添付ファイルリストに一貫性がありません"</string>
+    <string name="copy_0712352da89d" formatted="false">"バックアップには冗長なエントリが含まれています"</string>
+    <string name="copy_37e9f234707b" formatted="false">"添付ファイルの検証に失敗しました: {0}"</string>
+    <string name="copy_f6fca3a16787" formatted="false">"バックアップタスクが多すぎます"</string>
+    <string name="copy_14c2d26931a4" formatted="false">"タスクIDが重複しています"</string>
+    <string name="copy_adb4b672b1cb" formatted="false">"重複したインスタンス ID の競合"</string>
+    <string name="copy_703d2bf5564a" formatted="false">"ToDo インデックスがコンテンツと一致していません"</string>
+    <string name="copy_bc62d1b6b936" formatted="false">"仕事"</string>
+    <string name="copy_15d208d1b4c9" formatted="false">"生活"</string>
+    <string name="copy_2118cbc10988" formatted="false">"学習"</string>
+    <string name="copy_92c2958ca3b2" formatted="false">"すべての日付"</string>
+    <string name="copy_15f26621cdce" formatted="false">"締め切り"</string>
+    <string name="copy_d5f5a7a01073" formatted="false">"今日"</string>
+    <string name="copy_f744e49b97fd" formatted="false">"今日と期限を過ぎた"</string>
+    <string name="copy_da7ecec544ad" formatted="false">"期限超過"</string>
+    <string name="copy_7c525e53e2eb" formatted="false">"日時未設定"</string>
+    <string name="copy_565d64601d4d" formatted="false">"優先度"</string>
+    <string name="copy_07ec86e0f1d4" formatted="false">"作成時間"</string>
+    <string name="copy_e83654164a44" formatted="false">"名前を空にすることはできません"</string>
+    <string name="copy_54b89f901274" formatted="false">"未分類"</string>
+    <string name="copy_cdb297fa6051" formatted="false">"未分類は、グループ化されていない To-Do を保存するために使用されます。別の名前を使用してください。"</string>
+    <string name="copy_bbd74b42ac32" formatted="false">"この名前はすでに存在します"</string>
+    <string name="copy_24ef36ae15c4" formatted="false">"{0} 年間の稼働日スケジュールは確認されていません。まず設定で年間カレンダーをインポートしてください。"</string>
+    <string name="copy_eeba5c9ff347" formatted="false">"このルールには有効な発生日がありません。最初の日付または終了条件を調整してください。"</string>
+    <string name="copy_b185c074e86e" formatted="false">"延長期間の指定は7日以内である必要があります"</string>
+    <string name="copy_b9d8853e0ce7" formatted="false">"期限切れ"</string>
+    <string name="copy_4f22584c1682" formatted="false">"残り {0} 日"</string>
+    <string name="copy_355fc0d6e3cd" formatted="false">"残り {0} 時間"</string>
+    <string name="copy_12b3f4a16dad" formatted="false">"残り {0} 分"</string>
+    <string name="copy_94dcac0978b9" formatted="false">"タイトルを入力してください(最大500文字)"</string>
+    <string name="copy_5069df792774" formatted="false">"無効な優先順位またはリマインダー間隔"</string>
+    <string name="copy_bc8a95000f81" formatted="false">"繰り返し間隔は 1 ～ 1000 にする必要があります"</string>
+    <string name="copy_52d2880d8268" formatted="false">"年間繰り返し間隔は最大 100 年"</string>
+    <string name="copy_195e0300c385" formatted="false">"繰り返し回数が無効です"</string>
+    <string name="copy_c33194be23b6" formatted="false">"週の繰り返しは無効です"</string>
+    <string name="copy_93a7613f870e" formatted="false">"月と週の順序は無効です"</string>
+    <string name="copy_931467630b2e" formatted="false">"月と日が無効です"</string>
+    <string name="copy_49d985a47306" formatted="false">"最大 20 件のリマインダー、最長 1 年前"</string>
+    <string name="copy_e54a2ce8b71f" formatted="false">"リマインダー時間が無効です"</string>
+    <string name="copy_5367db9bbb2f" formatted="false">"日付を選択してください"</string>
+    <string name="copy_738773d86cb1" formatted="false">"繰り返しの終了日は最初の期間より前にすることはできません"</string>
+    <string name="copy_f1b55342a763" formatted="false">"最大 1 年前までの独立したリマインダー"</string>
+    <string name="copy_65de720b8457" formatted="false">"開始日を選択してください"</string>
+    <string name="copy_346d142274fb" formatted="false">"終了時間は開始時間より遅くする必要があります"</string>
+    <string name="copy_b60c578b678e" formatted="false">"繰り返しの To Do には日付が必要です"</string>
+    <string name="copy_8e2bad7ea6ca" formatted="false">"無効な年またはバージョンです"</string>
+    <string name="copy_5253f47cb256" formatted="false">"政府ウェブサイトのソースを提供する必要がある"</string>
+    <string name="copy_d5e960a40846" formatted="false">"日付が年と一致しません"</string>
+    <string name="copy_d426d964a1d0" formatted="false">"同じ日に休暇をとり、同時に出勤することはできません"</string>
+    <string name="copy_b75bf007a1e7" formatted="false">"国務院発明ニュース"</string>
+    <string name="copy_90d1d9a4a590" formatted="false">"すでにタイミングをとっているグループがいます。まず現在のタイミングに戻ってください。"</string>
+    <string name="copy_9d9152e04110" formatted="false">"まず前のグループの結果を確認して完了してください"</string>
+    <string name="copy_30e497e039ce" formatted="false">"関連付けられた To-Do が完了したか削除されました。もう一度選択してください"</string>
+    <string name="copy_41d42ade41e8" formatted="false">"集中"</string>
+    <string name="copy_d1befcabb947" formatted="false">"短い休憩"</string>
+    <string name="copy_d5e1aed34f39" formatted="false">"長い休憩"</string>
+    <string name="copy_a307261f358d" formatted="false">"自由な集中"</string>
+    <string name="copy_60c5316cac48" formatted="false">"この重点グループは早期に終了しました"</string>
+    <string name="copy_54d5e204e5a0" formatted="false">"前バージョンのタイマーが終了しました"</string>
+    <string name="copy_b37e4de6e3ce" formatted="false">"このグループの焦点は完了しました"</string>
+    <string name="copy_f2e7f8467db1" formatted="false">"{0} が終了し、{1} が開始されました"</string>
+    <string name="copy_0da069aa811a" formatted="false">"現在、調整する焦点の計画はありません"</string>
+    <string name="copy_9f1e90a86098" formatted="false">"合計ラウンド数は 1 ～ 99 でなければなりません"</string>
+    <string name="copy_ab43b4eee272" formatted="false">"新しいラウンドの数は完了したラウンドの数を超えることはなく、確認して早めに終了する必要があります。"</string>
+    <string name="copy_9a86da03a656" formatted="false">"タイミングを重視する"</string>
+    <string name="copy_22910666c60b" formatted="false">"フォーカスまたはレストフェーズと残り時間を表示"</string>
+    <string name="copy_a945f9876c6b" formatted="false">"ポモドーロ終了リマインダー"</string>
+    <string name="copy_b6c7847b3675" formatted="false">"集中または休憩が終了したときのリマインダー"</string>
+    <string name="copy_1dca27a69ae1" formatted="false">"集中中"</string>
+    <string name="copy_7e9d957de79b" formatted="false">"短い休憩中"</string>
+    <string name="copy_d605f6443279" formatted="false">"長い休憩中"</string>
+    <string name="copy_a4f06b708c62" formatted="false">"{0}・一時停止中"</string>
+    <string name="copy_94e854bb2b65" formatted="false">"{0}\nこのステージが終了したら結果を確認してください"</string>
+    <string name="copy_568c1e74fb06" formatted="false">"残り時間"</string>
+    <string name="copy_05122b0c8ce0" formatted="false">"残り {0}"</string>
+    <string name="copy_8f168e0bb7ea" formatted="false">"{0}\n残り {1}"</string>
+    <string name="copy_8d12fc0d4eb2" formatted="false">"一時停止する"</string>
+    <string name="copy_7c9691192f1b" formatted="false">"続ける"</string>
+    <string name="copy_8696f3b50fd9" formatted="false">"{0} が終了しました"</string>
+    <string name="copy_523fb6184d48" formatted="false">"{0} 秒"</string>
+    <string name="copy_c65627ead130" formatted="false">"{0}分"</string>
+    <string name="copy_cbdefbb50780" formatted="false">"{0} · {1} ラウンドを完了 · {2} フォーカス"</string>
+    <string name="copy_ab246190e3c4" formatted="false">"{0} · {1} はタイミングです"</string>
+    <string name="copy_66f401e484b5" formatted="false">"クリックしてポモドーロを表示"</string>
+    <string name="copy_3bd1735392fa" formatted="false">"ラウンド {0} / {1} 濃度"</string>
+    <string name="copy_74af7bda1721" formatted="false">"{0} / {1} ラウンドの集中を完了しました"</string>
+    <string name="copy_217cfe7db1e3" formatted="false">"システムに従う"</string>
+    <string name="copy_9937e365aaf3" formatted="false">"簡体字中国語"</string>
+    <string name="copy_1c95ab9b144e" formatted="false">"繁体字中国語"</string>
+    <string name="copy_77710aedc74e" formatted="false">"日本語"</string>
+    <string name="copy_1625179badc0" formatted="false">"月"</string>
+    <string name="copy_85217f7aff77" formatted="false">"日"</string>
+    <string name="copy_9b56bad3d3c6" formatted="false">"ToDoリマインダー"</string>
+    <string name="copy_3ae8b0a8a544" formatted="false">"やらなければいけないことはある"</string>
+    <string name="copy_2b4df9eea51c" formatted="false">"読書リマインダー…"</string>
+    <string name="copy_1be1416e08a8" formatted="false">"ToDoを表示するにはロックを解除してください"</string>
+    <string name="copy_b88f02974ea0" formatted="false">"前の項目"</string>
+    <string name="copy_5ac26f694d7a" formatted="false">"{0}/{1} リマインダー"</string>
+    <string name="copy_f8baad25a051" formatted="false">"次の項目"</string>
+    <string name="copy_c0b3fbff51cc" formatted="false">"完了"</string>
+    <string name="copy_1acbfd6b9c0f" formatted="false">"{0}分後"</string>
+    <string name="copy_118d9c4da3a5" formatted="false">"鳴るのをやめる"</string>
+    <string name="copy_38844b135cf7" formatted="false">"もっと見る"</string>
+    <string name="copy_99a129116543" formatted="false">"ToDoの詳細"</string>
+    <string name="copy_59cde070b585" formatted="false">"遅延時間を選択してください"</string>
+    <string name="copy_7e68aa2516e5" formatted="false">"この問題に関するフォローアップ リマインダーを停止する"</string>
+    <string name="copy_aae244afe6cc" formatted="false">"この問題をスキップする"</string>
+    <string name="copy_b033a8231037" formatted="false">"通知がオンになっていない"</string>
+    <string name="copy_2783e2ab39ba" formatted="false">"正確なリマインダーがオンになっていないため、リマインダーが遅れる可能性があります。"</string>
+    <string name="copy_28e0395d53b6" formatted="false">"強力なリマインダー通知チャネルではポップアップが許可されません"</string>
+    <string name="copy_87cd564b7bd9" formatted="false">"全画面リマインダー権限が有効になっていません"</string>
+    <string name="copy_e5c7d10cf609" formatted="false">"上部表示許可が有効になっていません"</string>
+    <string name="copy_f3a03c4259d0" formatted="false">"アラームの音量がゼロです"</string>
+    <string name="copy_e910f6aa132c" formatted="false">"一般的なリマインダー通知チャネルは閉鎖されました"</string>
+    <string name="copy_ac5b18ecddcd" formatted="false">"システム設定を開けません。手動で設定を入力し、「To Do」を検索してください。"</string>
+    <string name="copy_a35c13292047" formatted="false">"シャオミ/レッドミ/POCO"</string>
+    <string name="copy_be548deba4a0" formatted="false">"栄光"</string>
+    <string name="copy_5ed54f93d640" formatted="false">"ワンプラス"</string>
+    <string name="copy_cde6f1cf9f0d" formatted="false">"その他のブランド"</string>
+    <string name="copy_8f330c4b3ded" formatted="false">"自己起動とバックグラウンド実行"</string>
+    <string name="copy_2ee9216bc618" formatted="false">"To-Do を自動的に開始できるようにするには、設定で「自動開始」を検索します。必要に応じて、アプリのバッテリー設定で無制限を選択します。"</string>
+    <string name="copy_827c9b6dfd42" formatted="false">"背景のポップアップとロック画面の表示"</string>
+    <string name="copy_443d4e2783e4" formatted="false">"アプリケーションの権限またはその他の権限で、背景のポップアップ インターフェイスとロック画面の表示を確認します。強力な注意喚起を行うには、他のアプリケーションの上位層の表示も確認する必要があります。"</string>
+    <string name="copy_e69968577d33" formatted="false">"最近のタスク"</string>
+    <string name="copy_62d102f718cd" formatted="false">"リマインダーがまだバックグラウンド クリーニングの影響を受けている場合は、最近のタスクの To Do をロックできます。"</string>
+    <string name="copy_6120f3900439" formatted="false">"セルフスタート"</string>
+    <string name="copy_a7d591a2d135" formatted="false">"設定で「セルフスタート」を検索するか、アプリと権限、権限管理に移動して、ToDo の自動開始を許可します。"</string>
+    <string name="copy_5eb2f18cda40" formatted="false">"バックグラウンド消費電力管理"</string>
+    <string name="copy_aae00a44b7e7" formatted="false">"To-Do をバックグラウンドで実行し続けることができるようにするには、バッテリー設定で「バックグラウンド消費電力管理」/「バックグラウンド高消費電力」を見つけます。"</string>
+    <string name="copy_d7a747102b76" formatted="false">"通知と背景表示"</string>
+    <string name="copy_c6008548e8bb" formatted="false">"アプリケーションの通知設定でリマインダーのカテゴリ、ロック画面、フローティング通知を確認してください。強力なリマインダーが必要な場合は、背景のポップアップまたはフローティング ウィンドウの設定を確認してください。"</string>
+    <string name="copy_823dd38da929" formatted="false">"アプリケーションの起動管理"</string>
+    <string name="copy_8528ca249ba6" formatted="false">"設定で「アプリの起動管理」を検索し、To-Do を手動管理に変更し、自動起動、関連する起動、およびバックグラウンド アクティビティを許可するようにチェックを入れます。"</string>
+    <string name="copy_611a29319d5e" formatted="false">"バッテリーと最近のタスク"</string>
+    <string name="copy_2d1d47994178" formatted="false">"バックグラウンド制限を確認してください。必要に応じて、マルチタスク インターフェイスで To-Do をロックします。"</string>
+    <string name="copy_d9a3e7077fa4" formatted="false">"通知と表示"</string>
+    <string name="copy_fc0759554c4b" formatted="false">"リマインダーのカテゴリ、ロック画面、バナー通知を確認します。強力なリマインダー チェックは他のアプリケーションの上に表示されます。"</string>
+    <string name="copy_056b8ecbdbdf" formatted="false">"自動起動と連動起動"</string>
+    <string name="copy_9dbf1873d95f" formatted="false">"設定で「自動起動」または「アプリの起動」を検索し、現在のシステムが提供するアプリケーション管理オプションで ToDo の実行を許可します。"</string>
+    <string name="copy_ce4fa29cf7ec" formatted="false">"アプリのバッテリー管理"</string>
+    <string name="copy_e7ae0a239642" formatted="false">"アプリの詳細からバッテリー使用量または電力消費管理を見つけ、実際のメニューを押してバックグラウンドアクティビティを許可します。自動最適化によってリマインダーが制限されるかどうかを確認します。"</string>
+    <string name="copy_bad95d0c146b" formatted="false">"リマインダーのカテゴリ、ロック画面、バナー通知を確認します。フローティング ウィンドウと背景のポップアップ オプションを確認して、強力なリマインダーを確認してください (システムによって提供されている場合)。"</string>
+    <string name="copy_517484e7f247" formatted="false">"バックグラウンドで実行中"</string>
+    <string name="copy_223ebc055cfb" formatted="false">"アプリの詳細からバッテリーまたはバックグラウンドアクティビティの設定に移動し、ToDo の実行が制限されているかどうかを確認します。"</string>
+    <string name="copy_61c609e185f4" formatted="false">"リマインダーのカテゴリ、ロック画面、ポップアップ通知を確認します。特別な表示権限を確認するための強力なリマインダー。"</string>
+    <string name="copy_52fdbbaeda4c" formatted="false">"タスク"</string>
+    <string name="copy_0c184871f658" formatted="false">"昨日"</string>
+    <string name="copy_b1d841b978fb" formatted="false">"明日"</string>
+    <string name="copy_3af10e41b881" formatted="false">"M日"</string>
+    <string name="copy_e4425c70f88c" formatted="false">"M、D、yyyy"</string>
+    <string name="copy_bc1998527e22" formatted="false">"(一日中)"</string>
+    <string name="copy_36ea314015fd" formatted="false">"終了 {0}{1} · {2}"</string>
+    <string name="copy_326a19bcba2e" formatted="false">"スヌーズリマインダー"</string>
+    <string name="copy_036405eba3a5" formatted="false">"一般的な To Do リマインダー"</string>
+    <string name="copy_8c54ad12120d" formatted="false">"目覚まし時計のリマインダー"</string>
+    <string name="copy_996bcf91877b" formatted="false">"アプリでアラーム着信音を再生します。権限が許可されている場合、全画面リマインダーを自動的に表示します"</string>
+    <string name="copy_ca5d9106b90c" formatted="false">"期限のやるべきこと"</string>
+    <string name="copy_d9a51b8ccae3" formatted="false">"ロック解除後に To Do コンテンツを表示する"</string>
+    <string name="copy_ba8ec4237ab5" formatted="false">"期限のやるべきこと"</string>
+    <string name="copy_876d80cccc0c" formatted="false">"延期する"</string>
+    <string name="copy_879d8543c3f3" formatted="false">"後でリマインダー"</string>
+    <string name="copy_56f252b08c5a" formatted="false">"リマインダーを閉じる"</string>
+    <string name="copy_306954a70509" formatted="false">"通知が承認されないか、送信に失敗しました"</string>
+    <string name="copy_bd60bff394f6" formatted="false">"強力なリマインダーサービスが開始されていません。アプリケーションを開いて権限を確認してください。"</string>
+    <string name="copy_f56b5260e13e" formatted="false">"期限は予定されていません"</string>
+    <string name="copy_8ae2c2b57311" formatted="false">"{0} · 一日中"</string>
+    <string name="copy_c50fa44962c1" formatted="false">" · {0} 件のリマインダーが追加されました"</string>
+    <string name="copy_3278eee86af6" formatted="false">"To-Do · {0}"</string>
+    <string name="copy_48628cf034f0" formatted="false">"ペアリング コードは双方によって確認されており、続行されています..."</string>
+    <string name="copy_29c63d1029c3" formatted="false">"本機は確認済みで、相手がペアリングコードを確認するのを待っています..."</string>
+    <string name="copy_2686cf4c0b1b" formatted="false">"同じ Wi-Fi、ホットスポット、または LAN に接続してください。ゲスト ネットワークによってデバイスのアクセスが禁止される場合があります。"</string>
+    <string name="copy_48b768778eac" formatted="false">"このページを開いた後に双方が接続し、受信のたびに確認が必要になります。"</string>
+    <string name="copy_b32f226516c8" formatted="false">"選択したデバイスを接続中..."</string>
+    <string name="copy_c88e5827c4c6" formatted="false">"これはローカル QR コードです。別のデバイスをスキャンしてください"</string>
+    <string name="copy_d0c9670cf56b" formatted="false">"デバイスに接続できません。同じ LAN、ネットワーク分離、および双方のページが開いたままになっているかどうかを確認してください。"</string>
+    <string name="copy_9b33c60b3d43" formatted="false">"相手がペアリングを解除した"</string>
+    <string name="copy_6e27d220b1ba" formatted="false">"相手は確認済みです。ペアリングコードを確認して確認してください。"</string>
+    <string name="copy_134cec519144" formatted="false">"ペアになっていない"</string>
+    <string name="copy_110925d43d6a" formatted="false">"本機から送信するコンテンツを選択します。レコードの削除は個別に確認する必要があります。"</string>
+    <string name="copy_09bc25e9a4a9" formatted="false">"デバイス ID が一致しません。もう一度ペアリングしてください"</string>
+    <string name="copy_29ae01efc4a8" formatted="false">"両方のアプリケーションを V1.1.0-beta2 以降にアップグレードして、再接続してください。"</string>
+    <string name="copy_082d0f2183d4" formatted="false">"ペアリング QR コードの有効期限が切れています。もう一度スキャンしてください"</string>
+    <string name="copy_7bcfcdd23718" formatted="false">"ペアリングされたデバイスでは、双方がペアリング コードを確認する必要もあります。"</string>
+    <string name="copy_19b445d0e53c" formatted="false">"2 つのデバイスに表示される 6 桁のペアリング コードが一致していることを確認し、クリックして確認してください。"</string>
+    <string name="copy_fce24ff3e43d" formatted="false">"相手がコンテンツを選択するのを待っています..."</string>
+    <string name="copy_a4219b32756d" formatted="false">"To Do コンテンツとグループ コンテンツを送信しています..."</string>
+    <string name="copy_5785917abff8" formatted="false">"相手のコンテンツを受信中..."</string>
+    <string name="copy_4c84ff45df0a" formatted="false">"To Do コンテンツとグループ コンテンツを受信しています..."</string>
+    <string name="copy_c48dee8399cc" formatted="false">"ネイティブ コンテンツを送信中…"</string>
+    <string name="copy_133ccfc2891a" formatted="false">"To Do を比較してグループ化しています..."</string>
+    <string name="copy_2c13aa045aaa" formatted="false">"相手が未選択の ToDo を送信しました"</string>
+    <string name="copy_72a00be31a90" formatted="false">"双方の内容を比較し、項目ごとに矛盾への対処方法を決定します。"</string>
+    <string name="copy_8739d0d0f771" formatted="false">"同期結果を確認し、相手に送信して確認します。"</string>
+    <string name="copy_19bf05c94fdb" formatted="false">"同期がキャンセルされました"</string>
+    <string name="copy_a28edd4cd069" formatted="false">"相手が同期プレビューを確認するのを待っています..."</string>
+    <string name="copy_56f35743eedc" formatted="false">"相手が同期をキャンセルしており、ToDoがまだ書き込まれていません。"</string>
+    <string name="copy_e260ebab388a" formatted="false">"開始者が競合を解決するのを待っています…"</string>
+    <string name="copy_a2e20918cd78" formatted="false">"同期計画の検証に失敗し、データは書き込まれませんでした。"</string>
+    <string name="copy_1ef46c20faf9" formatted="false">"イニシエータによる処理後の結果を確認してください。確認後にのみ添付ファイルが転送され、ToDo リストに書き込まれます。"</string>
+    <string name="copy_e14df74d116a" formatted="false">"同期がキャンセルされ、ToDo がまだ書き込まれていません"</string>
+    <string name="copy_1c36a5d66787" formatted="false">"両側でデータが変更されています。再同期してください。"</string>
+    <string name="copy_898c320c3f44" formatted="false">"このマシンの付属品を確認しています..."</string>
+    <string name="copy_035312fe1824" formatted="false">"添付ファイルを確認して保存しています..."</string>
+    <string name="copy_c1e85018ace2" formatted="false">"添付ファイルの保存に失敗しました"</string>
+    <string name="copy_3930c2bb559e" formatted="false">"相手が保存して確認するまで待ちます..."</string>
+    <string name="copy_77a9e66de713" formatted="false">"ローカルの ToDo とグループを保存しています..."</string>
+    <string name="copy_207cf3e6eca3" formatted="false">"イニシエーターが同期を送信するのを待っています..."</string>
+    <string name="copy_537a87a42a84" formatted="false">"このマシンは保存され、相手からの確認を待っています..."</string>
+    <string name="copy_35cb9dc5c7e1" formatted="false">"双方が保存され、同期結果が確認されています..."</string>
+    <string name="copy_947e8cc1c442" formatted="false">"同期が完了しました。期限を過ぎたリマインダーは再発行されず、今後のリマインダーは現地の許可に従って手配されます。"</string>
+    <string name="copy_2cd0f3be8738" formatted="false">"キャンセル"</string>
+    <string name="copy_d3fcfe869cdb" formatted="false">"同期が中断されました。最終段階:"</string>
+    <string name="copy_d8252ad9f989" formatted="false">"接続が正常に終了しませんでした。双方のデータを確認してください。"</string>
+    <string name="copy_b2a01d157dbe" formatted="false">"新しい添付ファイルを送信する必要はありません"</string>
+    <string name="copy_2cbb375ba543" formatted="false">"添付ファイルを送信中..."</string>
+    <string name="copy_8a30203a41d1" formatted="false">"相手が選択されていない添付ファイルを要求しました"</string>
+    <string name="copy_4d313c0487ea" formatted="false">"このマシンの付属品が不足しているか破損しているため、修理して再度試してください。"</string>
+    <string name="copy_d2bb78d0eb84" formatted="false">"新しい添付ファイルを受信する必要はありません"</string>
+    <string name="copy_a7499dcc602b" formatted="false">"添付ファイルを受信して確認しています..."</string>
+    <string name="copy_df9fa037ea7d" formatted="false">"アプリケーションがフォアグラウンドを離れ、この同期は停止されました。"</string>
+    <string name="copy_28c6d9ec9cdc" formatted="false">"この同期はキャンセルされました。"</string>
+    <string name="copy_c65a2f749015" formatted="false">"片側に書き込まれている可能性がありますので、再接続して両側のデータを確認してください。"</string>
+    <string name="copy_c58610600f3a" formatted="false">"ToDoの書き込みとグループ化はまだ始まっていません。"</string>
+    <string name="copy_67eac0480306" formatted="false">"接続がタイムアウトしました。相手がまだ同期ページを開いていることを確認してください。"</string>
+    <string name="copy_2c1efe1e885b" formatted="false">"暗号化された接続の検証に失敗しました。両方のデバイスの時間を確認し、再度ペアリングしてください。"</string>
+    <string name="copy_f733f213431d" formatted="false">"LAN アクセスがシステムによって拒否されました。ネットワーク許可を確認してください。"</string>
+    <string name="copy_351b02996776" formatted="false">"同期接続が中断されるか、データ検証に失敗します。"</string>
+    <string name="copy_4c063869d75c" formatted="false">"。一方の端で書き込みを行った後、接続が中断される可能性があります。再接続して結果を確認してください。手動インポートを繰り返さないでください。"</string>
+    <string name="copy_9fcaa19caad6" formatted="false">"。確認されるまで保留中のデータは書き込まれません。"</string>
+    <string name="copy_7491318b83e3" formatted="false">"両方のアプリケーションを V1.1.0-beta2 以降にアップグレードし、再度 QR コードをスキャンしてください。"</string>
+    <string name="copy_72899886740a" formatted="false">"QR コードは LAN デバイスを指している必要があります"</string>
+    <string name="copy_bdbe0807a348" formatted="false">"このアプリのQRコードと一致しません"</string>
+    <string name="copy_c41a18d015c8" formatted="false">"同期プロトコルの手順に一貫性がない"</string>
+    <string name="copy_3f29b4201af8" formatted="false">"今回はコンテンツが多すぎるため、バッチで同期してください"</string>
+    <string name="copy_f4612962cbcf" formatted="false">"同期データ長が不正です"</string>
+    <string name="copy_2b510aeebd18" formatted="false">"添付ファイルの転送が中断されました。完全なファイルは受信されませんでした"</string>
+    <string name="copy_30153015e80d" formatted="false">"添付ファイルの検証に失敗し、To-Do リストにまだ書き込まれていません"</string>
+    <string name="copy_c9bb4f676c54" formatted="false">"データ送信がタイムアウトしました。相手の接続を確認してください。"</string>
+    <string name="copy_053461ce86d2" formatted="false">"成功"</string>
+    <string name="copy_28384d7afd2e" formatted="false">"失敗しました"</string>
+    <string name="copy_f9d19345a067" formatted="false">"中断"</string>
+    <string name="copy_b2a9bea70745" formatted="false">"同期が完了する前にプロセスが終了したため、最終結果は確認されていません。双方のデータを確認してください。"</string>
+    <string name="copy_f28461bb49c8" formatted="false">"完了"</string>
+    <string name="copy_fb7e71452c04" formatted="false">"結果は不明"</string>
+    <string name="copy_231fe2204265" formatted="false">"未実行"</string>
+    <string name="copy_2f9daa828907" formatted="false">"削除"</string>
+    <string name="copy_0006d696d8e1" formatted="false">"新しい"</string>
+    <string name="copy_37090f456516" formatted="false">"変更"</string>
+    <string name="copy_693ffaf442d8" formatted="false">"前回の同期が正常に終了しませんでした。確認された書き込みは完了としてマークされます。残りは双方のデータを確認してください。"</string>
+    <string name="copy_8923b3572895" formatted="false">"削除されました · {0}"</string>
+    <string name="copy_b90adabf1da5" formatted="false">"{0} · {1} を削除しました"</string>
+    <string name="copy_399ee6934772" formatted="false">"グループ"</string>
+    <string name="copy_2456d25d0190" formatted="false">"{0} 年の営業日カレンダー"</string>
+    <string name="copy_53dcb88604db" formatted="false">"無効な同期 ID"</string>
+    <string name="copy_f0ff899e7cc1" formatted="false">"同期グループは関連付けられた ID を使用する必要があります"</string>
+    <string name="copy_0a192383fdae" formatted="false">"添付ファイルの説明が無効です"</string>
+    <string name="copy_6668f82774a2" formatted="false">"まずすべての競合を解決してください"</string>
+    <string name="copy_5fe7c11e7085" formatted="false">"年間カレンダーは 1 つのバージョンのみ保持できます"</string>
+    <string name="copy_da63dd2e83e3" formatted="false">"({0} をコピー)"</string>
+    <string name="copy_858722fb4e85" formatted="false">"サポートされていないコピー"</string>
+    <string name="copy_ce814ccb4537" formatted="false">"プレビュー中にローカル データが変更されました。再同期してください。"</string>
+    <string name="copy_01438a07fcc5" formatted="false">"グループ名が競合しています。新しい処理方法を選択してください"</string>
+    <string name="copy_4c8900527d9f" formatted="false">"分類学的関連性が欠落しています"</string>
+    <string name="copy_d78171a4c0d4" formatted="false">"タグの関連付けがありません"</string>
+    <string name="copy_d2a5f0da30ab" formatted="false">"繰り返しルールに必要な営業日カレンダーが欠落しています"</string>
+    <string name="copy_5905f6d4a94e" formatted="false">"To Do ルールがありません"</string>
+    <string name="copy_4d0d348e9dc9" formatted="false">"添付ファイルの転送が完了していません"</string>
+    <string name="copy_e23237c9557a" formatted="false">"繁体字中国語、英語、日本語の言語設定"</string>
+    <string name="copy_37a693925054" formatted="false">"修理"</string>
+    <string name="copy_26139254df02" formatted="false">"リキッドガラステーマのホーム画面下部にある4タブナビゲーションで、操作レンズの縁の屈折が消える問題"</string>
+    <string name="copy_b1e8ff839326" formatted="false">"「ToDoフォーカス統計」機能"</string>
+    <string name="copy_1ef7e9ff591d" formatted="false">"「集中してToDoを素早く完了」機能"</string>
+    <string name="copy_bbf63fe0987b" formatted="false">"「LAN同期履歴」機能"</string>
+    <string name="copy_e1d83f877f7f" formatted="false">"最適化する"</string>
+    <string name="copy_68f138e4b925" formatted="false">"「About」ページを更新しました"</string>
+    <string name="copy_3702149ffd9f" formatted="false">"液体ガラスと曇りガラスのマテリアルテーマを追加しました。Android 13 以降の設定で切り替えることができます。マテリアル プレビューでは、実際のコンポーネントと柔らかく流れる背景が使用されます。"</string>
+    <string name="copy_fe1ffe9a4147" formatted="false">"新しいフォーカス ポモドーロ タイマーが追加され、カスタム期間、関連する To Do、フォーカス タイトル、繰り返しラウンド、全画面タイミング、自動ステージ切り替え、フォーカス記録をサポートします。"</string>
+    <string name="copy_087c6501c2fd" formatted="false">"新しい ToDo 完了ヒート マップが追加され、過去 12 か月間の完了ステータスと毎日の完了アイテムの表示をサポートします。"</string>
+    <string name="copy_4e9326253261" formatted="false">"新しい添付ファイル センターが追加され、ファイル ソース、関連する To-Do、共有とエクスポート、および 7 日間の添付ファイルのごみ箱を一元管理します。"</string>
+    <string name="copy_2625127055e9" formatted="false">"下部バーを押したときのフォローアップ効果、フォーカス ページやその他のメニューのレイアウトとインタラクティブ エクスペリエンスを最適化します。"</string>
+    <string name="copy_b8c7beb3ece8" formatted="false">"フォーカスを調整する ライブアップデートはコンパクトな情報で、フォーカスしているときは「フォーカス中」を表示し、休憩しているときは対応するステータスを表示します。残りのカウントダウンを保持するには、通知を展開します。"</string>
+    <string name="copy_942bbd5bd2f9" formatted="false">"Android 13 以降では、「マテリアル テーマ」の入り口が非表示になり、すりガラス テーマが固定され、ソリッド カラー互換の外観が継続されます。"</string>
+    <string name="copy_52d25a9e30ba" formatted="false">"このアプリについて"</string>
+    <string name="copy_a26425ec0b8e" formatted="false">"現在のアプリケーションのアイコン"</string>
+    <string name="copy_a4556dce71af" formatted="false">"毎日をもっと整理整頓しましょう。"</string>
+    <string name="copy_1acda6ce5433" formatted="false">"プレリリース"</string>
+    <string name="copy_93a48223a516" formatted="false">"正式版"</string>
+    <string name="copy_7f68ebad19ba" formatted="false">"アップデートを確認する"</string>
+    <string name="copy_de6811e73d40" formatted="false">"変更ログ"</string>
+    <string name="copy_a55f5981d5c1" formatted="false">"V2.0.0・正式版"</string>
+    <string name="copy_cb2bec93a8f8" formatted="false">"設定を更新する"</string>
+    <string name="copy_68cd8c0b232a" formatted="false">"謝辞とオープンソースライセンス"</string>
+    <string name="copy_f9751e177fcf" formatted="false">"特別な感謝"</string>
+    <string name="copy_75d82736a9cc" formatted="false">"ユーザー Rihang737"</string>
+    <string name="copy_11f5f02e9017" formatted="false">"オープンソースプロジェクト"</string>
+    <string name="copy_a99474f206d1" formatted="false">"オープンソースのコンポーネントとライセンス"</string>
+    <string name="copy_d758b4d9f1c8" formatted="false">"機能ガイドを再視聴する"</string>
+    <string name="copy_7ff74ec6e8da" formatted="false">"To-Do · 明確な To-Do とリマインダーで毎日を整理します"</string>
+    <string name="copy_187b02ba7a20" formatted="false">"データはローカルに保存されます"</string>
+    <string name="copy_3fd47edce45b" formatted="false">"閉じる"</string>
+    <string name="copy_df647b73b990" formatted="false">"拡張された"</string>
+    <string name="copy_ee60469308d3" formatted="false">"崩壊した"</string>
+    <string name="copy_b6050ccef309" formatted="false">"前のページに戻る"</string>
+    <string name="copy_4b29ce8e4093" formatted="false">"編集をキャンセルする"</string>
+    <string name="copy_5d5736a4015e" formatted="false">"すべての添付ファイル"</string>
+    <string name="copy_4d690d9bb398" formatted="false">"すべてのタイプ"</string>
+    <string name="copy_b35798841847" formatted="false">"添付ファイルがエクスポートされました"</string>
+    <string name="copy_2c87b282d9f2" formatted="false">"添付ファイルの読み取りに失敗しました"</string>
+    <string name="copy_fa48e8938940" formatted="false">"使用中"</string>
+    <string name="copy_74d87a481b5d" formatted="false">"ToDoのゴミ箱"</string>
+    <string name="copy_b2e145d39a89" formatted="false">"添付ファイルのごみ箱"</string>
+    <string name="copy_d24c10d37db0" formatted="false">"写真"</string>
+    <string name="copy_c20f7618d330" formatted="false">"ビデオ"</string>
+    <string name="copy_296c632ec857" formatted="false">"オーディオ"</string>
+    <string name="copy_09e5fa69b799" formatted="false">"ドキュメントとその他"</string>
+    <string name="copy_2f38d5e75875" formatted="false">"添付ファイルの詳細"</string>
+    <string name="copy_95d30bca3924" formatted="false">"{0} アイテムが選択されました"</string>
+    <string name="copy_6cc77ae8b906" formatted="false">"アタッチメントセンター"</string>
+    <string name="copy_3a5040b68abf" formatted="false">"すべて選択"</string>
+    <string name="copy_461e085d5ca2" formatted="false">"多肢選択"</string>
+    <string name="copy_9f9e191e6581" formatted="false">"添付ファイルが削除されたか、関連付けが変更されました。"</string>
+    <string name="copy_8b33fb525348" formatted="false">"アタッチメントセンターに戻る"</string>
+    <string name="copy_6a06f79a96b8" formatted="false">"ファイルとスペース"</string>
+    <string name="copy_c1ecd83cab1a" formatted="false">"実際の職業"</string>
+    <string name="copy_dfb5fb063d55" formatted="false">"同じファイルがマージされて表示され、実際のファイルの重複排除に基づいてスペースが計算されます。"</string>
+    <string name="copy_cdd029f1546b" formatted="false">"ファイル、ToDo、またはソースを検索する"</string>
+    <string name="copy_9a8457b3dc84" formatted="false">"ファイルの種類"</string>
+    <string name="copy_7ec8487372dd" formatted="false">"{0} ファイル"</string>
+    <string name="copy_a0ee79519814" formatted="false">"解消された関連付けは 7 日間保持されます。有効期限が切れると復元できません。システムではバックグラウンド実行中にクリーンアップが可能です。他の ToDo によって参照されるファイルは引き続き保持されます。"</string>
+    <string name="copy_02bf66a1e360" formatted="false">"添付ファイルのごみ箱を空にする"</string>
+    <string name="copy_b8784c8dd563" formatted="false">"もう一度試してください"</string>
+    <string name="copy_099b0fedd0eb" formatted="false">"まだ添付ファイルはありません"</string>
+    <string name="copy_28f1c917655d" formatted="false">"一致する添付ファイルがありません"</string>
+    <string name="copy_e9b201c28bf4" formatted="false">"写真やファイルを To Do リストに追加した後、ここで管理できます。"</string>
+    <string name="copy_e0534b8a4e46" formatted="false">"復元する"</string>
+    <string name="copy_4e01a4d26a03" formatted="false">"完全に削除"</string>
+    <string name="copy_ca8bc647daf3" formatted="false">"{0} の添付ファイルの関連付けが削除され、添付ファイルのごみ箱に復元できます。"</string>
+    <string name="copy_89df091d4f82" formatted="false">"{0} ファイルのリサイクル レコードを完全に削除しますか?"</string>
+    <string name="copy_1df81484f561" formatted="false">"永久削除の確認"</string>
+    <string name="copy_080043406998" formatted="false">"この操作は元に戻すことができません。 To-Do ルールまたは繰り返しルールによって参照されているファイルは保持されます。"</string>
+    <string name="copy_6ceea3a04cd5" formatted="false">"{0} 添付ファイルのリサイクル レコードは完全に削除されました"</string>
+    <string name="copy_2e87081fa2f0" formatted="false">"{0} でのアタッチメントの関連付けが復元されました。回復不可能なレコードは引き続き保持され、他の To-Do を選択したり、エクスポートしたりできます。"</string>
+    <string name="copy_a3a3524b8a17" formatted="false">"元の To Do はもう存在しません。別の To Do を選択するか、ファイルをエクスポートしてください。"</string>
+    <string name="copy_5671014c49df" formatted="false">"この画像はプレビューできません。これをエクスポートし、他のアプリケーションを使用して表示することができます。"</string>
+    <string name="copy_1eb05d311508" formatted="false">"プレビューを閉じる"</string>
+    <string name="copy_568b673f1157" formatted="false">"複数選択の添付ファイル"</string>
+    <string name="copy_18d88ff265d2" formatted="false">"ファイルが見つからないため、関連付けを削除できます"</string>
+    <string name="copy_4ce6e5627da1" formatted="false">"{0} レコードのリサイクル · 最も早い {1} クリーンアップ"</string>
+    <string name="copy_720412db94e7" formatted="false">"{0} が関連付けられています"</string>
+    <string name="copy_7b1e6e43e319" formatted="false">" · To Do ごみ箱が含まれています"</string>
+    <string name="copy_a737fd72b016" formatted="false">"選択された"</string>
+    <string name="copy_0e0c21de6988" formatted="false">"未選択"</string>
+    <string name="copy_800e19b42961" formatted="false">"ファイル情報"</string>
+    <string name="copy_84a87cde9320" formatted="false">"入手方法"</string>
+    <string name="copy_ec33a2bfde0a" formatted="false">"ファイルがありません"</string>
+    <string name="copy_dcf709c5cb33" formatted="false">"プレビュー/開く"</string>
+    <string name="copy_2f76d2c42024" formatted="false">"デバイスにエクスポート"</string>
+    <string name="copy_132cfea0ff8a" formatted="false">"現在の関連付け · {0}"</string>
+    <string name="copy_58956d29f098" formatted="false">"現在、対象となるバックログの問題はありません。このルールへの添付ファイルは、関連付けが削除されたときに個別に管理できます。"</string>
+    <string name="copy_8d7e6f6d4c11" formatted="false">"削除されたリンク"</string>
+    <string name="copy_4be67edb92f8" formatted="false">"{0} · {1} の有効期限に削除されました"</string>
+    <string name="copy_712d68c2afcf" formatted="false">"{0} 関連の場所もあり、これらはリカバリ中に一緒に処理されます。"</string>
+    <string name="copy_5d35eb4c35a8" formatted="false">"添付ファイルの関連付けを復元する"</string>
+    <string name="copy_5c8e8291b376" formatted="false">"リサイクル記録を完全に削除します"</string>
+    <string name="copy_eb0b3329ebf0" formatted="false">"添付ファイルの関連付けを削除する"</string>
+    <string name="copy_16f334f19f3a" formatted="false">"影響を受ける To-Do ルールまたは繰り返しルールを選択します。削除後は、添付ファイルのごみ箱に復元し、7 日間保存できます。チェックされていない関連付けは変更されません。"</string>
+    <string name="copy_f4d4bae588c4" formatted="false">"すべての選択を解除します"</string>
+    <string name="copy_316526557574" formatted="false">"すべての関連付けを選択します (To Do ごみ箱を含む)"</string>
+    <string name="copy_40313f17db2a" formatted="false">"{0} の関連付けを削除しました"</string>
+    <string name="copy_149081054dc2" formatted="false">"デフォルトでは、元の関連付けが復元され、ToDo の元のステータスが保持されます。元の To Do が完全に削除されたら、別の To Do を選択できます。詳細なエクスポート ファイルに戻ることもできます。"</string>
+    <string name="copy_0d7ee0ee3182" formatted="false">"代わりに元の関連付けを復元します"</string>
+    <string name="copy_9eae0434418b" formatted="false">"別の To Do を選択してください"</string>
+    <string name="copy_3ee3017b28bc" formatted="false">"対象のToDoを検索"</string>
+    <string name="copy_32279927bbc3" formatted="false">"今回は {0} ファイルがあります。紛失したファイルや保存期間を過ぎたファイルは復元できません。"</string>
+    <string name="copy_51e44d56ec90" formatted="false">"回復の確認"</string>
+    <string name="copy_21cc62dcf662" formatted="false">"M日HH:mm"</string>
+    <string name="copy_81c233a996df" formatted="false">"繰り返しルール"</string>
+    <string name="copy_97139f9a0d64" formatted="false">"その後の繰り返しルール"</string>
+    <string name="copy_4fbb4458eb2a" formatted="false">"複数選択を終了する"</string>
+    <string name="copy_724dc0cc1f9a" formatted="false">"長押しして複数のオプションを選択します · クリックして選択を切り替えます"</string>
+    <string name="copy_a2a0d29b1b2b" formatted="false">"完全なフィルター結果をロード中…"</string>
+    <string name="copy_c92179b74af6" formatted="false">"固定を解除する"</string>
+    <string name="copy_173f88d28ebf" formatted="false">"上にピン留めする"</string>
+    <string name="copy_94efe277bf8a" formatted="false">"完了としてマークを付ける"</string>
+    <string name="copy_96f8e7620317" formatted="false">"一括削除の確認"</string>
+    <string name="copy_089708aaace2" formatted="false">"{0} アイテムを削除しますか?"</string>
+    <string name="copy_82eb2d3ba27c" formatted="false">"および {0} 詳細"</string>
+    <string name="copy_2bf09f2a0d13" formatted="false">"削除後はごみ箱に移動され、7 日間保持されます。選択した期間のみが処理され、それ以降の重複は引き続き保持されます。"</string>
+    <string name="copy_a3ea3c17b401" formatted="false">"削除の確認"</string>
+    <string name="copy_4fd4f40094d4" formatted="false">"削除中…"</string>
+    <string name="copy_a6926595ce6b" formatted="false">"削除を取り消す"</string>
+    <string name="copy_df234fcf7ea6" formatted="false">" · {0} の手配"</string>
+    <string name="copy_4fc53f5be9c8" formatted="false">"この日の予定はまだありません"</string>
+    <string name="copy_8c15c13d8f08" formatted="false">"自分のための時間を確保して、新しいやるべきことを手配しましょう"</string>
+    <string name="copy_e5a3b673ed3a" formatted="false">"この日の To Do を追加する"</string>
+    <string name="copy_2ff932bc6373" formatted="false">"終日開催のイベント"</string>
+    <string name="copy_033f07147757" formatted="false">"タイミングが重要"</string>
+    <string name="copy_d1ca633d7826" formatted="false">"{0} を完了する"</string>
+    <string name="copy_ca978ba3b1f7" formatted="false">"{0} を再開します"</string>
+    <string name="copy_6ebab715a828" formatted="false">"クロスデー"</string>
+    <string name="copy_558db8d9fad2" formatted="false">"アラーム通知"</string>
+    <string name="copy_eb0c326b60ae" formatted="false">"一時停止中"</string>
+    <string name="copy_13c68d134847" formatted="false">"期限を過ぎました"</string>
+    <string name="copy_3ffb92d505ae" formatted="false">"{0}/{1} サブタスク"</string>
+    <string name="copy_370fa0acd79f" formatted="false">"ToDoを繰り返す"</string>
+    <string name="copy_0b97c851e4a7" formatted="false">"一日中"</string>
+    <string name="copy_d218c99ef8a3" formatted="false">"{0}month{1}日 — {2}month{3}日"</string>
+    <string name="copy_074183017116" formatted="false">"左または右にスワイプすると 1 週間全体が表示されます · アイテムをクリックすると詳細が表示されます"</string>
+    <string name="copy_5c553ec3f6db" formatted="false">"週"</string>
+    <string name="copy_ca0b0bcdbd53" formatted="false">"{0}年"</string>
+    <string name="copy_2d2b3316b4b0" formatted="false">"前{0}"</string>
+    <string name="copy_67a63885c72c" formatted="false">"次{0}"</string>
+    <string name="copy_12bd3e7d2bee" formatted="false">"勤務"</string>
+    <string name="copy_158000d7736c" formatted="false">"休日"</string>
+    <string name="copy_cc0c25cb29e0" formatted="false">"M、D、yyyy EEEE"</string>
+    <string name="copy_5d67e3542da1" formatted="false">"、{0} の実行すべき項目"</string>
+    <string name="copy_ccbc7c4b44f3" formatted="false">"隔日勤務"</string>
+    <string name="copy_956e218d61f6" formatted="false">"法定休暇"</string>
+    <string name="copy_70d0c1b33626" formatted="false">"日付"</string>
+    <string name="copy_c098e854e60b" formatted="false">"未確認"</string>
+    <string name="copy_709b90ebf308" formatted="false">"週末"</string>
+    <string name="copy_57b9bda5931b" formatted="false">"一日中 · {0} 件のやるべきこと"</string>
+    <string name="copy_c4f4f7d3b344" formatted="false">"+{0} アイテム"</string>
+    <string name="copy_482c1f602357" formatted="false">"重なり合う配置"</string>
+    <string name="copy_1066f1fdd6d0" formatted="false">" · {0} のやるべき項目"</string>
+    <string name="copy_60e7cc7a73ce" formatted="false">"{0} のやるべき項目"</string>
+    <string name="copy_b680986b3d88" formatted="false">"{0} アイテムが完了しました"</string>
+    <string name="copy_2e41743f7531" formatted="false">"アクティブ {0} 日"</string>
+    <string name="copy_51a75f4634df" formatted="false">"1つ"</string>
+    <string name="copy_a4c3313deb18" formatted="false">"3つ"</string>
+    <string name="copy_c9b87f516a38" formatted="false">"5"</string>
+    <string name="copy_7bb5de20f656" formatted="false">"{0}月"</string>
+    <string name="copy_0d8d24951747" formatted="false">"ヒート マップを完成させます。過去 12 か月間で合計 {0} 個のアイテムが完了しました。下の日付ボタンを使用して日付を選択します。"</string>
+    <string name="copy_aeda05015daf" formatted="false">"{0} が選択され、{1} 項目が完了しました"</string>
+    <string name="copy_f8b47cee72cd" formatted="false">"薄い色から濃い色の順に、0 項目、1 項目、2 ～ 3 項目、4 ～ 7 項目、8 項目以上を示します。"</string>
+    <string name="copy_62f99c9a0c50" formatted="false">"少ない"</string>
+    <string name="copy_1940119f0571" formatted="false">"たくさん"</string>
+    <string name="copy_8b0f9494ec48" formatted="false">"前日"</string>
+    <string name="copy_af19ac0d4d33" formatted="false">"翌日"</string>
+    <string name="copy_8422c4258492" formatted="false">"仕事が終わったら散歩に行く"</string>
+    <string name="copy_4e50faa62a4e" formatted="false">"お気に入りの本の数ページを読んでください"</string>
+    <string name="copy_12502c5616ef" formatted="false">"毎日自分のための時間を確保しましょう。"</string>
+    <string name="copy_3e4ccd99921d" formatted="false">"デモ インターフェイスはまだ準備ができていません。この手順をもう一度実行してください。"</string>
+    <string name="copy_698d7282876d" formatted="false">"新しい ToDo を開始するには、右下隅にある色ガラスのボタンをクリックします。"</string>
+    <string name="copy_a5c28d4dd63d" formatted="false">"タイトルを入力し、やりたいことを簡潔に書きます。"</string>
+    <string name="copy_da740494c9a6" formatted="false">"期日と時刻を設定します。例: 明日の 18:00。"</string>
+    <string name="copy_80a3e829ef86" formatted="false">"リマインダー時間を拡張し、期限切れの 10 分前にリマインダーを設定します。"</string>
+    <string name="copy_5862b5773ff2" formatted="false">"右上隅のチェックマークをクリックして保存します。実際の使用中、リマインダー権限はオンデマンドで有効になります。"</string>
+    <string name="copy_b5dbff3f7252" formatted="false">"保存後、ToDo がリストに表示されます。"</string>
+    <string name="copy_d40d3476155e" formatted="false">"カードをクリックすると、全内容が表示されます。"</string>
+    <string name="copy_4beaf4a26aa5" formatted="false">"詳細では、タイトル、カテゴリ、優先度を表示できます。"</string>
+    <string name="copy_be3d53fbd209" formatted="false">"「時間とリマインダー」セクションで期限とリマインダーポイントを確認してください。"</string>
+    <string name="copy_7fac6fc1c0c6" formatted="false">"表示後、「戻る」をクリックして元のリスト位置に戻ります。"</string>
+    <string name="copy_cb4eebe8e9aa" formatted="false">"カードの幅の 3 分の 1 が表示されるまで右にスライドし、「Release Done」と表示されたら手を挙げます。"</string>
+    <string name="copy_a0edc3952f91" formatted="false">"完了すると、「完了」プロンプトが表示され、取り消しエントリが提供されます。"</string>
+    <string name="copy_cb3d2c60b377" formatted="false">"誤って完了マークを付けてしまった場合は、すぐに「元に戻す」をクリックしてください。"</string>
+    <string name="copy_c152ddc834df" formatted="false">"ToDo は復元され、引き続き処理できます。実際の使用では、元に戻すプロンプトは短時間しか保持されません。"</string>
+    <string name="copy_ed36e95686ae" formatted="false">"完了ステータスの保存に失敗しました。もう一度「理解しました」をクリックしてください。"</string>
+    <string name="copy_e0398ce835bc" formatted="false">"To Do リストを作成する"</string>
+    <string name="copy_e5b0411f582c" formatted="false">"時間とリマインダーをスケジュールする"</string>
+    <string name="copy_df97afe9af08" formatted="false">"To Do の詳細を表示する"</string>
+    <string name="copy_d09a29e2175f" formatted="false">"右にスワイプして完了します"</string>
+    <string name="copy_50218e5125f5" formatted="false">"元に戻すとやり直し"</string>
+    <string name="copy_857c5cb59926" formatted="false">"デモは完了していません。この手順をもう一度やり直してください。"</string>
+    <string name="copy_f012174f9e88" formatted="false">"機能ガイダンス・{0} / {1}"</string>
+    <string name="copy_60cb0a3c8b08" formatted="false">"ブートを一時的に終了する"</string>
+    <string name="copy_056b3b4ed2c0" formatted="false">"プレゼンテーションの準備中…"</string>
+    <string name="copy_714691efed22" formatted="false">"サンプル デモンストレーション。ToDo リストを変更したり、リマインダーをトリガーしたりすることはありません"</string>
+    <string name="copy_47c160e1b3d0" formatted="false">"このステップをもう一度実行してください"</string>
+    <string name="copy_6bdb4435095e" formatted="false">"保存中…"</string>
+    <string name="copy_ea66d23efe6c" formatted="false">"分かりました"</string>
+    <string name="copy_acfc4e74a650" formatted="false">"次のステップ"</string>
+    <string name="copy_71951628d19c" formatted="false">"最初にこのデモをお読みください"</string>
+    <string name="copy_a00f295cfbb0" formatted="false">"カレンダー"</string>
+    <string name="copy_c6cfa48fb251" formatted="false">"有効な整数を入力してください: 集中 1 ～ 180 分、短い休憩 1 ～ 60 分、長い休憩 1 ～ 120 分、インターバル 1 ～ 12 ラウンド、合計 1 ～ 99 ラウンド"</string>
+    <string name="copy_ce45430cb069" formatted="false">"開始できません。もう一度お試しください"</string>
+    <string name="copy_e8e80749cf13" formatted="false">"このグループは早期終了しました"</string>
+    <string name="copy_0d5f7c94ee97" formatted="false">"計時完了"</string>
+    <string name="copy_cf96318bafa7" formatted="false">"{0} は一時停止されました"</string>
+    <string name="copy_eac8b86d36d2" formatted="false">"{0} が進行中です"</string>
+    <string name="copy_f3b95e600fa7" formatted="false">"フォーカスの進行状況が保存されました"</string>
+    <string name="copy_2907227ddee0" formatted="false">"{0}{1} ラウンドを完了しました · {2}"</string>
+    <string name="copy_91554852cd23" formatted="false">"返却タイミング"</string>
+    <string name="copy_d06bc6efdd8c" formatted="false">"結果を見る"</string>
+    <string name="copy_5ff681188c65" formatted="false">"フルスクリーンを終了した後もタイミングを続け、ステージが終了すると自動的に接続されます。"</string>
+    <string name="copy_627cdafbe31b" formatted="false">"結果を確認して「完了」をクリックしたら、新しいフォーカスのセットを構成できます。"</string>
+    <string name="copy_7718477cf6e3" formatted="false">"リズムを重視する"</string>
+    <string name="copy_d9f8ba6b642a" formatted="false">"集中期間、適切な休憩"</string>
+    <string name="copy_9c01acb1a4db" formatted="false">"集中時間 (分)"</string>
+    <string name="copy_07e8258655d9" formatted="false">"短い休憩（分）"</string>
+    <string name="copy_7cbf9db608c6" formatted="false">"長い休憩（分）"</string>
+    <string name="copy_4e06a2807b69" formatted="false">"フォーカス/分"</string>
+    <string name="copy_1b2a5fb9c6a7" formatted="false">"短い休憩/分"</string>
+    <string name="copy_cd03eae1f6d0" formatted="false">"長い休憩/分"</string>
+    <string name="copy_9690bd524cf0" formatted="false">"ラウンドあたりの休憩時間が長い"</string>
+    <string name="copy_359eb10d89b6" formatted="false">"今回の総ラウンド数"</string>
+    <string name="copy_63091d69cc3b" formatted="false">"このグループは{0}分間の集中力・ステージの自動移行"</string>
+    <string name="copy_9e39792b590d" formatted="false">"この焦点を調整するための期間とラウンド数を設定します"</string>
+    <string name="copy_6d3085a847a2" formatted="false">"このアレンジメント"</string>
+    <string name="copy_44d14c89dfa2" formatted="false">"この期間に明確な目標を設定する"</string>
+    <string name="copy_a53a718ab120" formatted="false">"タイトルに注目する (オプション)"</string>
+    <string name="copy_7af0b9a8f42c" formatted="false">"関連する To Do タイトルを使用するには空白のままにします"</string>
+    <string name="copy_082b8bcc948b" formatted="false">"関連する To Do (オプション)"</string>
+    <string name="copy_1ff382d3f8d4" formatted="false">"接続していなくても独立して集中できます"</string>
+    <string name="copy_a47ec80e50f3" formatted="false">"開始中…"</string>
+    <string name="copy_70a19605ec9d" formatted="false">"確認してピント合わせを開始する"</string>
+    <string name="copy_56c5c6a09619" formatted="false">"集中最終ラウンド終了後終了・タイミング途中でラウンド数調整可能"</string>
+    <string name="copy_7584afeca802" formatted="false">"バックグラウンド リマインダーの準備ができていません: {0}"</string>
+    <string name="copy_4d3b1ad8c04d" formatted="false">"ポモドーロ通知カテゴリは終了しました"</string>
+    <string name="copy_4bee8b571272" formatted="false">"正確なリマインダーが有効になっていないため、ステージの切り替えが遅れる可能性があります。"</string>
+    <string name="copy_4c5087e43fd9" formatted="false">"リマインダーの権限を確認する"</string>
+    <string name="copy_e113c7d13e87" formatted="false">"操作が失敗しました。もう一度お試しください"</string>
+    <string name="copy_b7e691a59567" formatted="false">"このグループの結果"</string>
+    <string name="copy_cbcc82c19ef8" formatted="false">"しばらく休んでください"</string>
+    <string name="copy_b91579f283ac" formatted="false">"フォーカススペース"</string>
+    <string name="copy_d878efe56016" formatted="false">"フォーカスページに戻る"</string>
+    <string name="copy_c414434c0ab6" formatted="false">"繰り返しラウンド数を調整する"</string>
+    <string name="copy_a861a8c555a7" formatted="false">"関連するやるべきこと · {0}"</string>
+    <string name="copy_ca8a6a0de0f1" formatted="false">"以前のバージョンのタイミング · 現在のステージを保持"</string>
+    <string name="copy_ff9ec1ec1210" formatted="false">"このラウンドが終了し、フォーカス グループ全体が完了しました"</string>
+    <string name="copy_f42a61962cbb" formatted="false">"次 · {0} {1} 分"</string>
+    <string name="copy_fecf44fadea1" formatted="false">"ラウンド数を調整する"</string>
+    <string name="copy_b33cc0563cad" formatted="false">"このグループを終了する"</string>
+    <string name="copy_ea240da68564" formatted="false">"この段階の後、結果を確認し、新しいグループを構成します。"</string>
+    <string name="copy_f15f689c6b97" formatted="false">"準備ができたらリラックスして続行してください"</string>
+    <string name="copy_b727644635cb" formatted="false">"今この瞬間に集中してください。残りについては後で話します。"</string>
+    <string name="copy_eabe37386f2b" formatted="false">"注意を休ませてください"</string>
+    <string name="copy_9304b63105bd" formatted="false">"早めに終了しました"</string>
+    <string name="copy_2d545b3943c7" formatted="false">"このステージは終了しました"</string>
+    <string name="copy_74e3003f580d" formatted="false">"実際の集中時間"</string>
+    <string name="copy_e2b9574e1885" formatted="false">"完了したラウンド"</string>
+    <string name="copy_a44c044b707c" formatted="false">"記録は保存され、未完了の集中フェーズは完了したラウンドにはカウントされません。"</string>
+    <string name="copy_c8777ca2b1e8" formatted="false">"フォーカス レコードは保存され、関連する To Do の完了ステータスは変更されません。"</string>
+    <string name="copy_3d72ff2ec580" formatted="false">"このグループフォーカスを終了しますか?"</string>
+    <string name="copy_7b57eb54b5cd" formatted="false">"現在の未完了のフォーカスは、実際の継続時間の中断として保存されます。完了したターンは保持されます。休憩や一時停止の時間はカウントされません。"</string>
+    <string name="copy_28bed534e816" formatted="false">"このグループを終了することを確認します"</string>
+    <string name="copy_6a7f18c685f6" formatted="false">"現在のタイミングを継続する"</string>
+    <string name="copy_de0cd5a7bc8d" formatted="false">"残り {0} 分 {1} 秒"</string>
+    <string name="copy_4372b8b632cd" formatted="false">"今日は集中してください"</string>
+    <string name="copy_3db2deb72e77" formatted="false">"ラウンドを完了する"</string>
+    <string name="copy_ddcf4a8bcfbb" formatted="false">"一時停止や休憩を除いて、投資した時間のみが記録されます。"</string>
+    <string name="copy_3b4dd0d8e122" formatted="false">"録音に集中する"</string>
+    <string name="copy_3eb2f2845265" formatted="false">"焦点の最初の段落から始める"</string>
+    <string name="copy_cfbe2d0d7c52" formatted="false">"すべての投資は記録する価値があります"</string>
+    <string name="copy_51a031040375" formatted="false">"他の記録を見る"</string>
+    <string name="copy_5c823925111f" formatted="false">"{0} 時間 {1} 分"</string>
+    <string name="copy_ecc44a4e55b9" formatted="false">"このグループを早く終了しますか?"</string>
+    <string name="copy_927ec5862893" formatted="false">"{0} ラウンドが完了しました。総ラウンド数は {1} ラウンドに変更されます。グループは確認後すぐに終了し、現在の未完了の集中力は実際の継続時間に基づいて中断として保存されます。"</string>
+    <string name="copy_4bbaa8686dbf" formatted="false">"早期終了の確認"</string>
+    <string name="copy_3160fc9159f0" formatted="false">"修正に戻る"</string>
+    <string name="copy_0ba087b831d6" formatted="false">"{0} ラウンドを完了しました。総ラウンド数を調整しても、現在のステージや残り時間はリセットされません。"</string>
+    <string name="copy_848af5c37432" formatted="false">"今回の総ラウンド数（1～99）"</string>
+    <string name="copy_9269c986253c" formatted="false">"1 ～ 99 の整数を入力してください"</string>
+    <string name="copy_63c73c4730f4" formatted="false">"アプリケーション"</string>
+    <string name="copy_6f0251e273e1" formatted="false">"関連するToDo"</string>
+    <string name="copy_2ff27c4cd719" formatted="false">"未完了の To Do を検索する"</string>
+    <string name="copy_faac5559c726" formatted="false">"ToDoとは無関係、独立した集中力"</string>
+    <string name="copy_2c9b44700e40" formatted="false">"未処理の To-Do が見つかりません。"</string>
+    <string name="copy_af90a08fec8e" formatted="false">"さらにロードする"</string>
+    <string name="copy_69bc6fd84762" formatted="false">"ラウンド {0} · "</string>
+    <string name="copy_1d0fd5f9336d" formatted="false">"タグ"</string>
+    <string name="copy_515559957fd3" formatted="false">"カテゴリー"</string>
+    <string name="copy_24e74914b271" formatted="false">"{0} {1}"</string>
+    <string name="copy_823537118321" formatted="false">"{0} を編集"</string>
+    <string name="copy_c208d87c0687" formatted="false">"グループ {0} を削除します"</string>
+    <string name="copy_010f9c39b1c1" formatted="false">"To Do にラベルを追加すると、見つけやすくなります。"</string>
+    <string name="copy_0432f176fb07" formatted="false">"カテゴリーを設けてシーンに応じたアレンジを施します。"</string>
+    <string name="copy_040692852ad5" formatted="false">"新しいラベル"</string>
+    <string name="copy_3d49d9fcb6d1" formatted="false">"新しいグループを作成する"</string>
+    <string name="copy_0c3b4cf7aa25" formatted="false">"操作が失敗しました"</string>
+    <string name="copy_4c2d848272bb" formatted="false">"新しい{0}"</string>
+    <string name="copy_ada049ccb659" formatted="false">"編集{0}"</string>
+    <string name="copy_d44e9b3d3b31" formatted="false">"名前"</string>
+    <string name="copy_a3030bf8f16d" formatted="false">"保存する"</string>
+    <string name="copy_64c3878b7399" formatted="false">"「{0}」を削除しますか?"</string>
+    <string name="copy_2fe195aa8da5" formatted="false">"このラベルを削除すると、既存の To Do 項目は残ります。"</string>
+    <string name="copy_f404ea134c8f" formatted="false">"グループ内の To-Do は未分類に移動され、リマインダーと履歴は保持されます。"</string>
+    <string name="copy_da9054ac44be" formatted="false">"アプリの言語"</string>
+    <string name="copy_1d891b115a71" formatted="false">"変更はすぐに反映されます。集中タイマーと LAN 同期は中断されません。"</string>
+    <string name="copy_45b4c1eb2456" formatted="false">"対応していないシステム言語の場合は簡体字中国語を使用します。"</string>
+    <string name="copy_741100b0f2ac" formatted="false">"転送フェーズは終了しました。"</string>
+    <string name="copy_b39374c12be7" formatted="false">"別のデバイスの保留中のペアリング QR コードをスキャンします"</string>
+    <string name="copy_0f2215296960" formatted="false">"カメラの許可が与えられていません。カメラの許可を有効にして QR コードをスキャンするか、接続するペアリングされたデバイスを選択してください。"</string>
+    <string name="copy_ec4895a77c70" formatted="false">"この同期をキャンセルしますか?"</string>
+    <string name="copy_cd34dde11a50" formatted="false">"現在の接続をキャンセルします。すでに保存を開始している場合は、再接続して双方の結果を確認してください。"</string>
+    <string name="copy_5034ddc8102c" formatted="false">"同期のキャンセル"</string>
+    <string name="copy_fd4adea33813" formatted="false">"同期を続ける"</string>
+    <string name="copy_6ecb847eb4fe" formatted="false">"同期履歴"</string>
+    <string name="copy_58d0399c5d1a" formatted="false">"過去 90 日間のローカル同期結果"</string>
+    <string name="copy_962d327a5ae0" formatted="false">"LAN同期"</string>
+    <string name="copy_de32e20193ad" formatted="false">"わかりました"</string>
+    <string name="copy_07e55ef4b291" formatted="false">"LANアクセス"</string>
+    <string name="copy_7fbd2b418aaf" formatted="false">"このページでは、選択したデバイスのみが検出されて接続され、データはクラウドにアップロードされません。"</string>
+    <string name="copy_8dc5f2ab0603" formatted="false">"LANアクセスを許可する"</string>
+    <string name="copy_ae5f0898ac61" formatted="false">"オープンシステム権限設定"</string>
+    <string name="copy_1722b54d9ca8" formatted="false">"同期モード"</string>
+    <string name="copy_3ca7f17512ba" formatted="false">"この操作"</string>
+    <string name="copy_3bd92a9264c0" formatted="false">"双方向同期"</string>
+    <string name="copy_5c4d828d44ee" formatted="false">"送信のみ"</string>
+    <string name="copy_b431a37597fc" formatted="false">"コードをスキャンして接続します"</string>
+    <string name="copy_d479643417d6" formatted="false">"相手のQRコードを読み取ってください"</string>
+    <string name="copy_37a8f8e7708a" formatted="false">"別のデバイスにこのペアリング QR コードをスキャンしてもらいます"</string>
+    <string name="copy_2b5b736ca4c9" formatted="false">"コードをスキャンした後、双方がペアリング コードを確認し、クリックして確認します。 QR コードは、現在のページを開いている間のみ有効です。"</string>
+    <string name="copy_e44a5ab7d1c2" formatted="false">"同期プレビュー"</string>
+    <string name="copy_e735cb1dad78" formatted="false">"ローカルな変更"</string>
+    <string name="copy_112bf21428f3" formatted="false">"{0} アイテム;相手が {1} アイテムを変更しました"</string>
+    <string name="copy_cc60a0e60c69" formatted="false">"「削除」にチェックを入れると、相手の対応するToDoがごみ箱に移動されます。カテゴリ別に削除しても、未分類に移動するだけです。繰り返しルールは、同期後も将来の期間を生成し続けます。"</string>
+    <string name="copy_8a94c4a1cdbd" formatted="false">"ローカルマシン"</string>
+    <string name="copy_ddfdac569e37" formatted="false">"相手"</string>
+    <string name="copy_6f251056da49" formatted="false">"表示を続ける ({0} 個のアイテムが残っています)"</string>
+    <string name="copy_3b798708cf42" formatted="false">"ローカル リマインダーの準備ができていません: {0}。データは引き続き同期できます。"</string>
+    <string name="copy_e9b3388b4271" formatted="false">"プレビューを送信して相手に確認してもらう"</string>
+    <string name="copy_75a2b10e3776" formatted="false">"受信を確認して同期する"</string>
+    <string name="copy_94aa7c80250b" formatted="false">"{0} KB を転送しました"</string>
+    <string name="copy_51d17c539aa8" formatted="false">"この同期をキャンセルします"</string>
+    <string name="copy_678b02618ee7" formatted="false">"同期が完了しました"</string>
+    <string name="copy_328257927000" formatted="false">"同期が完了していません"</string>
+    <string name="copy_4816b5feb170" formatted="false">"デバイスリストに戻る"</string>
+    <string name="copy_218bc702b98d" formatted="false">"リピートとリマインダーのルール"</string>
+    <string name="copy_eb0b4e37fd12" formatted="false">"営業日カレンダー"</string>
+    <string name="copy_bf60d69a96ff" formatted="false">"ペアリングコードを確認する"</string>
+    <string name="copy_e1c88d9cf8e3" formatted="false">"ペアリングコード:"</string>
+    <string name="copy_c27909700be7" formatted="false">"両方のデバイスのペアリング コードが一致していることを確認してください。続行するには、双方が「確認」をクリックする必要があります。"</string>
+    <string name="copy_fdb94f18c2f0" formatted="false">"確認しました、相手を待っています"</string>
+    <string name="copy_3687f953cfe8" formatted="false">"接続をキャンセルする"</string>
+    <string name="copy_d56a511f498f" formatted="false">"確認済み"</string>
+    <string name="copy_e5d2184f2fed" formatted="false">"確認待ち"</string>
+    <string name="copy_0ed3af1e1341" formatted="false">"ペアリングされたデバイスを削除しますか?"</string>
+    <string name="copy_6db162c3ccea" formatted="false">"{0} とのペアリングが削除されます。 ToDoやグループは削除されず、再接続時にペアリングを再確認する必要があります。"</string>
+    <string name="copy_e961c3f3e875" formatted="false">"デバイスの削除"</string>
+    <string name="copy_ed269d5a696c" formatted="false">"ペアリングされたデバイス"</string>
+    <string name="copy_aed4c551c494" formatted="false">"ペアリングされたデバイスはまだありません。コードをスキャンしてペアリングコードを確認すると、デバイスは自動的に記憶されます。"</string>
+    <string name="copy_17b2589028e1" formatted="false">"見つかりません・相手に同期ページを開いてもらってください"</string>
+    <string name="copy_6043b97c2ec8" formatted="false">"接続可能"</string>
+    <string name="copy_a5574109f020" formatted="false">"接続する"</string>
+    <string name="copy_c55be61cc229" formatted="false">"デバイス {0} を削除します"</string>
+    <string name="copy_53f886c7bfa9" formatted="false">"同期するものを選択してください"</string>
+    <string name="copy_b3879f16b046" formatted="false">"{0} に送信"</string>
+    <string name="copy_d2d3649ee59c" formatted="false">"本機から送信するコンテンツを選択します"</string>
+    <string name="copy_2fe7c38d04ca" formatted="false">"グループを選択すると、そのグループ内の To-Do も選択されます。レコードを削除するには別のチェックが必要です。"</string>
+    <string name="copy_a809b09d9825" formatted="false">"ToDo の検索、レコードのグループ化または削除"</string>
+    <string name="copy_880bc6e9bdd1" formatted="false">"すべてのコンテンツを選択"</string>
+    <string name="copy_5288519d856d" formatted="false">"選択をクリア"</string>
+    <string name="copy_5e415ae2bb86" formatted="false">"やることリスト"</string>
+    <string name="copy_f2cf9101bb2d" formatted="false">"レコードを削除する"</string>
+    <string name="copy_9b585259057d" formatted="false">"チェックされた削除操作のみが同期されます。相手の To Do リストはごみ箱に移動されます。"</string>
+    <string name="copy_772768f534e3" formatted="false">"{0} の実行項目 · グループ内のコンテンツも選択します"</string>
+    <string name="copy_480da2989ca1" formatted="false">"削除操作には別途確認が必要です"</string>
+    <string name="copy_425c38816419" formatted="false">"送信するコンテンツがない場合は、空のままにして、相手からコンテンツを受信できます。"</string>
+    <string name="copy_44837fd15466" formatted="false">"一致するコンテンツがありません。検索キーワードを調整してください。"</string>
+    <string name="copy_5e38f9d8d8d8" formatted="false">"選択を確認する"</string>
+    <string name="copy_1a65ac5b8fc1" formatted="false">"競合の処理"</string>
+    <string name="copy_e7bf34973e8b" formatted="false">"{0} 個のアイテムが競合しました · {1} 個のアイテムが処理されました"</string>
+    <string name="copy_308754957840" formatted="false">"このマシンを保管してください"</string>
+    <string name="copy_be3f3de24ac5" formatted="false">"お互いを採用し合う"</string>
+    <string name="copy_9fba03c981e1" formatted="false">"コピーを2部保管しておいてください"</string>
+    <string name="copy_9e09420bc999" formatted="false">"加工方法"</string>
+    <string name="copy_04fbe1f84206" formatted="false">"選ばれるには"</string>
+    <string name="copy_138ce70f22f4" formatted="false">"この同様の紛争に適用する"</string>
+    <string name="copy_2b82c95569e5" formatted="false">"引き続き競合を表示します ({0} アイテムが残ります)"</string>
+    <string name="copy_5cb7a5d5a791" formatted="false">"同期プレビューを表示する"</string>
+    <string name="copy_167e2e484cae" formatted="false">"{0} · コメント全文"</string>
+    <string name="copy_077a6d37719a" formatted="false">"削除されました"</string>
+    <string name="copy_daede9881787" formatted="false">"備考"</string>
+    <string name="copy_b87fe71e1cd2" formatted="false">"メモ全文を読む"</string>
+    <string name="copy_c3405f8c7d9d" formatted="false">"タイトル"</string>
+    <string name="copy_6320b4a8722a" formatted="false">"ステータス"</string>
+    <string name="copy_4d2eb3e4598a" formatted="false">"グループ化タイプ"</string>
+    <string name="copy_8445d1bad03f" formatted="false">"備考なし"</string>
+    <string name="copy_e87ec60c449c" formatted="false">"カテゴリが削除されました"</string>
+    <string name="copy_4e61f10b5997" formatted="false">"ラベルが削除されました"</string>
+    <string name="copy_c25b85ec7166" formatted="false">"ラベルなし"</string>
+    <string name="copy_fb37c61898d5" formatted="false">"締め切り"</string>
+    <string name="copy_8f5e2b1dc48e" formatted="false">"日付なし"</string>
+    <string name="copy_d2bb025a2e51" formatted="false">"始める"</string>
+    <string name="copy_b5d72c5c00f2" formatted="false">"タイムゾーン"</string>
+    <string name="copy_484d55613910" formatted="false">"なし"</string>
+    <string name="copy_aa9e366f68d3" formatted="false">"低"</string>
+    <string name="copy_a567bdaa1136" formatted="false">"中"</string>
+    <string name="copy_b1c27820fec2" formatted="false">"高"</string>
+    <string name="copy_8f29b3132ccf" formatted="false">"リマインダー"</string>
+    <string name="copy_9545ff3ccb46" formatted="false">"通常通知"</string>
+    <string name="copy_98b552661af4" formatted="false">"リマインダー時間"</string>
+    <string name="copy_9b3232aca0f3" formatted="false">"{0} {1} 分"</string>
+    <string name="copy_8cfad3d3aca5" formatted="false">"始める前に"</string>
+    <string name="copy_ffbb05f871cb" formatted="false">"締め切り前に"</string>
+    <string name="copy_fc7a98a68bf6" formatted="false">"リマインダーなし"</string>
+    <string name="copy_e297fae4731f" formatted="false">"一日を通してのリマインダー時間"</string>
+    <string name="copy_54b068e1aaa9" formatted="false">"リマインダー間隔"</string>
+    <string name="copy_0b2e7b3846fc" formatted="false">"{0} · 間隔 {1}"</string>
+    <string name="copy_9e2edeb71949" formatted="false">" · 曜日 {0}"</string>
+    <string name="copy_9b48f3fde9ae" formatted="false">" · 合計 {0} 回"</string>
+    <string name="copy_3ae5435c44b4" formatted="false">" · {0} 時点"</string>
+    <string name="copy_19dce44e562a" formatted="false">" ・月末"</string>
+    <string name="copy_71fcef1826a7" formatted="false">" · 週 {0}/週 {1}"</string>
+    <string name="copy_188bc79127e8" formatted="false">"チェックリスト"</string>
+    <string name="copy_41d52e3839fb" formatted="false">"リストなし"</string>
+    <string name="copy_dab990264bb3" formatted="false">"付属品なし"</string>
+    <string name="copy_4406da63c583" formatted="false">"完了ステータス"</string>
+    <string name="copy_6707de42c29d" formatted="false">"未完了"</string>
+    <string name="copy_71e95b289aad" formatted="false">"スキップ済み"</string>
+    <string name="copy_f50276449943" formatted="false">"終了時間"</string>
+    <string name="copy_fb47db5e65ff" formatted="false">"固定された"</string>
+    <string name="copy_46609b4aa1ff" formatted="false">"固定されていません"</string>
+    <string name="copy_4a59bd0d7fd9" formatted="false">"スヌーズリマインダー"</string>
+    <string name="copy_53b3c040d3bd" formatted="false">"一時停止されていない"</string>
+    <string name="copy_1d9f701743a9" formatted="false">"延期されていない"</string>
+    <string name="copy_21576c3eb322" formatted="false">"今後のリピート"</string>
+    <string name="copy_ca4d973c0b00" formatted="false">"停止"</string>
+    <string name="copy_72db5c129fd3" formatted="false">"有効範囲"</string>
+    <string name="copy_d4a60e3f7c78" formatted="false">"カレンダーバージョン"</string>
+    <string name="copy_69e84c1e259b" formatted="false">"休暇日"</string>
+    <string name="copy_ebdc3594be5c" formatted="false">"繰り返されない"</string>
+    <string name="copy_fd7b67c923cd" formatted="false">"毎日"</string>
+    <string name="copy_92845d3b531d" formatted="false">"毎週"</string>
+    <string name="copy_68b21af949de" formatted="false">"毎月"</string>
+    <string name="copy_3fd8936ffb47" formatted="false">"毎年"</string>
+    <string name="copy_fa3094617d23" formatted="false">"法定労働日"</string>
+    <string name="copy_3055a035f0eb" formatted="false">"アップデート"</string>
+    <string name="copy_01679253dade" formatted="false">"同期中"</string>
+    <string name="copy_0cceeead9097" formatted="false">"接続して確認する"</string>
+    <string name="copy_531e4bdee604" formatted="false">"開始に制限はありません"</string>
+    <string name="copy_2dffb30ff752" formatted="false">"終了制限なし"</string>
+    <string name="copy_5825a3a7afdd" formatted="false">"この同期はキャンセルされました"</string>
+    <string name="copy_2d88d503d0ff" formatted="false">"送信中"</string>
+    <string name="copy_5f8b6cd3635a" formatted="false">"受信中"</string>
+    <string name="copy_570d60206779" formatted="false">"保存"</string>
+    <string name="copy_c412380d930b" formatted="false">"相手からの確認を待ちます"</string>
+    <string name="copy_322bbee21e17" formatted="false">"検証中"</string>
+    <string name="copy_555c343c0c7a" formatted="false">"LAN同期送信"</string>
+    <string name="copy_b978abc53572" formatted="false">"双方とも完了しました"</string>
+    <string name="copy_db6343cfca18" formatted="false">"確認が必要です"</string>
+    <string name="copy_d79b1d0e5c61" formatted="false">"終わった"</string>
+    <string name="copy_be648fe46b68" formatted="false">"フォアグラウンド同期"</string>
+    <string name="copy_6497b82f90fa" formatted="false">"同期確認をキャンセルする"</string>
+    <string name="copy_0a041f457ef7" formatted="false">"キャンセルすると現在の接続が終了します。すでに保存を開始されている場合は、再接続して双方のデータをご確認ください。"</string>
+    <string name="copy_25af2a9ae8dd" formatted="false">"双方が完了を確認しました"</string>
+    <string name="copy_fc0c09b77b9c" formatted="false">"データは外へ流れる"</string>
+    <string name="copy_2c18e9ff8177" formatted="false">"データをインポート中です"</string>
+    <string name="copy_06f9657bc10f" formatted="false">"ローカルデータの書き込み"</string>
+    <string name="copy_36f88f904273" formatted="false">"同期ステータスを確認する"</string>
+    <string name="copy_8a3b38322eac" formatted="false">"この転送フェーズは終了し、次のステップが示されています"</string>
+    <string name="copy_eac0c609a506" formatted="false">"この方向でのアタッチメントの進捗状況"</string>
+    <string name="copy_30b7a5d7edaa" formatted="false">"現在の段階"</string>
+    <string name="copy_694b71bc8013" formatted="false">"処理中"</string>
+    <string name="copy_19c129d4d31e" formatted="false">"転送操作が終了しました。"</string>
+    <string name="copy_aa01e2b2f69a" formatted="false">"内容を受領中ですので、確認後に数量を確定させていただきます。"</string>
+    <string name="copy_8701879b4877" formatted="false">"両方のアプリをフォアグラウンドで開いたままにしてください。このバージョンでは、バックグラウンドでの継続的な同期は提供されません。"</string>
+    <string name="copy_c8110901222b" formatted="false">"この実際の変化は"</string>
+    <string name="copy_52bc75cb7a62" formatted="false">"送信・その他アプリ"</string>
+    <string name="copy_c2f394ed2f0e" formatted="false">"受信・ネイティブアプリ"</string>
+    <string name="copy_ab5879530aef" formatted="false">"添付ファイル: {0} が送信されました ({1})、{2} が受信および確認されました ({3})"</string>
+    <string name="copy_1fa6970b768f" formatted="false">"すでに存在し、一貫した検証が行われている添付ファイルは再度送信されません。"</string>
+    <string name="copy_6062a8af951b" formatted="false">"グループの関連付けの調整は、保留中の更新に繰り返し含まれることはありません。"</string>
+    <string name="copy_2c1d5a1a69b4" formatted="false">"自機：{0}・相手：{1}"</string>
+    <string name="copy_1bd91a7d0c53" formatted="false">"保存されました"</string>
+    <string name="copy_28a690c46b2a" formatted="false">"未確認の保存"</string>
+    <string name="copy_2ab713bb0da8" formatted="false">"保存を確認しました"</string>
+    <string name="copy_d939fa27ceb0" formatted="false">"このステージの内容"</string>
+    <string name="copy_c31107a0de41" formatted="false">"To-do {0} · グループ {1} · 添付ファイル {2}"</string>
+    <string name="copy_40c38bf59992" formatted="false">"To-do: {0} を追加 · {1} を更新 · {2} を削除"</string>
+    <string name="copy_1c8ed6194b6c" formatted="false">"グループ化: {0} の追加 · {1} の更新 · {2} の削除"</string>
+    <string name="copy_f482cb6fc793" formatted="false">"送信先"</string>
+    <string name="copy_9b6a4a82e39d" formatted="false">"から"</string>
+    <string name="copy_de1d5dd076fb" formatted="false">"と"</string>
+    <string name="copy_b8d2388abbcc" formatted="false">"選択したデバイス"</string>
+    <string name="copy_c9a2c66ad6c5" formatted="false">" 同期する"</string>
+    <string name="copy_c96905bc77d7" formatted="false">"アプリケーションアイコン"</string>
+    <string name="copy_02c8d40594ec" formatted="false">"現在 {0} · {1} を使用しています"</string>
+    <string name="copy_0545f5b1d42c" formatted="false">"使用中"</string>
+    <string name="copy_fadea6378d74" formatted="false">"デフォルトのスキーム"</string>
+    <string name="copy_f4dfe64726ba" formatted="false">"クリックして切り替えます"</string>
+    <string name="copy_b1c9c1d036e2" formatted="false">"リキッドガラス"</string>
+    <string name="copy_0e6375836e2c" formatted="false">"すりガラス"</string>
+    <string name="copy_1c056a57a552" formatted="false">"現在のデバイスは単色の外観を使用しています"</string>
+    <string name="copy_cb529369bddb" formatted="false">"マテリアルテーマを選択してください"</string>
+    <string name="copy_09aee47599d6" formatted="false">"Android 13 以下は、単色の背景を使用し、インタラクティブなアニメーションを保持するように修正されています。 2 つのガラス テーマには Android 13 以降が必要です。"</string>
+    <string name="copy_837ca079c19c" formatted="false">"現在のデバイスは低メモリ デバイスであり、滑らかさを維持するために液体ガラスは単色にダウングレードされました。選択したテーマは引き続き保存されます。"</string>
+    <string name="copy_da3f532c913e" formatted="false">"異なる光の感覚を体験する 2 セットの同一の例。プレビューをクリックまたはドラッグすると効果が表示されるだけで、「このマテリアルを使用する」をクリックすると効果が適用されて記憶されます。"</string>
+    <string name="copy_0f046a9f3c48" formatted="false">"クリアな屈折・弾性レンズ"</string>
+    <string name="copy_a6b1faf06ace" formatted="false">"ソフトなぼかし・クラシックな軽い感触"</string>
+    <string name="copy_525d013e08d2" formatted="false">"現在の材料"</string>
+    <string name="copy_b075fa094c91" formatted="false">"このシステムは現在サポートされていません"</string>
+    <string name="copy_d9e7fea3bef0" formatted="false">"この素材を使用してください"</string>
+    <string name="copy_016ba1ac82ff" formatted="false">"サンプルデータ・下のバーをクリックまたはドラッグして体験してください"</string>
+    <string name="copy_3a48de5d8357" formatted="false">"30分間集中して読む"</string>
+    <string name="copy_159bca8337d4" formatted="false">"自分のやっていることに時間を割いてください"</string>
+    <string name="copy_ce9b12499c47" formatted="false">"読む"</string>
+    <string name="copy_71ad0260a247" formatted="false">"選択したプレビュー: {0}"</string>
+    <string name="copy_5c55a67935af" formatted="false">"すべて"</string>
+    <string name="copy_d6ce4307d1a2" formatted="false">"これは実際の To Do カードです。プレビューでは実際の To Do は開きません"</string>
+    <string name="copy_204f9529c0e2" formatted="false">"例は完了しました · もう一度右にスワイプして再度開きます"</string>
+    <string name="copy_b25326bb3c59" formatted="false">"サンプルが再開されました"</string>
+    <string name="copy_6d0207179dc5" formatted="false">"新しいボタンをプレビューする"</string>
+    <string name="copy_a94fd310711b" formatted="false">"新しいボタン効果のプレビュー、実際の To-Do は作成されません"</string>
+    <string name="copy_b91e92919150" formatted="false">"私のものを開いてください"</string>
+    <string name="copy_7f1d9dd04cd1" formatted="false">"マイページ"</string>
+    <string name="copy_e319124a36c7" formatted="false">"統計と共通関数"</string>
+    <string name="copy_a000f0396cc3" formatted="false">"ToDoツール"</string>
+    <string name="copy_96a5252eb680" formatted="false">"フィルターと並べ替え"</string>
+    <string name="copy_d3860ff78b74" formatted="false">"ToDoに戻る"</string>
+    <string name="copy_6941fb405a30" formatted="false">"完全な歴史"</string>
+    <string name="copy_0493da6ad41f" formatted="false">"管理と設定"</string>
+    <string name="copy_52531a025dbe" formatted="false">"カテゴリとタグを管理する"</string>
+    <string name="copy_df3d58c7d84b" formatted="false">"設定"</string>
+    <string name="copy_05592c1d1058" formatted="false">"ローカルデータの概要"</string>
+    <string name="copy_1bad83c67d4f" formatted="false">"累計完了数"</string>
+    <string name="copy_8f085ae128f3" formatted="false">"統計には、ごみ箱を除くすべての To Do アイテムが含まれます。累積完了とは、現在保持されている完了済みアイテムを指します。"</string>
+    <string name="copy_700043e4a5c9" formatted="false">"完全なヒートマップ"</string>
+    <string name="copy_699d0941f8b8" formatted="false">"過去 12 か月 · 実際の完了日に基づく"</string>
+    <string name="copy_d75254d8f344" formatted="false">"完了レコードをロードしています..."</string>
+    <string name="copy_1d3db3b58aef" formatted="false">"今日 {0} 個のアイテムを完了しました"</string>
+    <string name="copy_49f270c694d7" formatted="false">"その日の記録はまだ完了していません。"</string>
+    <string name="copy_5e622d3161aa" formatted="false">"今日のやるべきことを読み込んでいます…"</string>
+    <string name="copy_db7625a723ea" formatted="false">"もっと見る ({0} アイテムを表示)"</string>
+    <string name="copy_88c4627019bc" formatted="false">"よく使われる機能"</string>
+    <string name="copy_51eb37aad48a" formatted="false">"バックアップ/復元"</string>
+    <string name="copy_63121332e047" formatted="false">"完全なローカル データを保存または復元する"</string>
+    <string name="copy_6beda481d19d" formatted="false">"バックアップとリカバリ"</string>
+    <string name="copy_ba35dc23b245" formatted="false">"ゴミ箱"</string>
+    <string name="copy_b3d4c868ee63" formatted="false">"削除されたアイテムを回復する · 7 日間保存します"</string>
+    <string name="copy_b1c3619b41a7" formatted="false">"リマインダー能力チェック"</string>
+    <string name="copy_04b4316c5048" formatted="false">"権限を確認してリマインダーをテストする"</string>
+    <string name="copy_6f901d023fa9" formatted="false">"外観、リマインダー、データ管理"</string>
+    <string name="copy_f876d2f64813" formatted="false">"リマインダーとバックアップステータス"</string>
+    <string name="copy_e4c43faf5e50" formatted="false">"一般的なリマインダー"</string>
+    <string name="copy_ab27f80d046f" formatted="false">"準備完了"</string>
+    <string name="copy_ffcf372a457f" formatted="false">"確認が必要です"</string>
+    <string name="copy_5f6ae689f837" formatted="false">"最近成功したバックアップ"</string>
+    <string name="copy_9ef5f33e93c8" formatted="false">"バックアップ記録がまだありません"</string>
+    <string name="copy_b8160bc62732" formatted="false">"M、d、yyyy HH:mm"</string>
+    <string name="copy_d51fb61f526a" formatted="false">"このリリースでは、正常にエクスポートされたバックアップがログに記録されます。キャンセルまたは失敗してもログは更新されません。"</string>
+    <string name="copy_724e384c3cdf" formatted="false">"{0} {1} アイテム"</string>
+    <string name="copy_49ccde43a154" formatted="false">"アイテム"</string>
+    <string name="copy_c800045ff21c" formatted="false">"{0}month{1} に {2} アイテムを完了しました"</string>
+    <string name="copy_a2e417f6433e" formatted="false">"{0} 月 {1} 日 · {2} アイテム"</string>
+    <string name="copy_351cbe0862c6" formatted="false">"ごみ箱が空です"</string>
+    <string name="copy_644d03a36904" formatted="false">"このバージョンから削除された ToDo は 7 日間ここに残ります"</string>
+    <string name="copy_345fcbfd7446" formatted="false">"回復のやるべきこと"</string>
+    <string name="copy_58601cf0c9cc" formatted="false">"To-Doを選択してください"</string>
+    <string name="copy_bd5a99662df5" formatted="false">"元の To Do が上部に固定されています"</string>
+    <string name="copy_ff16a21fbbaa" formatted="false">"選択: {0}"</string>
+    <string name="copy_57333299161d" formatted="false">"で削除されました "</string>
+    <string name="copy_7ea98484a6a0" formatted="false">"削除されたToDo"</string>
+    <string name="copy_aef5ae126f7f" formatted="false">"情報の削除"</string>
+    <string name="copy_b0d53c3b5c4c" formatted="false">"時間を削除する"</string>
+    <string name="copy_febfb3b1ccf1" formatted="false">"自動クリーンアップ時間"</string>
+    <string name="copy_b97bf3bf8319" formatted="false">"復元では、元のステータス、グループ化、ピン留めされた情報が保持されます。過去のリマインダーは再発行されません。"</string>
+    <string name="copy_acc4d9751520" formatted="false">"オリジナルアレンジメント"</string>
+    <string name="copy_8b6ff498515b" formatted="false">"時間"</string>
+    <string name="copy_3c5b356351cc" formatted="false">"{0} {1} ～ {2} {3}"</string>
+    <string name="copy_f0b19fcb3a58" formatted="false">"クリックして表示"</string>
+    <string name="copy_7928290ee89e" formatted="false">"{0} 項目を完全に削除しますか?"</string>
+    <string name="copy_184ce909c9b5" formatted="false">"削除後はごみ箱から復元することはできません。今回確認された項目のみが処理され、他のToDoやそれ以降の繰り返しには影響しません。"</string>
+    <string name="copy_4b6ded8a7f18" formatted="false">"お知らせ"</string>
+    <string name="copy_8dc1da489126" formatted="false">"To Do リマインダーを許可する"</string>
+    <string name="copy_0216db1fe820" formatted="false">"ToDo は保存できます。通知が必要な場合は、上部の入り口をクリックしてシステム設定で開くことができます。"</string>
+    <string name="copy_36e27aa0b206" formatted="false">"正確なリマインダー"</string>
+    <string name="copy_1c9b7d7bc24d" formatted="false">"このシステムは、正確なリマインダー権限を得るために別のアプリケーションを必要としません。"</string>
+    <string name="copy_5f5553d41cd6" formatted="false">"設定時間に従ってトリガーします。電源が入っていない場合は遅れる可能性があります"</string>
+    <string name="copy_f9de4023dfd4" formatted="false">"強力なリマインダー通知の分類"</string>
+    <string name="copy_00350066d1b9" formatted="false">"一般的なリマインダー通知カテゴリ"</string>
+    <string name="copy_405f3a14e974" formatted="false">"この通知カテゴリの表示とポップアップを許可します"</string>
+    <string name="copy_efd863f12f76" formatted="false">"通知カテゴリが閉じられているかどうかを確認する"</string>
+    <string name="copy_22e826e9b679" formatted="false">"全画面リマインダー"</string>
+    <string name="copy_3abfac565bf5" formatted="false">"システムが全画面リマインダーを表示できるようにする"</string>
+    <string name="copy_25f5124eff60" formatted="false">"通知およびシステム表示ポリシーによって制御され、独立した認可スイッチはありません"</string>
+    <string name="copy_822e976484e3" formatted="false">"他のアプリの上に重ねて表示する"</string>
+    <string name="copy_40a49fd7beaf" formatted="false">"他のアプリの使用中に強力なリマインダー ページが表示されるようにリクエストします"</string>
+    <string name="copy_b8fdd9b135bc" formatted="false">"アラーム音量"</string>
+    <string name="copy_61dd9376e956" formatted="false">"現在のボリューム {0};アプリが自動的に音量を上げない"</string>
+    <string name="copy_72b21b0c9bd0" formatted="false">"バッテリーの最適化"</string>
+    <string name="copy_c22b7fe03c77" formatted="false">"オプション: バックグラウンドの省電力制限を確認します。メーカーの設定は別途確認する必要があります。"</string>
+    <string name="copy_3d70ed7a2897" formatted="false">"{0} · バックグラウンド設定"</string>
+    <string name="copy_740eb2e6fc9e" formatted="false">"メニューはモデル、システムバージョン、地域によって異なる場合があります。キーワードで検索してください。次のエントリを実行すると、システム ページが開き、対応する設定を確認できます。"</string>
+    <string name="copy_ae31ac00b0cc" formatted="false">"アプリの詳細を開く"</string>
+    <string name="copy_ea891ab8a3e4" formatted="false">"バッテリー設定を開く"</string>
+    <string name="copy_e29254a22bf4" formatted="false">"システム設定の検索を開く"</string>
+    <string name="copy_b1070658013a" formatted="false">"本機での手動確認"</string>
+    <string name="copy_0d09314d7f0b" formatted="false">"このマシンのバックグラウンド設定を確認しました"</string>
+    <string name="copy_a8b0bd9c65f7" formatted="false">"確認中"</string>
+    <string name="copy_a28206c7279d" formatted="false">"手動による確認が記録されています。リマインダー テストを再度実行することをお勧めします。"</string>
+    <string name="copy_5dcd87093d9d" formatted="false">"手動による確認は保留中ですが、アプリケーションがメーカーのスイッチを検出できることを意味するものではありません。"</string>
+    <string name="copy_82cecb8ea893" formatted="false">"バックアップをリストアするマシンを変更したり、システムのバージョンを変更したりした場合には再確認が必要です。強制停止、シャットダウン、メーカーの省電力制限は引き続きリマインダーに影響します。"</string>
+    <string name="copy_354c7c77dd85" formatted="false">"強力なリマインダーを設定する"</string>
+    <string name="copy_2e94f66f2cf7" formatted="false">"ToDoリマインダーを設定する"</string>
+    <string name="copy_219190773115" formatted="false">"使用シナリオに基づいて権限を申請します。最初に To Do を保存し、後で設定を追加することができます。アプリはリマインダー機能の準備ができていないかどうかを示します。"</string>
+    <string name="copy_a9d6ebf06a86" formatted="false">"ToDoを保存し続ける"</string>
+    <string name="copy_fd4b9e3b6c68" formatted="false">"編集を続ける"</string>
+    <string name="copy_16b38790d59b" formatted="false">"編集に戻る"</string>
+    <string name="copy_4c9befbd0f3c" formatted="false">"強力なリマインダーが準備されていません"</string>
+    <string name="copy_13d034779e40" formatted="false">"リマインダーの準備ができていません"</string>
+    <string name="copy_c8c7053feafa" formatted="false">"タイトルとメモを検索する"</string>
+    <string name="copy_7bf03ba61d4c" formatted="false">"検索が拡張されました"</string>
+    <string name="copy_da90e7e7120f" formatted="false">"検索が始まります"</string>
+    <string name="copy_717b57bec909" formatted="false">"検索を撤回しています"</string>
+    <string name="copy_074e4aa46df6" formatted="false">"検索は終了しました"</string>
+    <string name="copy_ab008ef18dac" formatted="false">"検索を閉じる"</string>
+    <string name="copy_786e97a37aca" formatted="false">"やるべきことを検索"</string>
+    <string name="copy_ad45789de631" formatted="false">"バックアップがエクスポートされました"</string>
+    <string name="copy_a9573b29dadd" formatted="false">画面スタイル</string>
+    <string name="copy_86a63f23a076" formatted="false">"外観"</string>
+    <string name="copy_ce47fc9667cd" formatted="false">"{0} · {1} に切り替えました"</string>
+    <string name="copy_788db1cfec2a" formatted="false">"トピック"</string>
+    <string name="copy_8b91a131263f" formatted="false">"表示モード"</string>
+    <string name="copy_aa0819dfc4d8" formatted="false">"ライト"</string>
+    <string name="copy_a6b75d068032" formatted="false">"ダーク"</string>
+    <string name="copy_d21ab44086db" formatted="false">"テキストと色"</string>
+    <string name="copy_f71561b5af0a" formatted="false">"フォントサイズ"</string>
+    <string name="copy_23e2319252f6" formatted="false">"デバイスのシステム設定に従ってください"</string>
+    <string name="copy_0f132a452ea8" formatted="false">"テーマカラー"</string>
+    <string name="copy_9bc4605998d4" formatted="false">"アイスブルー"</string>
+    <string name="copy_32d346909dba" formatted="false">"リマインダーのデフォルト値"</string>
+    <string name="copy_282b5f5eca7a" formatted="false">"期限のライブ通知"</string>
+    <string name="copy_7abff2a74fc0" formatted="false">"リマインダー方法"</string>
+    <string name="copy_4ab6588f5746" formatted="false">"デフォルトで強力なリマインダーを使用する"</string>
+    <string name="copy_f90b63d8c88f" formatted="false">"強力なリマインダー振動"</string>
+    <string name="copy_20714d950588" formatted="false">"時間と遅れ"</string>
+    <string name="copy_ea47f501fdbb" formatted="false">"最後の遅延間隔 (分)"</string>
+    <string name="copy_473400815c0f" formatted="false">"音"</string>
+    <string name="copy_0271339c0331" formatted="false">"アラーム音を選択する"</string>
+    <string name="copy_65e8e0a61be2" formatted="false">"Live Updates の権限"</string>
+    <string name="copy_070b3e3715ca" formatted="false">"システムの Live Updates"</string>
+    <string name="copy_ca571030f6a4" formatted="false">"通常の通知を使用する"</string>
+    <string name="copy_a3121d439e6f" formatted="false">"承認された"</string>
+    <string name="copy_762328d14b7d" formatted="false">"承認されていません"</string>
+    <string name="copy_29351c1dcf2c" formatted="false">"リマインダーの権限"</string>
+    <string name="copy_ce1c8653e4d8" formatted="false">"ルールを乱さないでください"</string>
+    <string name="copy_8eb4191ed24b" formatted="false">"設定へのアクセスを邪魔しないでください"</string>
+    <string name="copy_11260e96eb12" formatted="false">"一般的なリマインダーをテストする"</string>
+    <string name="copy_ef752074e1bf" formatted="false">"共通リマインダーテスト"</string>
+    <string name="copy_b245d4d879a0" formatted="false">"15 秒後の通常のリマインダー テストを作成しました。これは、アプリの切り替えやロック画面の確認に使用できます。"</string>
+    <string name="copy_ffea721cf189" formatted="false">"一般的なリマインダー テストは保存されました。まず通知と一般リマインダー通知カテゴリを有効にしてから、再度テストしてください。"</string>
+    <string name="copy_bcd280bf1d3c" formatted="false">"一般的なリマインダー テストを作成する"</string>
+    <string name="copy_16eed9cf7c52" formatted="false">"通知はまだ準備ができていません。まず上記の通知権限を確認してください。"</string>
+    <string name="copy_4de382d9c5c8" formatted="false">"スケジュールチェック: {0}"</string>
+    <string name="copy_23dfaf74a96d" formatted="false">"強力なリマインダーをテストする"</string>
+    <string name="copy_b8590fd35081" formatted="false">"全画面の強力なリマインダー テスト"</string>
+    <string name="copy_e1f7901420e0" formatted="false">"15 秒後に他のアプリに切り替えるか、ロック画面の確認を行うための強力なリマインダー テストを作成しました"</string>
+    <string name="copy_543ce519267b" formatted="false">"強力なリマインダー テストを作成する"</string>
+    <string name="copy_8ca26763031f" formatted="false">"デバイスのバックグラウンド設定"</string>
+    <string name="copy_1c9b201f3f4b" formatted="false">"Xiaomiの背景設定"</string>
+    <string name="copy_3fcdff867739" formatted="false">"分類とタグ"</string>
+    <string name="copy_9857a25aebce" formatted="false">"法定労働日カレンダー"</string>
+    <string name="copy_6a810fc71450" formatted="false">"年がインポートされました"</string>
+    <string name="copy_e233cfb5eb07" formatted="false">"年間カレンダーはありません。カレンダーをインポートし、法定営業日を使用して繰り返してください。"</string>
+    <string name="copy_783acfb2167c" formatted="false">"年間カレンダーをインポートする"</string>
+    <string name="copy_b856e9ba4508" formatted="false">"年次 JSON カレンダーをインポートする"</string>
+    <string name="copy_e9d3dd690a4e" formatted="false">"バックアップのエクスポート"</string>
+    <string name="copy_d83dd6782107" formatted="false">"Todo-{0}.todopack"</string>
+    <string name="copy_9c282c544089" formatted="false">"完全バックアップをエクスポートする"</string>
+    <string name="copy_1ae486278078" formatted="false">"バックアップを復元する"</string>
+    <string name="copy_cd684a792b52" formatted="false">"バックアップを選択してチェックを入れる"</string>
+    <string name="copy_b1dcf25a251f" formatted="false">"完全なローカルストレージ"</string>
+    <string name="copy_5f76b2bf82dd" formatted="false">"バージョン"</string>
+    <string name="copy_384e7fbc5a65" formatted="false">"バックアップの復元を確認する"</string>
+    <string name="copy_54d61733b995" formatted="false">"チェックに合格しました: {0} タスク ルール、{1} 保留中、{2} 添付ファイル。\n復元すると現在のデータが置き換えられます。過去のリマインダーは鳴りません。"</string>
+    <string name="copy_8e712ccb0f0f" formatted="false">"バックアップが復元されました"</string>
+    <string name="copy_cbcdd6bd765d" formatted="false">"交換して復元する"</string>
+    <string name="copy_ee8fb554585f" formatted="false">"{0} 年のカレンダーをインポートします"</string>
+    <string name="copy_2340c70beeb6" formatted="false">"{0}\n{1} 日の休暇と {2} 日の休暇。\n出典: {3}\n文書の内容がその年の正式な取り決めに準拠していることを確認してください。"</string>
+    <string name="copy_afc5a944d129" formatted="false">"まだ有効期限が切れていない {0} 自動営業日をキャンセルします。完了したアイテム、期限切れのアイテム、呼び出し中のアイテム、および個別に変更されたアイテムは保持されます。"</string>
+    <string name="copy_4e0da9d8693d" formatted="false">"あと {0} 期間あります"</string>
+    <string name="copy_210b9d46f5d9" formatted="false">"年間カレンダーをインポートしました"</string>
+    <string name="copy_4a8d6841b402" formatted="false">"インポートの確認"</string>
+    <string name="copy_8a4ef3e48e4e" formatted="false">"すでにオンになっています"</string>
+    <string name="copy_d4cf4dc9f15b" formatted="false">"ユーザーエクスペリエンス"</string>
+    <string name="copy_2fb02b8320be" formatted="false">"リマインダーと背景"</string>
+    <string name="copy_725d596d035b" formatted="false">"整理とデータ"</string>
+    <string name="copy_31d713a6f810" formatted="false">"申請情報"</string>
+    <string name="copy_cb62ebd689ee" formatted="false">"現在の"</string>
+    <string name="copy_90bb34c2f1de" formatted="false">"パネルを折りたたむ"</string>
+    <string name="copy_41457ebc161b" formatted="false">"パネルを展開する"</string>
+    <string name="copy_2353806e2538" formatted="false">"同期録音"</string>
+    <string name="copy_1ef3de06b32e" formatted="false">"クリア"</string>
+    <string name="copy_33bbe7534899" formatted="false">"レコードは過去 90 日間のみローカルに保存されます。両当事者間の実際の結果は異なる場合があります。履歴を削除しても、同期されたデータには影響しません。"</string>
+    <string name="copy_004381383055" formatted="false">"同期履歴はまだありません"</string>
+    <string name="copy_f59ef25d802d" formatted="false">"同期開始後、本機の実際の結果がここに保存されます。"</string>
+    <string name="copy_f68d42b59abc" formatted="false">"変更の詳細を表示する"</string>
+    <string name="copy_6a9906c79f26" formatted="false">"開始時間"</string>
+    <string name="copy_1121471a0ff4" formatted="false">"方向"</string>
+    <string name="copy_0b895c66fe66" formatted="false">"ネイティブ書き込み"</string>
+    <string name="copy_a181777d3247" formatted="false">"結果は不明ですのでご確認ください"</string>
+    <string name="copy_11afe61319d1" formatted="false">"相手が書く"</string>
+    <string name="copy_e323b43b113e" formatted="false">"添付ファイルの転送"</string>
+    <string name="copy_105eae2208d9" formatted="false">"{0} 送信 ({1} KB) · {2} 確認および受信 ({3} KB)"</string>
+    <string name="copy_3d91b21c178c" formatted="false">"送信されたバイトはローカル マシンによって送信されたデータであり、相手がそれを保存したことを意味するものではありません。受信したバイトには未検証の部分が含まれている可能性があります。"</string>
+    <string name="copy_95a5af50e177" formatted="false">"この履歴は消去されました。"</string>
+    <string name="copy_4752ef4eec50" formatted="false">"同期履歴をクリアしますか?"</string>
+    <string name="copy_9dfecb48bf1e" formatted="false">"この履歴を削除しますか?"</string>
+    <string name="copy_5fc300b0fe54" formatted="false">"ローカル マシンの履歴レコードと変更の詳細のみが削除され、同期された ToDo、グループ、添付ファイルは影響を受けません。この操作は元に戻すことができません。"</string>
+    <string name="copy_09e7b98edc4d" formatted="false">"クリーンアップに失敗しました"</string>
+    <string name="copy_3f41ea1bcab2" formatted="false">"変更内容"</string>
+    <string name="copy_f291e2bf7b68" formatted="false">"{0} {1} アイテムを送信 · {2} {3} アイテムを受信"</string>
+    <string name="copy_d8e6c5f8b5e4" formatted="false">"書き込み可能な変更計画が生成されていないか、今回は ToDo やグループの変更がありません。"</string>
+    <string name="copy_8081bc26ea60" formatted="false">"実質的な計画変更は以下の通り。各項目のステータスは、双方が作成した確認結果に従うものとします。"</string>
+    <string name="copy_0274e1cf0f3e" formatted="false">"ロードを続行します ({0} / {1})"</string>
+    <string name="copy_cd4bf97f70f3" formatted="false">"M、d、yyyy HH:mm:ss"</string>
+    <string name="copy_e648b9f7e3f4" formatted="false">"相手にのみ送信する"</string>
+    <string name="copy_12df5bd7557f" formatted="false">"相手が送信したものを受信する"</string>
+    <string name="copy_dce212bd5ca0" formatted="false">"ローカルに送信する"</string>
+    <string name="copy_6302ae57b5af" formatted="false">"現地受付"</string>
+    <string name="copy_051836569928" formatted="false">"編集"</string>
+    <string name="copy_42e4cd33e559" formatted="false">"完了予定 · フォローアップリマインダーは一時停止されています"</string>
+    <string name="copy_7f750504c5ba" formatted="false">"完成予定"</string>
+    <string name="copy_f5b4fbac2d41" formatted="false">"{1}に{0}"</string>
+    <string name="copy_fc50a99caae0" formatted="false">"スキップする"</string>
+    <string name="copy_2c5e4be9d3bd" formatted="false">"時間とリマインダー"</string>
+    <string name="copy_dcd8f5c6b669" formatted="false">"有効期限が切れ始める"</string>
+    <string name="copy_9ca4b75d0326" formatted="false">"有効期限"</string>
+    <string name="copy_3731a95d170f" formatted="false">"この問題に関するフォローアップ リマインダーは停止されていますが、以下で再開できます。"</string>
+    <string name="copy_4629b76e023a" formatted="false">"サブタスク"</string>
+    <string name="copy_ea946bf50828" formatted="false">"{0} / {1} 完了"</string>
+    <string name="copy_9d9382cf8476" formatted="false">"リマインダーアクション"</string>
+    <string name="copy_2cdb11bd5dbc" formatted="false">"このリマインダーをスヌーズする"</string>
+    <string name="copy_6293c129733d" formatted="false">"To Do とフォローアップのリマインダーを維持する"</string>
+    <string name="copy_e1f960d2638d" formatted="false">"この問題に関するフォローアップのリマインダーを復元する"</string>
+    <string name="copy_56b2b6ee8791" formatted="false">"その後も繰り返しが続く"</string>
+    <string name="copy_9d366d53c345" formatted="false">"To-Doを削除する"</string>
+    <string name="copy_574ec7517de1" formatted="false">"処理中…"</string>
+    <string name="copy_9f24062367f0" formatted="false">"再開する"</string>
+    <string name="copy_562662d770fa" formatted="false">"{0} KB · クリックして開きます"</string>
+    <string name="copy_90b42904a41d" formatted="false">"{0} ポイント"</string>
+    <string name="copy_a18e901a0115" formatted="false">"カスタム分 (最大 10080)"</string>
+    <string name="copy_819f43fd5e77" formatted="false">"または日付と時刻を指定する"</string>
+    <string name="copy_aee0a303a4ca" formatted="false">"今後 7 日以内の時間を選択してください"</string>
+    <string name="copy_f05ba07e356b" formatted="false">"指定した時間まで延期する"</string>
+    <string name="copy_db50888f3992" formatted="false">"分単位で延期する"</string>
+    <string name="copy_1f29b74ad60c" formatted="false">"有効期限"</string>
+    <string name="copy_b5d8bd5ae20b" formatted="false">"リマインダー"</string>
+    <string name="copy_7dcf78142cb0" formatted="false">"{0}分前"</string>
+    <string name="copy_4ad395c5e5b8" formatted="false">"添付ファイルの追加に失敗しました"</string>
+    <string name="copy_8d71b5a996b5" formatted="false">"ToDo が保存されました。 {0}: {1}"</string>
+    <string name="copy_6309a3bb5ba4" formatted="false">"保存に失敗しました"</string>
+    <string name="copy_6cb1f607afcb" formatted="false">"新しいToDoを作成する"</string>
+    <string name="copy_2c279284f7d1" formatted="false">"To-Doを編集する"</string>
+    <string name="copy_7a688306423b" formatted="false">"内容"</string>
+    <string name="copy_184ca9518614" formatted="false">"ToDoのタイトルを入力してください"</string>
+    <string name="copy_4c5ce16c86a0" formatted="false">"追加メモ…"</string>
+    <string name="copy_895e92a5ce74" formatted="false">"時間タイプ"</string>
+    <string name="copy_6ac8b7718121" formatted="false">"日付時刻"</string>
+    <string name="copy_7c3873c69792" formatted="false">"開始時間と終了時間"</string>
+    <string name="copy_f2d789476659" formatted="false">"期限なし"</string>
+    <string name="copy_959467e6294a" formatted="false">"やることの日付"</string>
+    <string name="copy_ef0859bc1b40" formatted="false">"リマインダーと繰り返し"</string>
+    <string name="copy_b7b1cfe47a69" formatted="false">"{0} リマインダー ポイント"</string>
+    <string name="copy_fc66757c4858" formatted="false">"複数のリマインダーポイントを設定できます。事前時間を分単位で入力してください"</string>
+    <string name="copy_2fe2f650cef5" formatted="false">"このリマインダーを削除"</string>
+    <string name="copy_7fcbcf170e10" formatted="false">"ベンチマーク"</string>
+    <string name="copy_c5353e52db53" formatted="false">"数分前に"</string>
+    <string name="copy_7a8a11ead507" formatted="false">"追加する"</string>
+    <string name="copy_b43da524b034" formatted="false">"独立したリマインダー時間"</string>
+    <string name="copy_ed78f126763f" formatted="false">"独立したリマインダーを追加する"</string>
+    <string name="copy_609cf2fdf6ff" formatted="false">"リピート"</string>
+    <string name="copy_eea1694c235b" formatted="false">"毎日"</string>
+    <string name="copy_5e91ccab7d26" formatted="false">"間隔({0})"</string>
+    <string name="copy_62ef900a8f5d" formatted="false">"年"</string>
+    <string name="copy_49da61ceeea2" formatted="false">"日"</string>
+    <string name="copy_9cdb2082936f" formatted="false">"月のルール"</string>
+    <string name="copy_5580a2a50c90" formatted="false">"対応する日付（月末は切り捨て）"</string>
+    <string name="copy_9de7e7f4357a" formatted="false">"月末日"</string>
+    <string name="copy_5415c9dd46f8" formatted="false">"週"</string>
+    <string name="copy_9249ca6c2aab" formatted="false">"注文する"</string>
+    <string name="copy_09fb114b459d" formatted="false">"1位"</string>
+    <string name="copy_934def9c8c58" formatted="false">"2番目"</string>
+    <string name="copy_6384eb2ea8d4" formatted="false">"3位"</string>
+    <string name="copy_8cbf731905f9" formatted="false">"4位"</string>
+    <string name="copy_13dfaa709740" formatted="false">"最後のもの"</string>
+    <string name="copy_64dff664710e" formatted="false">"番号 {0}"</string>
+    <string name="copy_c398134d7d1f" formatted="false">"週"</string>
+    <string name="copy_c430f4c12eaa" formatted="false">"月曜日"</string>
+    <string name="copy_d1378a68e620" formatted="false">"火曜日"</string>
+    <string name="copy_2961168962be" formatted="false">"水曜日"</string>
+    <string name="copy_e9d3b01a5a00" formatted="false">"木曜日"</string>
+    <string name="copy_572388f3b096" formatted="false">"金曜日"</string>
+    <string name="copy_f9aa11dbb15c" formatted="false">"土曜日"</string>
+    <string name="copy_ee239f394329" formatted="false">"日曜日"</string>
+    <string name="copy_0738fed8d4d9" formatted="false">"出現の合計数 (0 は制限なしを意味します)"</string>
+    <string name="copy_a12fddd39c4c" formatted="false">"終了日: {0}"</string>
+    <string name="copy_f203d577d142" formatted="false">"制限なし"</string>
+    <string name="copy_bce2377283c2" formatted="false">"クリア"</string>
+    <string name="copy_539fbf15d34d" formatted="false">"最近の出来事: {0}"</string>
+    <string name="copy_8f659d2b2637" formatted="false">"{0} 年の稼働日スケジュールは確認されていないため、生成は一時停止されます。"</string>
+    <string name="copy_ff0934736802" formatted="false">"整理する"</string>
+    <string name="copy_2f5f1d6fbfb0" formatted="false">"未設定"</string>
+    <string name="copy_6202bbfd455f" formatted="false">"分類なし"</string>
+    <string name="copy_34544a92724c" formatted="false">"タグ (カンマ区切り)"</string>
+    <string name="copy_ce85dd8c8ffc" formatted="false">"その他のオプションを折りたたむ"</string>
+    <string name="copy_c611656faf0c" formatted="false">"その他のオプション"</string>
+    <string name="copy_62dad5cb90e7" formatted="false">"サブタスク、添付ファイル、期限切れの処理"</string>
+    <string name="copy_487c4971e94d" formatted="false">"サブタスクの削除"</string>
+    <string name="copy_0a1bfdb2cf6f" formatted="false">"新しいサブタスク"</string>
+    <string name="copy_7ee8b2d0ae7a" formatted="false">"添付ファイルを削除する"</string>
+    <string name="copy_7962947ea56f" formatted="false">"画像またはファイルを追加する"</string>
+    <string name="copy_4382ef935f0a" formatted="false">"範囲の変更"</string>
+    <string name="copy_60051593d445" formatted="false">"この問題とそれ以降"</string>
+    <string name="copy_d3497647c9d4" formatted="false">"この問題のみ"</string>
+    <string name="copy_02f057dfa913" formatted="false">"繰り返し回数はこの期間から再カウントされ、以前の履歴は変更されません。"</string>
+    <string name="copy_ebdc1e7907b0" formatted="false">"期限超過のリマインダー間隔 (分、0 は期限超過のマークのみを意味します)"</string>
+    <string name="copy_2c70fdd26136" formatted="false">"省電力状態では通常の通知が遅れる場合があり、その間隔は保証できません。"</string>
+    <string name="copy_79df8dea7d52" formatted="false">"ブートレコードの保存に失敗しました"</string>
+    <string name="copy_84d6bc820a4f" formatted="false">"変更を維持しますか?"</string>
+    <string name="copy_71744988ba24" formatted="false">"現在のコンテンツは保存されていません。"</string>
+    <string name="copy_1942a38eed31" formatted="false">"変更を破棄する"</string>
+    <string name="copy_7d58b6422cac" formatted="false">"時間"</string>
+    <string name="copy_464c14c1d28f" formatted="false">"ToDoに焦点を当てた統計"</string>
+    <string name="copy_e9f64f95d0f3" formatted="false">"現在の問題"</string>
+    <string name="copy_342c639760cf" formatted="false">"シリーズ全体"</string>
+    <string name="copy_b94b32df39ba" formatted="false">"累計フォーカス時間"</string>
+    <string name="copy_1dfdbbcc104a" formatted="false">"完了したポモドーロ数"</string>
+    <string name="copy_b6d462f70c4c" formatted="false">"このマシンによって保存されたレコードを数えます。休憩や一時停止は含まれず、中断は実際の継続時間のみをカウントします。"</string>
+    <string name="copy_6b75f8205bff" formatted="false">"関連するフォーカスが一時停止されました"</string>
+    <string name="copy_a0dfa7d4fea3" formatted="false">"関連するフォーカスが進行中"</string>
+    <string name="copy_005fd6b29397" formatted="false">"関連するフォーカスは休憩中です"</string>
+    <string name="copy_58648b544e69" formatted="false">"この段階ではまだ記録されていません · {0}"</string>
+    <string name="copy_276249bb64b5" formatted="false">"保存されたフォーカスレコードはまだありません"</string>
+    <string name="copy_8ee3a256338b" formatted="false">"さらにレコードを表示 ({0})"</string>
+    <string name="copy_7eb2c00ca068" formatted="false">"関連するToDoを完了する"</string>
+    <string name="copy_367008554c8c" formatted="false">"関連するToDoが完了しました"</string>
+    <string name="copy_7795340a4b85" formatted="false">"関連付けられた To Do が削除されているか、利用できません。フォーカス記録は保持されています。"</string>
+    <string name="copy_168ac54f371d" formatted="false">"キャンセル完了"</string>
+    <string name="copy_df2d3c5155ac" formatted="false">"To Do に他にも変更が加えられており、元に戻すことはできません。"</string>
+    <string name="copy_00af4f1097e7" formatted="false">"元に戻す完了"</string>
+    <string name="copy_603a74c99023" formatted="false">"関連する To Do を完了しますか?"</string>
+    <string name="copy_5cf30c1d7f99" formatted="false">"To Do ステータスが変更されましたが、再度完了していません。"</string>
+    <string name="copy_588815962b9c" formatted="false">"ToDoが完了し、キャンセル可能"</string>
+    <string name="copy_8fac14d4b362" formatted="false">"完了の確認"</string>
+    <string name="copy_4db13808ac5e" formatted="false">"選択した To Do が変更されましたが、処理する必要のある項目はありません"</string>
+    <string name="copy_f4409ba5b828" formatted="false">"{0} アイテムが完了しました"</string>
+    <string name="copy_9ea12cf17653" formatted="false">"{0} 個のアイテムが削除されました"</string>
+    <string name="copy_926a50b98ece" formatted="false">"キャンセル"</string>
+    <string name="copy_200d6250f654" formatted="false">"バッチ操作が失敗しました。もう一度お試しください。"</string>
+    <string name="copy_24fb0fcee6af" formatted="false">"まず現在の編集を保存するか閉じてください"</string>
+    <string name="copy_09cb889f18c7" formatted="false">"この To-Do はもう存在しません"</string>
+    <string name="copy_0a379c1e7398" formatted="false">"すべての状態"</string>
+    <string name="copy_9b0dc0647a70" formatted="false">"To-Doを選択してください"</string>
+    <string name="copy_b1050fddc297" formatted="false">"左側に取り決めを表示し、右側にプロセスの詳細を表示します"</string>
+    <string name="copy_3c38868a5ba5" formatted="false">"{0} アイテム · 削除後 7 日間保持されます"</string>
+    <string name="copy_08735ac0d2d4" formatted="false">"ごみ箱を空にする"</string>
+    <string name="copy_cfa14350814a" formatted="false">"{0} の結果"</string>
+    <string name="copy_5349e6db31ac" formatted="false">"M日EEEE"</string>
+    <string name="copy_fbcc0453ddd2" formatted="false">" · {0} アイテム {1}"</string>
+    <string name="copy_b0385cfe4b42" formatted="false">"歴史"</string>
+    <string name="copy_657d9cbf45ec" formatted="false">"フィルターをクリアする"</string>
+    <string name="copy_734754ce2d6f" formatted="false">"{0} 年間の未確認の営業日 · カレンダーのインポート"</string>
+    <string name="copy_530689ddf133" formatted="false">"関連する To-Do が見つかりません"</string>
+    <string name="copy_b9e4d07e4fcf" formatted="false">"まだ完走実績はありません"</string>
+    <string name="copy_e5bf582f5e57" formatted="false">"まだ何もすることはありません"</string>
+    <string name="copy_b47c2d696bda" formatted="false">"他のキーワードを試すかフィルタを調整してください"</string>
+    <string name="copy_c79a32e4e240" formatted="false">"完了またはスキップした To-Do がここに表示されます"</string>
+    <string name="copy_618c9ea1ff87" formatted="false">"To-Do を追加し、時間とリマインダーをスケジュールする"</string>
+    <string name="copy_7cca554dcc83" formatted="false">"読み込みを続行 · {0} / {1} アイテムが表示されています"</string>
+    <string name="copy_f8ef14428ca7" formatted="false">"新しいToDoを追加する"</string>
+    <string name="copy_73385818c366" formatted="false">"すべての優先事項"</string>
+    <string name="copy_b709cb12f0ab" formatted="false">"すべてのタグ"</string>
+    <string name="copy_a96c9a854190" formatted="false">"並べ替える"</string>
+    <string name="copy_8dedc0332f89" formatted="false">"重複のみを表示する"</string>
+    <string name="copy_b7be19c20923" formatted="false">"完全なフィルター"</string>
+    <string name="copy_35d720b4db73" formatted="false">"削除は現在の期間にのみ影響します。このルールの今後の再発を停止することもできます。"</string>
+    <string name="copy_60117f3a97c4" formatted="false">"「{0}」を削除した後、ごみ箱に復元して 7 日間保存できます。"</string>
+    <string name="copy_438f26769a0a" formatted="false">"この問題のみ削除"</string>
+    <string name="copy_7a62ffae412f" formatted="false">"今後の繰り返しを停止する"</string>
+    <string name="copy_e6ad7a1dbc1e" formatted="false">"後で"</string>
+    <string name="copy_8fa49b1fec79" formatted="false">"まだグループ化されていません"</string>
+    <string name="copy_3952ddb95f0f" formatted="false">"To Do のグループを作成して整理しやすくする"</string>
+    <string name="copy_683e44913e21" formatted="false">"最初のグループを追加"</string>
+    <string name="copy_cbfb6bbdb8f5" formatted="false">"今日 {0} に期限切れになります"</string>
+    <string name="copy_a49d020f9e76" formatted="false">"期限を過ぎました {0}"</string>
+    <string name="copy_0aabe7b1b17c" formatted="false">"手放して終わりにしましょう"</string>
+    <string name="copy_6b4acf41eec6" formatted="false">"右にスワイプして完了します"</string>
+    <string name="copy_1942873824f8" formatted="false">"手放して開き直る"</string>
+    <string name="copy_7cc04b83ac25" formatted="false">"右にスワイプして再度開きます"</string>
+    <string name="copy_979a332955c8" formatted="false">"詳細"</string>
+    <string name="copy_af5a4452d62f" formatted="false">"複数選択の ToDo"</string>
+    <string name="copy_f4bbea8aa88e" formatted="false">"やるべきことを完了する"</string>
+    <string name="copy_e76336008353" formatted="false">"ToDoを再開する"</string>
+    <string name="copy_168b218cb403" formatted="false">"優先度が高い"</string>
+    <string name="copy_56fbc5065c65" formatted="false">"中優先度"</string>
+    <string name="copy_fe1f521da6ac" formatted="false">"優先度が低い"</string>
+    <string name="copy_2e108871b957" formatted="false">"チェックを外します: {0}"</string>
+    <string name="copy_666575d9be80" formatted="false">"選択済み: {0}"</string>
+    <string name="copy_5b00733302b8" formatted="false">"{0} 分の期限を過ぎました"</string>
+    <string name="copy_4781f51ef6b2" formatted="false">"{0} 時間の延滞"</string>
+    <string name="copy_369fee7918c1" formatted="false">"{0} 日延滞しました"</string>
+    <string name="copy_3dc54aedba44" formatted="false">"タスクの追加、日付とリマインダーの設定"</string>
+    <string name="copy_da172ef489bd" formatted="false">"{0} アイテムが復元されました"</string>
+    <string name="copy_4c6e6df340d5" formatted="false">"{0} アイテムは完全に削除されました"</string>
+    <string name="copy_12aeff11cde0" formatted="false">"To Do の一部の有効期限が切れているか、ステータスが変更されて復元されていません。"</string>
+    <string name="copy_b78df84b5b29" formatted="false">"ごみ箱の操作に失敗しました。もう一度お試しください。"</string>
+    <string name="copy_051587643ffd" formatted="false">"すでに {0} {1} 件のやるべきことがある"</string>
+    <string name="copy_206742bb92ba" formatted="false">"ピン操作に失敗しました。もう一度お試しください。"</string>
+    <string name="copy_52fa25d8c166" formatted="false">"{0} 完了 {1} 撤回"</string>
+    <string name="copy_e5720d9d9ac7" formatted="false">"、変更された ToDo はそのまま残ります"</string>
+    <string name="copy_ea519ad97fcc" formatted="false">"元に戻すことができませんでした。もう一度お試しください。"</string>
+    <string name="copy_66891e15bd35" formatted="false">"新しいバージョンを確認しています…"</string>
+    <string name="copy_bc41060ec19d" formatted="false">"ダウンロード中 · {0} / {1}"</string>
+    <string name="copy_c84d73657549" formatted="false">"インストールパッケージを確認しています..."</string>
+    <string name="copy_26259af68582" formatted="false">"新しいバージョンがダウンロードされました。クリックしてインストールしてください"</string>
+    <string name="copy_6a82ac84aecd" formatted="false">"ダウンロードに失敗しました。クリックして再試行してください"</string>
+    <string name="copy_1b9e9d2bae45" formatted="false">"現在のバージョン {0}"</string>
+    <string name="copy_cccd9dcb9122" formatted="false">"{0} ソース"</string>
+    <string name="copy_4244476d1981" formatted="false">"プレリリースアップデートを受け取る"</string>
+    <string name="copy_64c230d22567" formatted="false">"アップデートを適用する"</string>
+    <string name="copy_a9cd6e9d619b" formatted="false">"GitHub アップデート元・Gitee 停止中"</string>
+    <string name="copy_9229e5de26a2" formatted="false">"GitHub の更新元には VPN（「7本の木の棒」）が必要です。利用できない場合は、ファングループから最新の .apk を手動でダウンロードして更新してください。"</string>
+    <string name="copy_81dee8a82284" formatted="false">"アップデートのインストールは許可されていません。後で [今すぐインストール] をクリックして続行しても、アプリは引き続き正常に動作します。"</string>
+    <string name="copy_0855a7d27715" formatted="false">"インストール インターフェイスを開けません。後でもう一度お試しください。"</string>
+    <string name="copy_42bcba9a9f19" formatted="false">"アップデートをダウンロードしています"</string>
+    <string name="copy_3f095fdf88bb" formatted="false">"インストールパッケージの確認"</string>
+    <string name="copy_fecd2f255c23" formatted="false">"アップデートの準備ができました"</string>
+    <string name="copy_fa4f9e37c609" formatted="false">"アップデートはまだ完了していません"</string>
+    <string name="copy_0d47abe618eb" formatted="false">"アップデートをチェックしています"</string>
+    <string name="copy_ac217e4d1ca4" formatted="false">"新しいバージョンが見つかりました"</string>
+    <string name="copy_6c89d3260903" formatted="false">"更新内容"</string>
+    <string name="copy_7306a12090f2" formatted="false">"後から「設定」→「バージョン情報」で進行状況を確認することもできます。"</string>
+    <string name="copy_14d1e349b140" formatted="false">"ダウンロードをキャンセルする"</string>
+    <string name="copy_3cb931c15a0c" formatted="false">"Androidでインストールを確認します。"</string>
+    <string name="copy_efe7c7260d3a" formatted="false">"次のステップは、アプリにアップデートのインストールを許可し、Android にそれを確認させることです。"</string>
+    <string name="copy_88eab834cb5f" formatted="false">"今すぐインストール"</string>
+    <string name="copy_ff8d2afbf63e" formatted="false">"再度ダウンロードする"</string>
+    <string name="copy_12487befb4ba" formatted="false">"今すぐアップデートしてください"</string>
+    <string name="copy_c25fb86b1e96" formatted="false">"再確認してください"</string>
+    <string name="copy_9d2ca261281a" formatted="false">"後で"</string>
+    <string name="copy_c748fafe62d1" formatted="false">"このバージョンを無視する"</string>
+    <string name="copy_cd6f61ce9cd1" formatted="false">"ベータ版プレリリース"</string>
+    <string name="copy_79cc20b391f4" formatted="false">"インストールパッケージを読み取れません"</string>
+    <string name="copy_570d1e4903e8" formatted="false">"インストールパッケージのアプリケーション識別子が一致しません"</string>
+    <string name="copy_3c2b814022fb" formatted="false">"インストールパッケージのバージョンが一致しないか、更新されたバージョンではありません"</string>
+    <string name="copy_ce3b90b93942" formatted="false">"インストールパッケージのバージョン情報が一致しません"</string>
+    <string name="copy_ed56861d8d3a" formatted="false">"インストールパッケージのシステム要件が要件を満たしていません"</string>
+    <string name="copy_667b95ed5671" formatted="false">"インストール パッケージの署名が一致しないため、インストールは停止されました。"</string>
+    <string name="copy_41141151cd13" formatted="false">"GitHub アップデート ソースにアクセスできないか、バージョン リストが無効です。ネットワークを確認するか、インストール パッケージを手動でダウンロードしてください"</string>
+    <string name="copy_920209a13dfd" formatted="false">"アップデートソースのリダイレクトが多すぎます"</string>
+    <string name="copy_d3a449a587d3" formatted="false">"更新元ジャンプアドレスがありません"</string>
+    <string name="copy_df360eb85093" formatted="false">"アップデートソースが一時的に利用できなくなりました"</string>
+    <string name="copy_76d9229391af" formatted="false">"バージョン情報が大きすぎます"</string>
+    <string name="copy_078db1f09015" formatted="false">"ダウンロードステータスを保存できません"</string>
+    <string name="copy_fd02770f5351" formatted="false">"{0} 優先ソースは一時的に利用できません。 {1} バックアップ ソース リストに更新されたバージョンがありません"</string>
+    <string name="copy_7cb6cfd686b3" formatted="false">"現在、選択したチャンネルの最新バージョンです"</string>
+    <string name="copy_dffe3964762b" formatted="false">"ソースを確認してください: {0}{1}"</string>
+    <string name="copy_54e8ac5e407b" formatted="false">"(バックアップ元)"</string>
+    <string name="copy_8564a33df6c8" formatted="false">"更新サービスに接続できません。ネットワークを確認してもう一度お試しください。"</string>
+    <string name="copy_dbc13694715f" formatted="false">"ダウンロードを開始できません。ストレージ容量とシステム ダウンロード マネージャーを確認して、もう一度お試しください。"</string>
+    <string name="copy_a553da04bca3" formatted="false">"ダウンロードストレージは利用できません"</string>
+    <string name="copy_a67f66ee70a6" formatted="false">"優先ダウンロード ソースが利用できないため、{0} バックアップ ソースに自動的に切り替わりました。"</string>
+    <string name="copy_40649dcb5fd8" formatted="false">"ダウンロードソース: {0}{1}"</string>
+    <string name="copy_75c5e8e7b28b" formatted="false">"ストレージ容量が不十分です。クリーンアップして再試行してください。"</string>
+    <string name="copy_a3842ae78c92" formatted="false">"ダウンロード ストレージが利用できません。確認してもう一度お試しください。"</string>
+    <string name="copy_803b370e022a" formatted="false">"ダウンロード ソースが HTTP {0} を返しました。リリースの添付ファイルを確認するか、後でもう一度お試しください。"</string>
+    <string name="copy_56c9fa3659cf" formatted="false">"ダウンロードに失敗しました (システム エラー {0})。ネットワークを確認してもう一度お試しください。"</string>
+    <string name="copy_412827813b04" formatted="false">"ダウンロードがキャンセルされました"</string>
+    <string name="copy_d7553b25bb19" formatted="false">"ダウンロード記録が失われていますので、再度ダウンロードしてください"</string>
+    <string name="copy_527cb4704619" formatted="false">"ネットワークまたはシステムがダウンロードを再開するまで待ちます"</string>
+    <string name="copy_2caea48dd23e" formatted="false">"ダウンロードの進行状況を読み取れません。もう一度お試しください。"</string>
+    <string name="copy_7c3dd26833a7" formatted="false">"インストールパッケージを保存できません"</string>
+    <string name="copy_c06dc8b0ac66" formatted="false">"インストールパッケージの検証に失敗しました。再度ダウンロードしてください。"</string>
+    <string name="copy_d8c0c291d02a" formatted="false">"まずアップデートをダウンロードしてください"</string>
+    <string name="copy_d75c92e455ad" formatted="false">"インストールパッケージはまだ検証されていません"</string>
+    <string name="copy_11b62a8d2fa9" formatted="false">"To-do {0} がダウンロードされました"</string>
+    <string name="copy_f09745887483" formatted="false">"検証に合格しました。「アップデートのインストール」をクリックします。"</string>
+    <string name="copy_d1bba28b3496" formatted="false">"バージョンマニフェスト形式が無効です"</string>
+    <string name="copy_b4d848a4b97d" formatted="false">"このバージョン情報形式はまだサポートされていません"</string>
+    <string name="copy_d837a70c334d" formatted="false">"更新パッケージはこのアプリケーションに属していません"</string>
+    <string name="copy_824f021b1250" formatted="false">"アップデートのダウンロードアドレスが無効です"</string>
+    <string name="copy_de16901257cb" formatted="false">"アップデートソースのリダイレクトはサポートされていません"</string>
+    <string name="copy_8f3dba09007d" formatted="false">"インストールパッケージのサイズが一致しません。再度ダウンロードしてください。"</string>
+    <string name="copy_7681a9454ba0" formatted="false">"インストール パッケージのダウンロードが不完全です。再度ダウンロードしてください。"</string>
+    <string name="copy_40ec0c946384" formatted="false">"やるべきこと {0}"</string>
+    <string name="copy_49d7df6607ed" formatted="false">"アップデートのダウンロードが進行中です。インストール パッケージは完了後に検証されます。"</string>
+    <string name="copy_243713af43ce" formatted="false">"ロック解除後の表示"</string>
+    <string name="copy_71b4a91e0593" formatted="false">"グループを選択"</string>
+    <string name="copy_c609fcead036" formatted="false">"いつでも何かを思い出す"</string>
+    <string name="copy_6eaa1cd43492" formatted="false">"クリックして次のスケジュールを設定します"</string>
+    <string name="copy_860405500a51" formatted="false">"未処理の {0} アイテム"</string>
+    <string name="copy_2275d61156c9" formatted="false">"{0} アイテムは期限を過ぎています"</string>
+    <string name="copy_8fa6754f9d88" formatted="false">"非表示のコンテンツ · 表示するにはアプリを開いてください"</string>
+    <string name="copy_cf9e4c0d50cc" formatted="false">"ロック解除後にコンテンツを復元する"</string>
+    <string name="copy_517335fae0de" formatted="false">"{0} を設定します"</string>
+    <string name="copy_fb46ad9671a9" formatted="false">"非表示のコンテンツ"</string>
+    <string name="copy_ed0afb120608" formatted="false">"クリックしてアプリケーションを入力し、表示します"</string>
+    <string name="copy_fdd1750a34ec" formatted="false">"ロック解除後にローカルの ToDo を復元する"</string>
+    <string name="copy_0a4ebbfd2d32" formatted="false">"元の ToDo が削除されました"</string>
+    <string name="copy_7ce5bea516d3" formatted="false">"グループを選択してください"</string>
+    <string name="copy_9b904c0e2faf" formatted="false">"再選択"</string>
+    <string name="copy_e32328c24445" formatted="false">"{0} 終了"</string>
+    <string name="copy_a0d4a8b575f5" formatted="false">"まだ締め切りはありません"</string>
+    <string name="copy_2e4c8dca79a6" formatted="false">"期限は設定されていません"</string>
+    <string name="copy_84b058156452" formatted="false">"{0} 日"</string>
+    <string name="copy_a61e557c4827" formatted="false">"推定 {0} · {1} {2}"</string>
+    <string name="copy_26b731ce8606" formatted="false">" ・時：分"</string>
+    <string name="copy_aba054bfc734" formatted="false">"{0} / {1} サブ項目が完了しました {2}"</string>
+    <string name="copy_0c4799438089" formatted="false">" ・完了したToDo"</string>
+    <string name="copy_6dd485aaf1b8" formatted="false">"サブアイテムのみを変更する場合にチェックします。"</string>
+    <string name="copy_286cd6471bcb" formatted="false">"次回 {0}"</string>
+    <string name="copy_4c62bd72a8b9" formatted="false">"この問題は完了しました"</string>
+    <string name="copy_c0b6ee07240e" formatted="false">"{0}month{1}日 · 残りの{2}アイテム"</string>
+    <string name="copy_1f43fd48119f" formatted="false">"{0} アイテムをすべて表示"</string>
+    <string name="copy_22711efe1a49" formatted="false">"次のリマインダー"</string>
+    <string name="copy_1e271426d73e" formatted="false">"終了 {0}"</string>
+    <string name="copy_73201667202e" formatted="false">"リマインダー設定"</string>
+    <string name="copy_1fdb858996f4" formatted="false">"{0} アイテムは再スケジュール保留中です"</string>
+    <string name="copy_fd094431c8ca" formatted="false">"時間を調整する"</string>
+    <string name="copy_778083df2cbd" formatted="false">"期限ごとの統計情報・週間カレンダーを開く"</string>
+    <string name="copy_30c3a962a150" formatted="false">"今日の {0} 個のアイテム"</string>
+    <string name="copy_11ba42139af9" formatted="false">"今日のスケジュール · {0} アイテム"</string>
+    <string name="copy_20b62f66a117" formatted="false">"今日の新しい ToDo を作成する"</string>
+    <string name="copy_af79670ae4e2" formatted="false">"新しいグループ To Do を作成する"</string>
+    <string name="copy_c0c83f419cde" formatted="false">"過去 7 日間に {0} 個のアイテムを完了しました"</string>
+    <string name="copy_684134665ec0" formatted="false">"最近完成した"</string>
+    <string name="copy_e369852ced8e" formatted="false">"完了履歴を表示する"</string>
+    <string name="copy_5343f747e30e" formatted="false">"完了・キャンセル済み"</string>
+    <string name="copy_50ef2f4cf6a4" formatted="false">"新しい"</string>
+    <string name="copy_5c9cf5e0dd47" formatted="false">"今日"</string>
+    <string name="copy_b4c6c3eb0bce" formatted="false">"今週"</string>
+    <string name="copy_5040a46d88d4" formatted="false">"月間カレンダー"</string>
+    <string name="copy_a14f23af7016" formatted="false">"スケジュール"</string>
+    <string name="copy_1fe9d18bb48b" formatted="false">"レビュー"</string>
+    <string name="copy_dfa428f1046e" formatted="false">"ToDoを再選択してください"</string>
+    <string name="copy_46e2d091abfd" formatted="false">"一つのことを書き留める"</string>
+    <string name="copy_81f8b3c0292e" formatted="false">"{0} / {1} 個のアイテムが完了しました"</string>
+    <string name="copy_d3b3879757f8" formatted="false">"時間が設定されていません"</string>
+    <string name="copy_99b32a4fd49f" formatted="false">"残り {0} 日"</string>
+    <string name="copy_f6b5da8bc039" formatted="false">"残り {0} 時間"</string>
+    <string name="copy_d9cacd8f0afe" formatted="false">"残り {0} 分"</string>
+    <string name="copy_cfa76aeb19cb" formatted="false">"今週の {0} アイテム"</string>
+    <string name="copy_635a1bc60e8c" formatted="false">"{0} / {1} サブアイテムが完了しました"</string>
+    <string name="copy_84e507e3a097" formatted="false">"{0} アイテムを完了しました"</string>
+    <string name="copy_ec5b34f12b4c" formatted="false">"{0} 月 · 今日 {1} アイテム"</string>
+    <string name="copy_312907c41d2c" formatted="false">" リマインダー"</string>
+    <string name="copy_0f0d8276fbee" formatted="false">"まだリマインダーはありません"</string>
+    <string name="copy_c580dc6b6d49" formatted="false">"完了した To Do: {0}"</string>
+    <string name="copy_87effae88f01" formatted="false">"{0} 終日"</string>
+    <string name="copy_a67fad3c1856" formatted="false">"クリックしてアプリを開きます"</string>
+    <string name="copy_2223de9a94a5" formatted="false">"項目が完了していません"</string>
+    <string name="copy_8825f72aead5" formatted="false">"{0} / {1} · {2}% を完了しました"</string>
+    <string name="copy_fd7c76b07c51" formatted="false">"完了した {0} / {1} · 残りの {2} アイテム"</string>
+    <string name="copy_22e6944dc051" formatted="false">"{0} / {1} を完了しました"</string>
+    <string name="copy_80caf9b17cf2" formatted="false">"1、2、3、4、5、6 日"</string>
+    <string name="copy_35442c038db9" formatted="false">"チェックを外します"</string>
+    <string name="copy_c6cdcd00b6a5" formatted="false">"チェックする"</string>
+    <string name="copy_1e14beaf4938" formatted="false">"クイック追加"</string>
+    <string name="copy_5554a1567ad6" formatted="false">"次のタスク"</string>
+    <string name="copy_1015db4ed063" formatted="false">"次回の予定はありません"</string>
+    <string name="copy_808aa34ba174" formatted="false">"今日の残り"</string>
+    <string name="copy_2a125896f3d6" formatted="false">"今日で全て完了しました"</string>
+    <string name="copy_bcee8e977ea5" formatted="false">"期限超過タスク"</string>
+    <string name="copy_235f747f0b33" formatted="false">"期限切れではありません、非常に良いです"</string>
+    <string name="copy_f9b9e94fa346" formatted="false">"グループへの近道"</string>
+    <string name="copy_94a7fcb72b6e" formatted="false">"保留中のグループ化はまだありません"</string>
+    <string name="copy_13dae241b5f8" formatted="false">"今日の進捗"</string>
+    <string name="copy_72f123360542" formatted="false">"本日はフリーアレンジメント"</string>
+    <string name="copy_eb29f04a417e" formatted="false">"固定したタスク"</string>
+    <string name="copy_79b9686f3cf6" formatted="false">"大切なものを選ぶ"</string>
+    <string name="copy_1b35a08131bf" formatted="false">"期限カウントダウン"</string>
+    <string name="copy_0a8d16c04425" formatted="false">"チェックリスト概要"</string>
+    <string name="copy_3b12ff121783" formatted="false">"リスト付きの To Do リストを選択する"</string>
+    <string name="copy_8698cd6eb46c" formatted="false">"繰り返しの予定"</string>
+    <string name="copy_efec0fbe81d9" formatted="false">"定期的な To Do を選択します"</string>
+    <string name="copy_8ecc1c9957a6" formatted="false">"今日の予定"</string>
+    <string name="copy_39c15a0fa623" formatted="false">"今日は何もすることがない"</string>
+    <string name="copy_2255b0e578df" formatted="false">"リマインダーはスケジュールされていません"</string>
+    <string name="copy_990ba4d4fcf5" formatted="false">"期限超過の整理"</string>
+    <string name="copy_481868c4832f" formatted="false">"今週の予定"</string>
+    <string name="copy_024ec485ebe1" formatted="false">"今週のフリーアレンジメント"</string>
+    <string name="copy_14fbca6c032f" formatted="false">"グループへ移動"</string>
+    <string name="copy_0dfdc032906a" formatted="false">"よく使うグループを選択する"</string>
+    <string name="copy_ffbbdf7bb8a1" formatted="false">"月間カレンダー"</string>
+    <string name="copy_4935a2a5ec66" formatted="false">"今日は予定がありません"</string>
+    <string name="copy_3761294f1ae3" formatted="false">"今日のタイムライン"</string>
+    <string name="copy_f565a6046e06" formatted="false">"グループの作業場"</string>
+    <string name="copy_0f896f0d4213" formatted="false">"チェックリスト作業場"</string>
+    <string name="copy_4b892b5f040f" formatted="false">"完了したタスク"</string>
+    <string name="copy_8253c39a48b2" formatted="false">"To Do リストを完了したら、ここで確認してください"</string>
+    <string name="copy_5cdf559d7d79" formatted="false">"To-Do を読み取れません。設定ページをもう一度開いてください。"</string>
+    <string name="copy_c0eadef3383b" formatted="false">"構成解除"</string>
+    <string name="copy_722d55135b74" formatted="false">"コンポーネントの設定"</string>
+    <string name="copy_407a8f72df4e" formatted="false">"各デスクトップ コンポーネントは設定を個別に保存します。"</string>
+    <string name="copy_d4725372cad5" formatted="false">"特定のコンテンツを非表示にする"</string>
+    <string name="copy_a5bd1324b404" formatted="false">"よく使用するグループを最大 3 つ選択します"</string>
+    <string name="copy_1905ea724b6c" formatted="false">"固定グループ化"</string>
+    <string name="copy_0bdf350d7fc6" formatted="false">"統計/デフォルトのグループ化"</string>
+    <string name="copy_140e85a15cfe" formatted="false">"すべてのグループ"</string>
+    <string name="copy_2444aa8b7780" formatted="false">"残高には延滞アイテムが含まれています"</string>
+    <string name="copy_1761842b009c" formatted="false">"新規作成時のリマインダー方法"</string>
+    <string name="copy_8d10b01f6240" formatted="false">"アプリのデフォルトに従う"</string>
+    <string name="copy_9ecd0c10f1cc" formatted="false">"カウントダウンコンテンツ"</string>
+    <string name="copy_5984e8b36e2b" formatted="false">"最近到着し、完成を待っています"</string>
+    <string name="copy_8ade30750209" formatted="false">"To Do アイテムをピン留めする"</string>
+    <string name="copy_d30a299c3bde" formatted="false">"固定された ToDo を選択する"</string>
+    <string name="copy_4ac5d790df7a" formatted="false">"現在、一致する To-Do がありません。まずアプリに追加してください。"</string>
+    <string name="copy_fc8fad4b11b4" formatted="false">"カウントダウンは推定値であり、更新はシステムのバックグラウンド スケジュールの影響を受けます。期限は常に保持され、リマインダーはアプリケーションの設定に従ってトリガーされます。"</string>
+    <string name="copy_3e7e4fdba7c5" formatted="false">"有効な To Do を選択してください"</string>
+    <string name="copy_f42a1238b44a" formatted="false">"保存に失敗しました。もう一度お試しください"</string>
+    <string name="copy_a7ec01a65f09" formatted="false">"保存して適用する"</string>
+    <string name="copy_58b6df105908" formatted="false">" ・完成しました"</string>
+    <string name="copy_bf25a728aa45" formatted="false">"やることリスト"</string>
+    <string name="copy_211d36ccbe1e" formatted="false">"今日の概要"</string>
+    <string name="copy_291350f7bb48" formatted="false">"タスク・クイック追加"</string>
+    <string name="copy_2d959dd14891" formatted="false">"自由に新しいものを作成し、2×1で、入り口が明確で、思いついたときにメモし、デスクトップに入力しないでください。"</string>
+    <string name="copy_990fb9a65cca" formatted="false">"タスク・次のタスク"</string>
+    <string name="copy_56beeb84f103" formatted="false">"次の 2×1 では、タイトルの前に時間が表示され、最新の未完了の To Do のみが表示されます。"</string>
+    <string name="copy_8360751ddd68" formatted="false">"タスク・今日の残り"</string>
+    <string name="copy_c623b4cebec7" formatted="false">"今日のバランスである 2×1 は、今日の未完成の量を強調しており、ミニマリストのデスクトップに適しています。"</string>
+    <string name="copy_3fe2c1e558fc" formatted="false">"タスク・期限超過タスク"</string>
+    <string name="copy_d5e7432d8c3f" formatted="false">"期限を過ぎたアクション (2×1) では、赤色の大きな領域を使用して不安を引き起こすことなく、数字と単語を使用して期限を過ぎた項目を思い出させます。"</string>
+    <string name="copy_7a2f2634e6ca" formatted="false">"タスク・グループへの近道"</string>
+    <string name="copy_9341f0e183b8" formatted="false">"グループ入口、2×1、共用グループ固定、名称、残量表示。"</string>
+    <string name="copy_66161e18ddcc" formatted="false">"タスク・今日の進捗"</string>
+    <string name="copy_ba04e85a45dd" formatted="false">"今日の進捗状況、2×2、完了率、完了数、残量が一目でわかります。"</string>
+    <string name="copy_896415d1c29a" formatted="false">"タスク・固定したタスク"</string>
+    <string name="copy_880cbe2d58a0" formatted="false">"ピン留めされた項目 (2×2) は、重要な To Do 項目を修正し、期限とタイトルを強調表示します。"</string>
+    <string name="copy_918651c1cda3" formatted="false">"タスク・期限カウントダウン"</string>
+    <string name="copy_2228b9330fbd" formatted="false">"締め切りカウントダウン (2×2)。絶対的な締め切り時刻を保持しながら、次の締め切りまでの時間/分を表示します。"</string>
+    <string name="copy_31f14e94a8bc" formatted="false">"タスク・チェックリスト概要"</string>
+    <string name="copy_15731d0fe8b2" formatted="false">"リスト概要 (2×2) は、ToDo リストの概要と進捗状況を表示し、スペースが小さい場合でも操作を排除しません。"</string>
+    <string name="copy_7e3da53bd306" formatted="false">"タスク・繰り返しの予定"</string>
+    <string name="copy_36721c0bb285" formatted="false">"繰り返しスケジュール、2×2、繰り返されるToDoの次の課題のみを見て、今日と次回の発生日を区別します。"</string>
+    <string name="copy_e2c500f64dae" formatted="false">"タスク・今日の予定"</string>
+    <string name="copy_2ddb8bb2c25e" formatted="false">"今日のスケジュール (4×2) は、現時点で最も関連性の高い項目を期限までに配置しており、コンポーネント内でスクロールしません。"</string>
+    <string name="copy_6f316dedc5ce" formatted="false">"タスク・次のリマインダー"</string>
+    <string name="copy_d967c9e437d4" formatted="false">"次のリマインダー 4×2 は、早めのリマインダーが期限として扱われないように、リマインダーのトリガー時間と To Do の期限を区別します。"</string>
+    <string name="copy_0e8e40b10949" formatted="false">"タスク・期限超過の整理"</string>
+    <string name="copy_bfaad12217ab" formatted="false">"期限超過の並べ替え (4×2) では、最も処理する必要がある期限超過タスクとその期限超過期間が表示され、調整時間のエントリが提供されます。"</string>
+    <string name="copy_745cd77df2ec" formatted="false">"タスク・今週の予定"</string>
+    <string name="copy_752e1b51f5d0" formatted="false">"週間スケジュール、4×2。その週の毎日の未完了数量が表示され、今日が明確に強調表示されます。"</string>
+    <string name="copy_0c3ae528ee18" formatted="false">"タスク・グループへ移動"</string>
+    <string name="copy_318ff5691990" formatted="false">"グループスピード、4×2、よく使う3つのグループを配置し、名前、数量、本日の有効期限をレイヤー表示します。"</string>
+    <string name="copy_06be5fcce6d3" formatted="false">"タスク・月間カレンダー"</string>
+    <string name="copy_369d56eed895" formatted="false">"月間カレンダースケジュール、4×4、月間表示、今日のスケジュールが上下に分かれており、日付スタンプや時刻情報もレベルが異なります。"</string>
+    <string name="copy_66f06c72f821" formatted="false">"タスク・今日のタイムライン"</string>
+    <string name="copy_039359a8972b" formatted="false">"今日のタイムラインは 4×4 で、終日項目と時間指定項目に分かれており、時間が独立した列に配置されており、少量の直接入力をサポートしています。"</string>
+    <string name="copy_31f02d462d45" formatted="false">"タスク・グループの作業場"</string>
+    <string name="copy_b6345f929f03" formatted="false">"グループ ワークベンチ、4×4、グループの進捗状況、今後の締め切り、ToDo リストの概要。"</string>
+    <string name="copy_3315b47cd02e" formatted="false">"タスク・チェックリスト作業場"</string>
+    <string name="copy_f767f832c0db" formatted="false">"リスト ワークベンチ、4×4、リストで To Do を固定、サブ項目を直接チェックしても、To Do 全体を完了することを意味しません。"</string>
+    <string name="copy_2b9ac998a8b8" formatted="false">"タスク・完了したタスク"</string>
+    <string name="copy_a850e596f8d5" formatted="false">"完了レビュー、4×4、過去 7 日間の完了ボリューム、日次分布、および今日の完了記録を表示します。"</string>
+    <string name="copy_ce3ba078aa59" formatted="false">"開始時の注意事項"</string>
+    <string name="copy_6146c625a990" formatted="false">"期限時のリマインダー"</string>
+    <string name="copy_0ca3f5ba8663" formatted="false">"開始{0}分前"</string>
+    <string name="copy_0a44c192f0bc" formatted="false">"有効期限が切れる{0}分前"</string>
+    <string name="copy_64d59358e075" formatted="false">"ホーム画面の4タブ式リキッドガラスナビゲーションで、選択中のレンズに屈折効果が残る問題"</string>
+    <string name="copy_2202b3be2410" formatted="false">"リキッドガラスの表現"</string>
+    <string name="copy_20ebd964a666" formatted="false">"英語表示の一部の単語や文で先頭文字が正しく大文字にならない問題"</string>
+    <string name="copy_074e10c73813" formatted="false">"Liquid Glass の表現を調整"</string>
+    <string name="copy_cbbdf615ed86" formatted="false">"サンプルスイッチ"</string>
+    <string name="copy_a5a2b049f3c6" formatted="false">"サンプル進捗"</string>
+    <string name="copy_b72242399e55" formatted="false">"LiquidGlassの質感とコントロールの操作アニメーション"</string>
+    <string name="copy_bdde3ac2a341" formatted="false">"「このアプリについて」ページ"</string>
+    <string name="copy_536eba1de44a" formatted="false">"英語表示の一部テキストの大文字・小文字と長文レイアウトの問題"</string>
+    <string name="copy_ba2842bb5a37" formatted="false">"一部の画面のUIを調整"</string>
+    <string name="copy_5fd27a1aa2f7" formatted="false">"以前の集中設定を新しい範囲と刻みに最も近い値に調整しました。進行中のタイマーは変更されません。"</string>
+    <string name="copy_58ad2b41710d" formatted="false">"現在の計画は{0}ラウンドです。「適用」を押すまで変更されません。"</string>
+    <string name="copy_38f60c0c8fdc" formatted="false">"一部のUIの表示問題を修正"</string>
+    <string name="copy_b57ea410fd96" formatted="false">"LiquidGlassテーマの一部のUI動作とパフォーマンスの問題を解決"</string>
+    <string name="copy_1e4ada925c3f" formatted="false">"LiquidGlassテーマの下部ナビゲーションの追従コントロールが特定の位置でクラッシュを引き起こす不具合を修正"</string>
+    <string name="copy_79c5fffcb18e" formatted="false">"「集中」機能"</string>
+    <string name="copy_ad32092ddf6b" formatted="false">"今日の集中時間：{0}"</string>
+    <string name="copy_6039b1f3996f" formatted="false">"完了したポモドーロ：{0} 回"</string>
+    <string name="copy_0d73ace99c4a" formatted="false">"{0} ラウンド"</string>
+    <string name="copy_24c6aef03f67" formatted="false">"今回の目標 · 任意"</string>
+    <string name="copy_190b65cc145f" formatted="false">"関連するタスクなし"</string>
+    <string name="copy_fc107498ec60" formatted="false">"{0} / {1} ラウンド完了"</string>
+    <string name="copy_a52d704cc3ac" formatted="false">"次のステージ"</string>
+    <string name="copy_eff6e7c48311" formatted="false">"セッション完了"</string>
+    <string name="copy_85b2e0a42ae4" formatted="false">"{0} · {1} 分"</string>
+    <string name="copy_eec6a07009e1" formatted="false">"次の休憩はありません"</string>
+    <string name="copy_2db293717d59" formatted="false">"自動で開始"</string>
+    <string name="copy_ff8e5bfec5d2" formatted="false">"第 {0} ラウンド"</string>
+    <string name="copy_ef74cd8e3a76" formatted="false">"集中設定"</string>
+    <string name="copy_6b40fb2a1a96" formatted="false">"セッション終了"</string>
+    <string name="copy_c423b928ff63" formatted="false">"{0} ラウンドごとに長い休憩"</string>
+    <string name="copy_3688a7a2bd79" formatted="false">"最後のラウンドで終了"</string>
+    <string name="copy_a0c09e12077a" formatted="false">"{0} 分の集中を開始"</string>
+    <string name="copy_447f9d7d10ee" formatted="false">"{0} ラウンド · 休憩込みで約 {1}"</string>
+    <string name="copy_480ec60efd25" formatted="false">"集中 {0} 分 · 短い休憩 {1} 分 · 長い休憩 {2} 分"</string>
+    <string name="copy_895d417f08a0" formatted="false">"このセッションの時間は変更されません。合計ラウンド数は調整できます。"</string>
+    <string name="copy_759233fe1fa3" formatted="false">"ゆっくりと、ひと休み。"</string>
+    <string name="copy_99ada8bde17f" formatted="false">"立ち上がって、ひと息。"</string>
+    <string name="copy_459910616ac9" formatted="false">"休憩が終わると自動で集中に戻ります。"</string>
+    <string name="copy_df739b017fd3" formatted="false">"戻ってもタイマーは動き続けます。"</string>
+    <string name="copy_5764123ffb38" formatted="false">"集中、お疲れさまでした。"</string>
+    <string name="copy_4903f0b653d6" formatted="false">"回のポモドーロ完了"</string>
+    <string name="copy_f420130123ce" formatted="false">"記録を保存しました。休憩と一時停止は集中時間に含まれません。"</string>
+    <string name="copy_fff33732fc97" formatted="false">"休憩"</string>
+    <string name="copy_c3e860113dc3" formatted="false">"ラウンド数"</string>
+    <string name="copy_a47e7eb4dfa5" formatted="false">"全 {0} ラウンド · 集中 {1}"</string>
+    <string name="copy_0998163f6395" formatted="false">"休憩込みで約 {0}"</string>
+    <string name="copy_c8550237ba70" formatted="false">"設定を保存"</string>
+    <string name="copy_e19cceef030c" formatted="false">"タスクに関連付けず集中"</string>
+    <string name="copy_b03af623d4cd" formatted="false">"タスクの関連付けを解除"</string>
+    <string name="copy_231530ddc697" formatted="false">"予定を保存"</string>
+    <string name="copy_e5fd7b780170" formatted="false">"全 {0} 回 · 残り {1} 回"</string>
+    <string name="copy_6f63cc088c7e" formatted="false">"集中設定を閉じる"</string>
+    <string name="copy_1c41b97dea29" formatted="false">"下にドラッグして閉じる"</string>
+    <string name="copy_062448a34286" formatted="false">"集中設定のレイアウト"</string>
+    <string name="copy_1d72728923bb" formatted="false">"ホーム画面での集中セッションの表示"</string>
+    <string name="copy_2af738221d61" formatted="false">"集中設定画面"</string>
+    <string name="copy_233185bc06e5" formatted="false">"集中中のホーム画面に表示するリマインダー"</string>
+    <string name="copy_79cd8b92c344" formatted="false">"4 nm チップ搭載の一部タブレットで LiquidGlass テーマを使用した際のパフォーマンスの問題"</string>
+</resources>

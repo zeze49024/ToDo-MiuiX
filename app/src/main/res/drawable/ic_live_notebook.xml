@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Monochrome notebook with transparent writing and clock cutouts, tinted by System UI. -->
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M5,2H16A3,3 0,0 1,19 5V11.2A7.2,7.2 0,0 0,10.1 21H5A3,3 0,0 1,2 18V5A3,3 0,0 1,5 2Z M5.7,5.8H14.3A0.7,0.7 0,0 1,14.3 7.2H5.7A0.7,0.7 0,0 1,5.7 5.8Z M5.7,10.3H10.3A0.7,0.7 0,0 1,10.3 11.7H5.7A0.7,0.7 0,0 1,5.7 10.3Z M5.7,14.8H7.3A0.7,0.7 0,0 1,7.3 16.2H5.7A0.7,0.7 0,0 1,5.7 14.8Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M17,12A5,5 0,1 1,17 22A5,5 0,1 1,17 12 M17,14.3V17L15.4,18.6" />
+</vector>

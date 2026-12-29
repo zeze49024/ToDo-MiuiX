@@ -1,0 +1,9 @@
+<resources>
+    <string name="miuix_0">背景模糊</string>
+    <string name="miuix_1">平滑圆角</string>
+    <string name="miuix_2">当前设备使用实色背景</string>
+    <string name="miuix_3">重制</string>
+    <string name="miuix_4">基于 MiuiX 重做应用界面及交互体验</string>
+    <string name="miuix_5">HyperOS 4、HyperOS 3 两种界面风格，支持在设置中切换</string>
+    <string name="miuix_6">手机与平板设备上的页面布局及导航体验</string>
+</resources>

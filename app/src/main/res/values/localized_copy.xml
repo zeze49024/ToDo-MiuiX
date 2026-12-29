@@ -1,0 +1,1532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="copy_283f8f5a55df" formatted="false">"勾选清单"</string>
+    <string name="copy_daf4e1096bfa" formatted="false">"折角便签"</string>
+    <string name="copy_26b5766ede1f" formatted="false">"提醒铃"</string>
+    <string name="copy_c8f92ea764c2" formatted="false">"日历勾选"</string>
+    <string name="copy_50d6d0e6338e" formatted="false">"轻盈完成"</string>
+    <string name="copy_3b009a147281" formatted="false">"本机添加"</string>
+    <string name="copy_da8f42f79faf" formatted="false">"局域网接收"</string>
+    <string name="copy_2adce37b548b" formatted="false">"备份恢复"</string>
+    <string name="copy_f122d6a5758c" formatted="false">"来源未知（历史附件）"</string>
+    <string name="copy_3c06068519fa" formatted="false">" · 重复规则"</string>
+    <string name="copy_c2a4f150f308" formatted="false">"已有关联包含同标识但内容不同的附件，请选择其他待办或导出文件"</string>
+    <string name="copy_6d0e1afa9e18" formatted="false">"请选择仍存在的待办"</string>
+    <string name="copy_1c48a43b4add" formatted="false">"附件缺失或损坏，无法恢复"</string>
+    <string name="copy_4ae9b2d603b8" formatted="false">"附件清理失败，将稍后重试"</string>
+    <string name="copy_102785cdcc7d" formatted="false">"附件文件已不存在"</string>
+    <string name="copy_c7225dbf105e" formatted="false">"附件"</string>
+    <string name="copy_1a72fdbc6da4" formatted="false">"分享附件"</string>
+    <string name="copy_90c800d436bc" formatted="false">"无法保存附件"</string>
+    <string name="copy_6a586e00a65f" formatted="false">"附件路径无效"</string>
+    <string name="copy_7f6ffd25ee9e" formatted="false">"附件清理需重试"</string>
+    <string name="copy_3ca062d6bac1" formatted="false">"文件超过允许大小"</string>
+    <string name="copy_f90d90601fba" formatted="false">"数据超过当前备份格式的大小限制"</string>
+    <string name="copy_4fe74a485fdf" formatted="false">"附件缺失或损坏：{0}"</string>
+    <string name="copy_8247cabad4ef" formatted="false">"备份包含非法路径"</string>
+    <string name="copy_6de0f1b822ca" formatted="false">"备份条目重复或过多"</string>
+    <string name="copy_966c8caa9287" formatted="false">"备份解压内容超过 500 MB"</string>
+    <string name="copy_6d08619204d7" formatted="false">"不支持此备份格式"</string>
+    <string name="copy_a5a226f944d3" formatted="false">"备份数据校验失败"</string>
+    <string name="copy_2788db1c98b6" formatted="false">"备份版本过新"</string>
+    <string name="copy_31d04e45d531" formatted="false">"附件清单不一致"</string>
+    <string name="copy_0712352da89d" formatted="false">"备份包含多余条目"</string>
+    <string name="copy_37e9f234707b" formatted="false">"附件校验失败：{0}"</string>
+    <string name="copy_f6fca3a16787" formatted="false">"备份任务数量过多"</string>
+    <string name="copy_14c2d26931a4" formatted="false">"任务标识重复"</string>
+    <string name="copy_adb4b672b1cb" formatted="false">"重复实例标识冲突"</string>
+    <string name="copy_703d2bf5564a" formatted="false">"待办索引与内容不一致"</string>
+    <string name="copy_bc62d1b6b936" formatted="false">"工作"</string>
+    <string name="copy_15d208d1b4c9" formatted="false">"生活"</string>
+    <string name="copy_2118cbc10988" formatted="false">"学习"</string>
+    <string name="copy_92c2958ca3b2" formatted="false">"全部日期"</string>
+    <string name="copy_15f26621cdce" formatted="false">"截止时间"</string>
+    <string name="copy_d5f5a7a01073" formatted="false">"今天"</string>
+    <string name="copy_f744e49b97fd" formatted="false">"今天及逾期"</string>
+    <string name="copy_da7ecec544ad" formatted="false">"逾期"</string>
+    <string name="copy_7c525e53e2eb" formatted="false">"未安排"</string>
+    <string name="copy_565d64601d4d" formatted="false">"优先级"</string>
+    <string name="copy_07ec86e0f1d4" formatted="false">"创建时间"</string>
+    <string name="copy_e83654164a44" formatted="false">"名称不能为空"</string>
+    <string name="copy_54b89f901274" formatted="false">"未分类"</string>
+    <string name="copy_cdb297fa6051" formatted="false">"未分类用于收纳没有分组的待办，请使用其他名称"</string>
+    <string name="copy_bbd74b42ac32" formatted="false">"这个名称已经存在"</string>
+    <string name="copy_24ef36ae15c4" formatted="false">"{0} 年工作日安排未确认，请先在设置中导入年度日历"</string>
+    <string name="copy_eeba5c9ff347" formatted="false">"此规则没有有效发生日期，请调整首次日期或结束条件"</string>
+    <string name="copy_b185c074e86e" formatted="false">"指定延后时间需在未来 7 天内"</string>
+    <string name="copy_b9d8853e0ce7" formatted="false">"已到期"</string>
+    <string name="copy_4f22584c1682" formatted="false">"剩余 {0} 天"</string>
+    <string name="copy_355fc0d6e3cd" formatted="false">"剩余 {0} 小时"</string>
+    <string name="copy_12b3f4a16dad" formatted="false">"剩余 {0} 分钟"</string>
+    <string name="copy_94dcac0978b9" formatted="false">"请输入标题（最多 500 字）"</string>
+    <string name="copy_5069df792774" formatted="false">"优先级或催办间隔无效"</string>
+    <string name="copy_bc8a95000f81" formatted="false">"重复间隔应为 1–1000"</string>
+    <string name="copy_52d2880d8268" formatted="false">"年度重复间隔最多 100 年"</string>
+    <string name="copy_195e0300c385" formatted="false">"重复次数无效"</string>
+    <string name="copy_c33194be23b6" formatted="false">"重复星期无效"</string>
+    <string name="copy_93a7613f870e" formatted="false">"月份星期顺序无效"</string>
+    <string name="copy_931467630b2e" formatted="false">"月份星期无效"</string>
+    <string name="copy_49d985a47306" formatted="false">"最多 20 个提醒，提前时间最多一年"</string>
+    <string name="copy_e54a2ce8b71f" formatted="false">"提醒时间无效"</string>
+    <string name="copy_5367db9bbb2f" formatted="false">"请选择日期"</string>
+    <string name="copy_738773d86cb1" formatted="false">"重复结束日期不能早于第一期"</string>
+    <string name="copy_f1b55342a763" formatted="false">"独立提醒最多提前一年"</string>
+    <string name="copy_65de720b8457" formatted="false">"请选择开始日期"</string>
+    <string name="copy_346d142274fb" formatted="false">"截止时间必须晚于开始时间"</string>
+    <string name="copy_b60c578b678e" formatted="false">"重复待办需要日期"</string>
+    <string name="copy_8e2bad7ea6ca" formatted="false">"年度或版本无效"</string>
+    <string name="copy_5253f47cb256" formatted="false">"需提供政府网站来源"</string>
+    <string name="copy_d5e960a40846" formatted="false">"日期与年度不一致"</string>
+    <string name="copy_d426d964a1d0" formatted="false">"同一日期不能同时放假和上班"</string>
+    <string name="copy_b75bf007a1e7" formatted="false">"国办发明电〔2025〕7号"</string>
+    <string name="copy_90d1d9a4a590" formatted="false">"已有一组正在计时，请先返回当前计时"</string>
+    <string name="copy_9d9152e04110" formatted="false">"请先查看并完成上一组的结果"</string>
+    <string name="copy_30e497e039ce" formatted="false">"关联待办已完成或删除，请重新选择"</string>
+    <string name="copy_41d42ade41e8" formatted="false">"专注"</string>
+    <string name="copy_d1befcabb947" formatted="false">"短休息"</string>
+    <string name="copy_d5e1aed34f39" formatted="false">"长休息"</string>
+    <string name="copy_a307261f358d" formatted="false">"自由专注"</string>
+    <string name="copy_60c5316cac48" formatted="false">"本组专注已提前结束"</string>
+    <string name="copy_54d5e204e5a0" formatted="false">"上一版计时已结束"</string>
+    <string name="copy_b37e4de6e3ce" formatted="false">"本组专注已完成"</string>
+    <string name="copy_f2e7f8467db1" formatted="false">"{0}已结束，开始{1}"</string>
+    <string name="copy_0da069aa811a" formatted="false">"当前没有可调整的专注计划"</string>
+    <string name="copy_9f1e90a86098" formatted="false">"总轮数应为 1–99"</string>
+    <string name="copy_ab43b4eee272" formatted="false">"新轮数不大于已完成轮数，需要确认后提前结束"</string>
+    <string name="copy_9a86da03a656" formatted="false">"专注计时"</string>
+    <string name="copy_22910666c60b" formatted="false">"显示专注或休息阶段与剩余时间"</string>
+    <string name="copy_a945f9876c6b" formatted="false">"番茄钟结束提醒"</string>
+    <string name="copy_b6c7847b3675" formatted="false">"专注或休息结束时提醒"</string>
+    <string name="copy_1dca27a69ae1" formatted="false">"专注中"</string>
+    <string name="copy_7e9d957de79b" formatted="false">"短休息中"</string>
+    <string name="copy_d605f6443279" formatted="false">"长休息中"</string>
+    <string name="copy_a4f06b708c62" formatted="false">"{0} · 已暂停"</string>
+    <string name="copy_94e854bb2b65" formatted="false">"{0}\n本阶段结束后查看结果"</string>
+    <string name="copy_568c1e74fb06" formatted="false">"剩余时间"</string>
+    <string name="copy_05122b0c8ce0" formatted="false">"剩余 {0}"</string>
+    <string name="copy_8f168e0bb7ea" formatted="false">"{0}\n剩余 {1}"</string>
+    <string name="copy_8d12fc0d4eb2" formatted="false">"暂停"</string>
+    <string name="copy_7c9691192f1b" formatted="false">"继续"</string>
+    <string name="copy_8696f3b50fd9" formatted="false">"{0}已结束"</string>
+    <string name="copy_523fb6184d48" formatted="false">"{0} 秒"</string>
+    <string name="copy_c65627ead130" formatted="false">"{0} 分钟"</string>
+    <string name="copy_cbdefbb50780" formatted="false">"{0} · 完成 {1} 轮 · {2} 专注"</string>
+    <string name="copy_ab246190e3c4" formatted="false">"{0} · {1}正在计时"</string>
+    <string name="copy_66f401e484b5" formatted="false">"点击查看番茄钟"</string>
+    <string name="copy_3bd1735392fa" formatted="false">"第 {0} / {1} 轮专注"</string>
+    <string name="copy_74af7bda1721" formatted="false">"已完成 {0} / {1} 轮专注"</string>
+    <string name="copy_217cfe7db1e3" formatted="false">"跟随系统"</string>
+    <string name="copy_9937e365aaf3" formatted="false">"简体中文"</string>
+    <string name="copy_1c95ab9b144e" formatted="false">"繁體中文"</string>
+    <string name="copy_77710aedc74e" formatted="false">"日本語"</string>
+    <string name="copy_1625179badc0" formatted="false">"月"</string>
+    <string name="copy_85217f7aff77" formatted="false">"日"</string>
+    <string name="copy_9b56bad3d3c6" formatted="false">"待办提醒"</string>
+    <string name="copy_3ae8b0a8a544" formatted="false">"有待办事项需要处理"</string>
+    <string name="copy_2b4df9eea51c" formatted="false">"正在读取提醒…"</string>
+    <string name="copy_1be1416e08a8" formatted="false">"请解锁查看待办"</string>
+    <string name="copy_b88f02974ea0" formatted="false">"上一项"</string>
+    <string name="copy_5ac26f694d7a" formatted="false">"{0}/{1} 项提醒"</string>
+    <string name="copy_f8baad25a051" formatted="false">"下一项"</string>
+    <string name="copy_c0b3fbff51cc" formatted="false">"完成"</string>
+    <string name="copy_1acbfd6b9c0f" formatted="false">"稍后 {0} 分钟"</string>
+    <string name="copy_118d9c4da3a5" formatted="false">"停止响铃"</string>
+    <string name="copy_38844b135cf7" formatted="false">"更多"</string>
+    <string name="copy_99a129116543" formatted="false">"待办详情"</string>
+    <string name="copy_59cde070b585" formatted="false">"选择延后时间"</string>
+    <string name="copy_7e68aa2516e5" formatted="false">"停止本期后续提醒"</string>
+    <string name="copy_aae244afe6cc" formatted="false">"跳过本期"</string>
+    <string name="copy_b033a8231037" formatted="false">"通知未开启"</string>
+    <string name="copy_2783e2ab39ba" formatted="false">"准确提醒未开启，提醒可能延迟"</string>
+    <string name="copy_28e0395d53b6" formatted="false">"强提醒通知渠道未允许弹出"</string>
+    <string name="copy_87cd564b7bd9" formatted="false">"全屏提醒权限未开启"</string>
+    <string name="copy_e5c7d10cf609" formatted="false">"上层显示权限未开启"</string>
+    <string name="copy_f3a03c4259d0" formatted="false">"闹钟音量为零"</string>
+    <string name="copy_e910f6aa132c" formatted="false">"普通提醒通知渠道已关闭"</string>
+    <string name="copy_ac5b18ecddcd" formatted="false">"未能打开系统设置，请手动进入设置搜索“待办”。"</string>
+    <string name="copy_a35c13292047" formatted="false">"小米 / Redmi / POCO"</string>
+    <string name="copy_be548deba4a0" formatted="false">"荣耀"</string>
+    <string name="copy_5ed54f93d640" formatted="false">"一加"</string>
+    <string name="copy_cde6f1cf9f0d" formatted="false">"其他品牌"</string>
+    <string name="copy_8f330c4b3ded" formatted="false">"自启动与后台运行"</string>
+    <string name="copy_2ee9216bc618" formatted="false">"在设置中搜索“自启动”，允许待办自启动；在应用电池设置中按需选择无限制。"</string>
+    <string name="copy_827c9b6dfd42" formatted="false">"后台弹出与锁屏显示"</string>
+    <string name="copy_443d4e2783e4" formatted="false">"在应用权限或其他权限中检查后台弹出界面、锁屏显示；强提醒还需检查显示在其他应用上层。"</string>
+    <string name="copy_e69968577d33" formatted="false">"最近任务"</string>
+    <string name="copy_62d102f718cd" formatted="false">"如提醒仍受后台清理影响，可在最近任务中锁定待办。"</string>
+    <string name="copy_6120f3900439" formatted="false">"自启动"</string>
+    <string name="copy_a7d591a2d135" formatted="false">"在设置中搜索“自启动”，或进入应用与权限、权限管理，允许待办自启动。"</string>
+    <string name="copy_5eb2f18cda40" formatted="false">"后台耗电管理"</string>
+    <string name="copy_aae00a44b7e7" formatted="false">"在电池设置中查找后台耗电管理 / 后台高耗电，允许待办继续在后台运行。"</string>
+    <string name="copy_d7a747102b76" formatted="false">"通知与后台显示"</string>
+    <string name="copy_c6008548e8bb" formatted="false">"在应用通知设置中检查提醒分类、锁屏与悬浮通知；强提醒检查后台弹出或悬浮窗设置。"</string>
+    <string name="copy_823dd38da929" formatted="false">"应用启动管理"</string>
+    <string name="copy_8528ca249ba6" formatted="false">"在设置中搜索“应用启动管理”，将待办改为手动管理，检查允许自启动、关联启动和后台活动。"</string>
+    <string name="copy_611a29319d5e" formatted="false">"电池与最近任务"</string>
+    <string name="copy_2d1d47994178" formatted="false">"检查后台限制；需要时在多任务界面锁定待办。"</string>
+    <string name="copy_d9a3e7077fa4" formatted="false">"通知与显示"</string>
+    <string name="copy_fc0759554c4b" formatted="false">"检查提醒分类、锁屏与横幅通知；强提醒检查显示在其他应用上层。"</string>
+    <string name="copy_056b8ecbdbdf" formatted="false">"自启动与关联启动"</string>
+    <string name="copy_9dbf1873d95f" formatted="false">"在设置中搜索“自启动”或“应用启动”，在当前系统提供的应用管理选项中允许待办运行。"</string>
+    <string name="copy_ce4fa29cf7ec" formatted="false">"应用电池管理"</string>
+    <string name="copy_e7ae0a239642" formatted="false">"从应用详情查找电池使用或耗电管理，按实际菜单允许后台活动；检查自动优化是否限制提醒。"</string>
+    <string name="copy_bad95d0c146b" formatted="false">"检查提醒分类、锁屏与横幅通知；强提醒检查悬浮窗及后台弹出选项（如系统提供）。"</string>
+    <string name="copy_517484e7f247" formatted="false">"后台运行"</string>
+    <string name="copy_223ebc055cfb" formatted="false">"从应用详情进入电池或后台活动设置，检查是否限制待办运行。"</string>
+    <string name="copy_61c609e185f4" formatted="false">"检查提醒分类、锁屏及弹出通知；强提醒检查特殊显示权限。"</string>
+    <string name="copy_52fdbbaeda4c" formatted="false">"待办"</string>
+    <string name="copy_0c184871f658" formatted="false">"昨天"</string>
+    <string name="copy_b1d841b978fb" formatted="false">"明天"</string>
+    <string name="copy_3af10e41b881" formatted="false">"M月d日"</string>
+    <string name="copy_e4425c70f88c" formatted="false">"yyyy年M月d日"</string>
+    <string name="copy_bc1998527e22" formatted="false">"（全天）"</string>
+    <string name="copy_36ea314015fd" formatted="false">"截止{0}{1} · {2}"</string>
+    <string name="copy_326a19bcba2e" formatted="false">"延后提醒"</string>
+    <string name="copy_036405eba3a5" formatted="false">"普通待办提醒"</string>
+    <string name="copy_8c54ad12120d" formatted="false">"闹钟式提醒"</string>
+    <string name="copy_996bcf91877b" formatted="false">"由应用播放闹钟铃声；权限允许时自动显示全屏提醒"</string>
+    <string name="copy_ca5d9106b90c" formatted="false">"有待办到期"</string>
+    <string name="copy_d9a51b8ccae3" formatted="false">"解锁后查看待办内容"</string>
+    <string name="copy_ba8ec4237ab5" formatted="false">"待办到期"</string>
+    <string name="copy_876d80cccc0c" formatted="false">"延后"</string>
+    <string name="copy_879d8543c3f3" formatted="false">"稍后提醒"</string>
+    <string name="copy_56f252b08c5a" formatted="false">"关闭提醒"</string>
+    <string name="copy_306954a70509" formatted="false">"通知未获准或发送失败"</string>
+    <string name="copy_bd60bff394f6" formatted="false">"强提醒服务未启动，请打开应用检查权限"</string>
+    <string name="copy_f56b5260e13e" formatted="false">"未安排截止时间"</string>
+    <string name="copy_8ae2c2b57311" formatted="false">"{0} · 全天"</string>
+    <string name="copy_c50fa44962c1" formatted="false">" · 还有 {0} 项提醒"</string>
+    <string name="copy_3278eee86af6" formatted="false">"待办 · {0}"</string>
+    <string name="copy_48628cf034f0" formatted="false">"双方已确认配对码，正在继续…"</string>
+    <string name="copy_29c63d1029c3" formatted="false">"本机已确认，等待对方确认配对码…"</string>
+    <string name="copy_2686cf4c0b1b" formatted="false">"请连接同一 Wi-Fi、热点或局域网；访客网络可能禁止设备互访"</string>
+    <string name="copy_48b768778eac" formatted="false">"双方打开此页面后连接，每次接收都需要确认。"</string>
+    <string name="copy_b32f226516c8" formatted="false">"正在连接选中的设备…"</string>
+    <string name="copy_c88e5827c4c6" formatted="false">"这是本机二维码，请扫描另一台设备"</string>
+    <string name="copy_d0c9670cf56b" formatted="false">"设备无法连接，请检查同一局域网、网络隔离及双方页面是否保持打开"</string>
+    <string name="copy_9b33c60b3d43" formatted="false">"对方取消了配对"</string>
+    <string name="copy_6e27d220b1ba" formatted="false">"对方已确认，请你核对配对码后确认。"</string>
+    <string name="copy_134cec519144" formatted="false">"已取消配对"</string>
+    <string name="copy_110925d43d6a" formatted="false">"选择本机要发送的内容。删除记录必须单独勾选。"</string>
+    <string name="copy_09bc25e9a4a9" formatted="false">"设备身份不匹配，请重新配对"</string>
+    <string name="copy_29ae01efc4a8" formatted="false">"请将双方应用升级到 V1.1.0-beta2 或更高版本后重新连接"</string>
+    <string name="copy_082d0f2183d4" formatted="false">"配对二维码已过期，请重新扫描"</string>
+    <string name="copy_7bcfcdd23718" formatted="false">"已配对设备也需要双方确认本次配对码。"</string>
+    <string name="copy_19b445d0e53c" formatted="false">"请核对两台设备显示的六位配对码一致，再各自点击确认。"</string>
+    <string name="copy_fce24ff3e43d" formatted="false">"等待对方选择内容…"</string>
+    <string name="copy_a4219b32756d" formatted="false">"正在发送待办与分组内容…"</string>
+    <string name="copy_5785917abff8" formatted="false">"正在接收对方内容…"</string>
+    <string name="copy_4c84ff45df0a" formatted="false">"正在接收待办与分组内容…"</string>
+    <string name="copy_c48dee8399cc" formatted="false">"正在发送本机内容…"</string>
+    <string name="copy_133ccfc2891a" formatted="false">"正在比对待办与分组…"</string>
+    <string name="copy_2c13aa045aaa" formatted="false">"对方发送了未选择的待办"</string>
+    <string name="copy_72a00be31a90" formatted="false">"比较双方内容，逐项决定冲突处理方式。"</string>
+    <string name="copy_8739d0d0f771" formatted="false">"核对本次同步结果，然后发送给对方确认。"</string>
+    <string name="copy_19bf05c94fdb" formatted="false">"已取消同步"</string>
+    <string name="copy_a28edd4cd069" formatted="false">"等待对方确认同步预览…"</string>
+    <string name="copy_56f35743eedc" formatted="false">"对方取消了同步，待办尚未写入"</string>
+    <string name="copy_e260ebab388a" formatted="false">"等待发起方处理冲突…"</string>
+    <string name="copy_a2e20918cd78" formatted="false">"同步计划校验失败，未写入数据"</string>
+    <string name="copy_1ef46c20faf9" formatted="false">"请核对发起方处理后的结果。确认后才传输附件并写入待办。"</string>
+    <string name="copy_e14df74d116a" formatted="false">"已取消同步，待办尚未写入"</string>
+    <string name="copy_1c36a5d66787" formatted="false">"双方有数据变化，请重新同步"</string>
+    <string name="copy_898c320c3f44" formatted="false">"正在检查本机附件…"</string>
+    <string name="copy_035312fe1824" formatted="false">"正在校验并保存附件…"</string>
+    <string name="copy_c1e85018ace2" formatted="false">"附件保存失败"</string>
+    <string name="copy_3930c2bb559e" formatted="false">"等待对方保存并确认…"</string>
+    <string name="copy_77a9e66de713" formatted="false">"正在保存本机待办与分组…"</string>
+    <string name="copy_207cf3e6eca3" formatted="false">"等待发起方提交同步…"</string>
+    <string name="copy_537a87a42a84" formatted="false">"本机已保存，等待对方确认…"</string>
+    <string name="copy_35cb9dc5c7e1" formatted="false">"双方已保存，正在核对同步结果…"</string>
+    <string name="copy_947e8cc1c442" formatted="false">"同步完成。已过去的提醒不会补发，未来提醒按本机权限安排。"</string>
+    <string name="copy_2cd0f3be8738" formatted="false">"取消"</string>
+    <string name="copy_d3fcfe869cdb" formatted="false">"同步中断。最后阶段："</string>
+    <string name="copy_d8252ad9f989" formatted="false">"连接未正常结束，请核对双方数据。"</string>
+    <string name="copy_b2a01d157dbe" formatted="false">"无需发送新附件"</string>
+    <string name="copy_2cbb375ba543" formatted="false">"正在发送附件…"</string>
+    <string name="copy_8a30203a41d1" formatted="false">"对方请求了未选择的附件"</string>
+    <string name="copy_4d313c0487ea" formatted="false">"本机附件缺失或损坏，请修复后重试"</string>
+    <string name="copy_d2bb78d0eb84" formatted="false">"无需接收新附件"</string>
+    <string name="copy_a7499dcc602b" formatted="false">"正在接收并校验附件…"</string>
+    <string name="copy_df9fa037ea7d" formatted="false">"应用已离开前台，本次同步已停止。"</string>
+    <string name="copy_28c6d9ec9cdc" formatted="false">"已取消本次同步。"</string>
+    <string name="copy_c65a2f749015" formatted="false">"可能已在一端写入，请重新连接并核对双方数据。"</string>
+    <string name="copy_c58610600f3a" formatted="false">"尚未开始写入待办与分组。"</string>
+    <string name="copy_67eac0480306" formatted="false">"连接超时，请确认对方仍打开同步页面"</string>
+    <string name="copy_2c1efe1e885b" formatted="false">"加密连接校验失败，请检查双方设备时间并重新配对"</string>
+    <string name="copy_f733f213431d" formatted="false">"局域网访问被系统拒绝，请检查网络权限"</string>
+    <string name="copy_351b02996776" formatted="false">"同步连接中断或数据校验失败"</string>
+    <string name="copy_4c063869d75c" formatted="false">"。连接可能在一端写入后中断，请重新连接核对结果；不要重复手动导入。"</string>
+    <string name="copy_9fcaa19caad6" formatted="false">"。确认之前不会写入待办数据。"</string>
+    <string name="copy_7491318b83e3" formatted="false">"请将双方应用升级到 V1.1.0-beta2 或更高版本后重新扫码"</string>
+    <string name="copy_72899886740a" formatted="false">"二维码必须指向局域网设备"</string>
+    <string name="copy_bdbe0807a348" formatted="false">"不是本应用的配对二维码"</string>
+    <string name="copy_c41a18d015c8" formatted="false">"同步协议步骤不一致"</string>
+    <string name="copy_3f29b4201af8" formatted="false">"本次内容过多，请分批同步"</string>
+    <string name="copy_f4612962cbcf" formatted="false">"同步数据长度无效"</string>
+    <string name="copy_2b510aeebd18" formatted="false">"附件传输中断，未收到完整文件"</string>
+    <string name="copy_30153015e80d" formatted="false">"附件校验失败，尚未写入待办"</string>
+    <string name="copy_c9bb4f676c54" formatted="false">"发送数据超时，请检查对方连接"</string>
+    <string name="copy_053461ce86d2" formatted="false">"成功"</string>
+    <string name="copy_28384d7afd2e" formatted="false">"失败"</string>
+    <string name="copy_f9d19345a067" formatted="false">"中断"</string>
+    <string name="copy_b2a9bea70745" formatted="false">"进程在同步结束前退出，最终结果尚未确认，请核对双方数据。"</string>
+    <string name="copy_f28461bb49c8" formatted="false">"已完成"</string>
+    <string name="copy_fb7e71452c04" formatted="false">"结果未知"</string>
+    <string name="copy_231fe2204265" formatted="false">"未执行"</string>
+    <string name="copy_2f9daa828907" formatted="false">"删除"</string>
+    <string name="copy_0006d696d8e1" formatted="false">"新增"</string>
+    <string name="copy_37090f456516" formatted="false">"修改"</string>
+    <string name="copy_693ffaf442d8" formatted="false">"上次同步未正常结束。已确认的写入会标为已完成，其余请核对双方数据。"</string>
+    <string name="copy_8923b3572895" formatted="false">"已删除 · {0}"</string>
+    <string name="copy_b90adabf1da5" formatted="false">"已删除的{0} · {1}"</string>
+    <string name="copy_399ee6934772" formatted="false">"分组"</string>
+    <string name="copy_2456d25d0190" formatted="false">"{0} 年工作日日历"</string>
+    <string name="copy_53dcb88604db" formatted="false">"同步身份无效"</string>
+    <string name="copy_f0ff899e7cc1" formatted="false">"同步分组必须使用关联身份"</string>
+    <string name="copy_0a192383fdae" formatted="false">"附件描述无效"</string>
+    <string name="copy_6668f82774a2" formatted="false">"请先处理全部冲突"</string>
+    <string name="copy_5fe7c11e7085" formatted="false">"年度日历只能保留一个版本"</string>
+    <string name="copy_da63dd2e83e3" formatted="false">"（副本 {0}）"</string>
+    <string name="copy_858722fb4e85" formatted="false">"不支持的副本"</string>
+    <string name="copy_ce814ccb4537" formatted="false">"预览期间本机数据发生变化，请重新同步"</string>
+    <string name="copy_01438a07fcc5" formatted="false">"分组名称冲突，请重新选择处理方式"</string>
+    <string name="copy_4c8900527d9f" formatted="false">"分类关联缺失"</string>
+    <string name="copy_d78171a4c0d4" formatted="false">"标签关联缺失"</string>
+    <string name="copy_d2a5f0da30ab" formatted="false">"缺少重复规则所需的工作日日历"</string>
+    <string name="copy_5905f6d4a94e" formatted="false">"待办规则缺失"</string>
+    <string name="copy_4d0d348e9dc9" formatted="false">"附件未完成传输"</string>
+    <string name="copy_e23237c9557a" formatted="false">"繁体中文、英语、日语语言选项"</string>
+    <string name="copy_37a693925054" formatted="false">"修复"</string>
+    <string name="copy_26139254df02" formatted="false">"“液态玻璃”主题下主页底部操作栏（四联功能栏）跟手控件边缘的折射效果消失的问题"</string>
+    <string name="copy_b1e8ff839326" formatted="false">"“待办专注统计”功能"</string>
+    <string name="copy_1ef7e9ff591d" formatted="false">"“专注结束后快捷完成待办”功能"</string>
+    <string name="copy_bbf63fe0987b" formatted="false">"“局域网同步历史”功能"</string>
+    <string name="copy_e1d83f877f7f" formatted="false">"优化"</string>
+    <string name="copy_68f138e4b925" formatted="false">"“关于”页面换新"</string>
+    <string name="copy_3702149ffd9f" formatted="false">"新增液态玻璃与磨砂玻璃材质主题，Android 13 及以上可在设置中切换；材质预览采用真实组件和柔和流动背景。"</string>
+    <string name="copy_fe1ffe9a4147" formatted="false">"新增专注番茄钟，支持自定义时长、关联待办、专注标题、重复轮数、全屏计时、自动阶段切换及专注记录。"</string>
+    <string name="copy_087c6501c2fd" formatted="false">"新增待办完成热力图，支持查看最近 12 个月的完成情况及每日完成事项。"</string>
+    <string name="copy_4e9326253261" formatted="false">"新增附件中心，统一管理文件来源、关联待办、分享导出和保留 7 天的附件回收站。"</string>
+    <string name="copy_2625127055e9" formatted="false">"优化底栏按压跟手效果、专注页面与更多菜单的布局和交互体验。"</string>
+    <string name="copy_b8c7beb3ece8" formatted="false">"调整专注 Live Updates 紧凑信息，专注时显示“专注中”，休息时显示对应状态；展开通知保留剩余倒计时。"</string>
+    <string name="copy_942bbd5bd2f9" formatted="false">"Android 13 以下隐藏“材质主题”入口，并固定使用磨砂玻璃主题，继续采用实色兼容外观。"</string>
+    <string name="copy_52d25a9e30ba" formatted="false">"关于"</string>
+    <string name="copy_a26425ec0b8e" formatted="false">"当前应用图标"</string>
+    <string name="copy_a4556dce71af" formatted="false">"让每一天，更有条理。"</string>
+    <string name="copy_1acda6ce5433" formatted="false">"预发布"</string>
+    <string name="copy_93a48223a516" formatted="false">"正式版"</string>
+    <string name="copy_7f68ebad19ba" formatted="false">"检查更新"</string>
+    <string name="copy_de6811e73d40" formatted="false">"更新日志"</string>
+    <string name="copy_a55f5981d5c1" formatted="false">"V2.0.0 · 正式版"</string>
+    <string name="copy_cb2bec93a8f8" formatted="false">"更新设置"</string>
+    <string name="copy_68cd8c0b232a" formatted="false">"致谢与开源许可"</string>
+    <string name="copy_f9751e177fcf" formatted="false">"特别感谢"</string>
+    <string name="copy_75d82736a9cc" formatted="false">"用户 Rihang737"</string>
+    <string name="copy_11f5f02e9017" formatted="false">"开源项目"</string>
+    <string name="copy_a99474f206d1" formatted="false">"开源组件与许可"</string>
+    <string name="copy_d758b4d9f1c8" formatted="false">"重新观看功能引导"</string>
+    <string name="copy_7ff74ec6e8da" formatted="false">"待办 · 用清晰的待办与提醒，安排每一天"</string>
+    <string name="copy_187b02ba7a20" formatted="false">"数据保存在本机"</string>
+    <string name="copy_3fd47edce45b" formatted="false">"关闭"</string>
+    <string name="copy_df647b73b990" formatted="false">"已展开"</string>
+    <string name="copy_ee60469308d3" formatted="false">"已折叠"</string>
+    <string name="copy_b6050ccef309" formatted="false">"返回上一页"</string>
+    <string name="copy_4b29ce8e4093" formatted="false">"取消编辑"</string>
+    <string name="copy_5d5736a4015e" formatted="false">"全部附件"</string>
+    <string name="copy_4d690d9bb398" formatted="false">"所有类型"</string>
+    <string name="copy_b35798841847" formatted="false">"附件已导出"</string>
+    <string name="copy_2c87b282d9f2" formatted="false">"附件读取失败"</string>
+    <string name="copy_fa48e8938940" formatted="false">"使用中"</string>
+    <string name="copy_74d87a481b5d" formatted="false">"待办回收站"</string>
+    <string name="copy_b2e145d39a89" formatted="false">"附件回收站"</string>
+    <string name="copy_d24c10d37db0" formatted="false">"图片"</string>
+    <string name="copy_c20f7618d330" formatted="false">"视频"</string>
+    <string name="copy_296c632ec857" formatted="false">"音频"</string>
+    <string name="copy_09e5fa69b799" formatted="false">"文档与其他"</string>
+    <string name="copy_2f38d5e75875" formatted="false">"附件详情"</string>
+    <string name="copy_95d30bca3924" formatted="false">"已选 {0} 项"</string>
+    <string name="copy_6cc77ae8b906" formatted="false">"附件中心"</string>
+    <string name="copy_3a5040b68abf" formatted="false">"全选"</string>
+    <string name="copy_461e085d5ca2" formatted="false">"多选"</string>
+    <string name="copy_9f9e191e6581" formatted="false">"该附件已被清理或关联已变化。"</string>
+    <string name="copy_8b33fb525348" formatted="false">"返回附件中心"</string>
+    <string name="copy_6a06f79a96b8" formatted="false">"文件与空间"</string>
+    <string name="copy_c1ecd83cab1a" formatted="false">"实际占用"</string>
+    <string name="copy_dfb5fb063d55" formatted="false">"同一文件合并展示，空间按实际文件去重统计。"</string>
+    <string name="copy_cdd029f1546b" formatted="false">"搜索文件、待办或来源"</string>
+    <string name="copy_9a8457b3dc84" formatted="false">"文件类型"</string>
+    <string name="copy_7ec8487372dd" formatted="false">"{0} 个文件"</string>
+    <string name="copy_a0ee79519814" formatted="false">"解除的关联保留 7 天。到期即不可恢复，系统允许后台运行时清理；仍被其他待办引用的文件保留。"</string>
+    <string name="copy_02bf66a1e360" formatted="false">"清空附件回收站"</string>
+    <string name="copy_b8784c8dd563" formatted="false">"重试"</string>
+    <string name="copy_099b0fedd0eb" formatted="false">"暂无附件"</string>
+    <string name="copy_28f1c917655d" formatted="false">"没有匹配的附件"</string>
+    <string name="copy_e9b201c28bf4" formatted="false">"在待办中添加图片或文件后，可在这里统一管理。"</string>
+    <string name="copy_e0534b8a4e46" formatted="false">"恢复"</string>
+    <string name="copy_4e01a4d26a03" formatted="false">"永久删除"</string>
+    <string name="copy_ca8bc647daf3" formatted="false">"已移除 {0} 处附件关联，可在附件回收站恢复"</string>
+    <string name="copy_89df091d4f82" formatted="false">"永久删除 {0} 个文件的回收记录？"</string>
+    <string name="copy_1df81484f561" formatted="false">"确认永久删除"</string>
+    <string name="copy_080043406998" formatted="false">"此操作不可恢复。仍被待办或重复规则引用的文件保留。"</string>
+    <string name="copy_6ceea3a04cd5" formatted="false">"已永久删除 {0} 条附件回收记录"</string>
+    <string name="copy_2e87081fa2f0" formatted="false">"已恢复 {0} 处附件关联；无法恢复的记录仍保留，可选择其他待办或导出"</string>
+    <string name="copy_a3a3524b8a17" formatted="false">"原待办已不存在，请选择其他待办或导出文件"</string>
+    <string name="copy_5671014c49df" formatted="false">"无法预览这张图片，可导出后使用其他应用查看。"</string>
+    <string name="copy_1eb05d311508" formatted="false">"关闭预览"</string>
+    <string name="copy_568b673f1157" formatted="false">"多选附件"</string>
+    <string name="copy_18d88ff265d2" formatted="false">"文件缺失，可移除关联"</string>
+    <string name="copy_4ce6e5627da1" formatted="false">"{0} 条回收记录 · 最早 {1} 清理"</string>
+    <string name="copy_720412db94e7" formatted="false">"{0} 处关联"</string>
+    <string name="copy_7b1e6e43e319" formatted="false">" · 含待办回收站"</string>
+    <string name="copy_a737fd72b016" formatted="false">"已选中"</string>
+    <string name="copy_0e0c21de6988" formatted="false">"未选中"</string>
+    <string name="copy_800e19b42961" formatted="false">"文件信息"</string>
+    <string name="copy_84a87cde9320" formatted="false">"获取方式"</string>
+    <string name="copy_ec33a2bfde0a" formatted="false">"文件已缺失"</string>
+    <string name="copy_dcf709c5cb33" formatted="false">"预览／打开"</string>
+    <string name="copy_2f76d2c42024" formatted="false">"导出到设备"</string>
+    <string name="copy_132cfea0ff8a" formatted="false">"当前关联 · {0} 处"</string>
+    <string name="copy_58956d29f098" formatted="false">"当前没有可定位的待办期次；可在删除关联时单独管理此规则的附件。"</string>
+    <string name="copy_8d7e6f6d4c11" formatted="false">"已移除的关联"</string>
+    <string name="copy_4be67edb92f8" formatted="false">"删除于 {0} · {1} 到期"</string>
+    <string name="copy_712d68c2afcf" formatted="false">"另有 {0} 处关联，恢复时一并处理。"</string>
+    <string name="copy_5d35eb4c35a8" formatted="false">"恢复附件关联"</string>
+    <string name="copy_5c8e8291b376" formatted="false">"永久删除回收记录"</string>
+    <string name="copy_eb0b3329ebf0" formatted="false">"删除附件关联"</string>
+    <string name="copy_16f334f19f3a" formatted="false">"选择受影响的待办或重复规则。删除后可在附件回收站恢复，保留 7 天。未勾选的关联不变。"</string>
+    <string name="copy_f4d4bae588c4" formatted="false">"取消全选"</string>
+    <string name="copy_316526557574" formatted="false">"选择全部关联（含待办回收站）"</string>
+    <string name="copy_40313f17db2a" formatted="false">"移除 {0} 处关联"</string>
+    <string name="copy_149081054dc2" formatted="false">"默认恢复原关联，保留待办原状态。原待办已永久删除时，可选择其他待办；也可返回详情导出文件。"</string>
+    <string name="copy_0d7ee0ee3182" formatted="false">"改为恢复原关联"</string>
+    <string name="copy_9eae0434418b" formatted="false">"选择其他待办"</string>
+    <string name="copy_3ee3017b28bc" formatted="false">"搜索目标待办"</string>
+    <string name="copy_32279927bbc3" formatted="false">"本次 {0} 个文件；缺失或超过保留期的文件不能恢复。"</string>
+    <string name="copy_51e44d56ec90" formatted="false">"确认恢复"</string>
+    <string name="copy_21cc62dcf662" formatted="false">"M月d日 HH:mm"</string>
+    <string name="copy_81c233a996df" formatted="false">"重复规则"</string>
+    <string name="copy_97139f9a0d64" formatted="false">"后续重复规则"</string>
+    <string name="copy_4fbb4458eb2a" formatted="false">"退出多选"</string>
+    <string name="copy_724dc0cc1f9a" formatted="false">"长按多选 · 点击切换选择"</string>
+    <string name="copy_a2a0d29b1b2b" formatted="false">"正在加载完整筛选结果…"</string>
+    <string name="copy_c92179b74af6" formatted="false">"取消置顶"</string>
+    <string name="copy_173f88d28ebf" formatted="false">"置顶"</string>
+    <string name="copy_94efe277bf8a" formatted="false">"标记完成"</string>
+    <string name="copy_96f8e7620317" formatted="false">"确认批量删除"</string>
+    <string name="copy_089708aaace2" formatted="false">"删除 {0} 项待办？"</string>
+    <string name="copy_82eb2d3ba27c" formatted="false">"以及另外 {0} 项"</string>
+    <string name="copy_2bf09f2a0d13" formatted="false">"删除后移入回收站并保留 7 天；仅处理选中的期次，后续重复继续保留。"</string>
+    <string name="copy_a3ea3c17b401" formatted="false">"确认删除"</string>
+    <string name="copy_4fd4f40094d4" formatted="false">"正在删除…"</string>
+    <string name="copy_a6926595ce6b" formatted="false">"取消删除"</string>
+    <string name="copy_df234fcf7ea6" formatted="false">" · {0} 项安排"</string>
+    <string name="copy_4fc53f5be9c8" formatted="false">"这一天还没有安排"</string>
+    <string name="copy_8c15c13d8f08" formatted="false">"留一点时间给自己，也可以安排新的待办"</string>
+    <string name="copy_e5a3b673ed3a" formatted="false">"为这天添加待办"</string>
+    <string name="copy_2ff932bc6373" formatted="false">"全天事项"</string>
+    <string name="copy_033f07147757" formatted="false">"定时事项"</string>
+    <string name="copy_d1ca633d7826" formatted="false">"完成 {0}"</string>
+    <string name="copy_ca978ba3b1f7" formatted="false">"重新打开 {0}"</string>
+    <string name="copy_6ebab715a828" formatted="false">"跨日"</string>
+    <string name="copy_558db8d9fad2" formatted="false">"强提醒"</string>
+    <string name="copy_eb0c326b60ae" formatted="false">"已暂停"</string>
+    <string name="copy_13c68d134847" formatted="false">"已逾期"</string>
+    <string name="copy_3ffb92d505ae" formatted="false">"{0}/{1} 子任务"</string>
+    <string name="copy_370fa0acd79f" formatted="false">"重复待办"</string>
+    <string name="copy_0b97c851e4a7" formatted="false">"全天"</string>
+    <string name="copy_d218c99ef8a3" formatted="false">"{0}月{1}日 — {2}月{3}日"</string>
+    <string name="copy_074183017116" formatted="false">"左右滑动查看整周 · 点击事项查看详情"</string>
+    <string name="copy_5c553ec3f6db" formatted="false">"周"</string>
+    <string name="copy_ca0b0bcdbd53" formatted="false">"{0} 年"</string>
+    <string name="copy_2d2b3316b4b0" formatted="false">"上一{0}"</string>
+    <string name="copy_67a63885c72c" formatted="false">"下一{0}"</string>
+    <string name="copy_12bd3e7d2bee" formatted="false">"班"</string>
+    <string name="copy_158000d7736c" formatted="false">"休"</string>
+    <string name="copy_cc0c25cb29e0" formatted="false">"yyyy年M月d日 EEEE"</string>
+    <string name="copy_5d67e3542da1" formatted="false">"，{0} 项待办"</string>
+    <string name="copy_ccbc7c4b44f3" formatted="false">"调休上班"</string>
+    <string name="copy_956e218d61f6" formatted="false">"法定休假"</string>
+    <string name="copy_70d0c1b33626" formatted="false">"日期"</string>
+    <string name="copy_c098e854e60b" formatted="false">"未确认"</string>
+    <string name="copy_709b90ebf308" formatted="false">"周末"</string>
+    <string name="copy_57b9bda5931b" formatted="false">"全天 · {0} 项待办"</string>
+    <string name="copy_c4f4f7d3b344" formatted="false">"+{0} 项"</string>
+    <string name="copy_482c1f602357" formatted="false">"重叠安排"</string>
+    <string name="copy_1066f1fdd6d0" formatted="false">" · {0} 项待办"</string>
+    <string name="copy_60e7cc7a73ce" formatted="false">"{0} 项待办"</string>
+    <string name="copy_b680986b3d88" formatted="false">"{0} 项完成"</string>
+    <string name="copy_2e41743f7531" formatted="false">"活跃 {0} 天"</string>
+    <string name="copy_51a75f4634df" formatted="false">"一"</string>
+    <string name="copy_a4c3313deb18" formatted="false">"三"</string>
+    <string name="copy_c9b87f516a38" formatted="false">"五"</string>
+    <string name="copy_7bb5de20f656" formatted="false">"{0}月"</string>
+    <string name="copy_0d8d24951747" formatted="false">"完成热力图，最近12个月共完成 {0} 项。可使用下方日期按钮选择日期。"</string>
+    <string name="copy_aeda05015daf" formatted="false">"已选择 {0}，完成 {1} 项"</string>
+    <string name="copy_f8b47cee72cd" formatted="false">"颜色从浅到深表示：0项、1项、2至3项、4至7项、8项及以上"</string>
+    <string name="copy_62f99c9a0c50" formatted="false">"少"</string>
+    <string name="copy_1940119f0571" formatted="false">"多"</string>
+    <string name="copy_8b0f9494ec48" formatted="false">"前一天"</string>
+    <string name="copy_af19ac0d4d33" formatted="false">"后一天"</string>
+    <string name="copy_8422c4258492" formatted="false">"下班后去散步"</string>
+    <string name="copy_4e50faa62a4e" formatted="false">"读几页喜欢的书"</string>
+    <string name="copy_12502c5616ef" formatted="false">"每天留一点时间给自己。"</string>
+    <string name="copy_3e4ccd99921d" formatted="false">"演示界面尚未准备好，请重播本步骤。"</string>
+    <string name="copy_698d7282876d" formatted="false">"点击右下角的彩色玻璃按钮，开始新建待办。"</string>
+    <string name="copy_a5c28d4dd63d" formatted="false">"填写标题，简洁地写下要做的事。"</string>
+    <string name="copy_da740494c9a6" formatted="false">"设置截止日期和时间。示例：明天 18:00。"</string>
+    <string name="copy_80a3e829ef86" formatted="false">"展开提醒时间，设置到期前 10 分钟提醒。"</string>
+    <string name="copy_5862b5773ff2" formatted="false">"点击右上角的勾号保存。实际使用时会按需引导开启提醒权限。"</string>
+    <string name="copy_b5dbff3f7252" formatted="false">"保存后，待办会出现在列表中。"</string>
+    <string name="copy_d40d3476155e" formatted="false">"点击卡片即可查看完整内容。"</string>
+    <string name="copy_4beaf4a26aa5" formatted="false">"详情中可以查看标题、分类和优先级。"</string>
+    <string name="copy_be3d53fbd209" formatted="false">"在时间与提醒板块查看截止时间和提醒点。"</string>
+    <string name="copy_7fac6fc1c0c6" formatted="false">"查看后点击返回，回到原来的列表位置。"</string>
+    <string name="copy_cb4eebe8e9aa" formatted="false">"向右滑到卡片宽度的三分之一，出现“松手完成”后抬手。"</string>
+    <string name="copy_a0edc3952f91" formatted="false">"完成后会出现“已完成”提示，并提供撤销入口。"</string>
+    <string name="copy_cb3d2c60b377" formatted="false">"如果不小心标记完成，及时点击“撤销”。"</string>
+    <string name="copy_c152ddc834df" formatted="false">"待办已恢复，可以继续处理。实际使用时撤销提示只会短暂保留。"</string>
+    <string name="copy_ed36e95686ae" formatted="false">"完成状态保存失败，请再次点击“我明白了”。"</string>
+    <string name="copy_e0398ce835bc" formatted="false">"新建你的待办"</string>
+    <string name="copy_e5b0411f582c" formatted="false">"安排时间与提醒"</string>
+    <string name="copy_df97afe9af08" formatted="false">"查看待办详情"</string>
+    <string name="copy_d09a29e2175f" formatted="false">"右滑即可完成"</string>
+    <string name="copy_50218e5125f5" formatted="false">"撤销与恢复"</string>
+    <string name="copy_857c5cb59926" formatted="false">"演示未完成，请重播本步骤。"</string>
+    <string name="copy_f012174f9e88" formatted="false">"功能引导 · {0} / {1}"</string>
+    <string name="copy_60cb0a3c8b08" formatted="false">"暂时退出引导"</string>
+    <string name="copy_056b3b4ed2c0" formatted="false">"正在准备演示…"</string>
+    <string name="copy_714691efed22" formatted="false">"示例演示，不会修改你的待办或触发提醒"</string>
+    <string name="copy_47c160e1b3d0" formatted="false">"重播本步骤"</string>
+    <string name="copy_6bdb4435095e" formatted="false">"正在保存…"</string>
+    <string name="copy_ea66d23efe6c" formatted="false">"我明白了"</string>
+    <string name="copy_acfc4e74a650" formatted="false">"下一步"</string>
+    <string name="copy_71951628d19c" formatted="false">"请先看完本步演示"</string>
+    <string name="copy_a00f295cfbb0" formatted="false">"日历"</string>
+    <string name="copy_c6cfa48fb251" formatted="false">"请输入有效整数：专注 1–180 分、短休息 1–60 分、长休息 1–120 分、间隔 1–12 轮、总计 1–99 轮"</string>
+    <string name="copy_ce45430cb069" formatted="false">"无法开始，请重试"</string>
+    <string name="copy_e8e80749cf13" formatted="false">"本组已提前结束"</string>
+    <string name="copy_0d5f7c94ee97" formatted="false">"计时已完成"</string>
+    <string name="copy_cf96318bafa7" formatted="false">"{0}已暂停"</string>
+    <string name="copy_eac8b86d36d2" formatted="false">"{0}进行中"</string>
+    <string name="copy_f3b95e600fa7" formatted="false">"你的专注进度已保存"</string>
+    <string name="copy_2907227ddee0" formatted="false">"已完成 {0}{1} 轮 · {2}"</string>
+    <string name="copy_91554852cd23" formatted="false">"返回计时"</string>
+    <string name="copy_d06bc6efdd8c" formatted="false">"查看结果"</string>
+    <string name="copy_5ff681188c65" formatted="false">"离开全屏后继续计时，阶段结束会自动衔接。"</string>
+    <string name="copy_627cdafbe31b" formatted="false">"查看结果并点击完成后，即可配置新一组专注。"</string>
+    <string name="copy_7718477cf6e3" formatted="false">"专注节奏"</string>
+    <string name="copy_d9f8ba6b642a" formatted="false">"一段专注，一次适时的休息"</string>
+    <string name="copy_9c01acb1a4db" formatted="false">"专注时长（分钟）"</string>
+    <string name="copy_07e8258655d9" formatted="false">"短休息（分钟）"</string>
+    <string name="copy_7cbf9db608c6" formatted="false">"长休息（分钟）"</string>
+    <string name="copy_4e06a2807b69" formatted="false">"专注 / 分"</string>
+    <string name="copy_1b2a5fb9c6a7" formatted="false">"短休息 / 分"</string>
+    <string name="copy_cd03eae1f6d0" formatted="false">"长休息 / 分"</string>
+    <string name="copy_9690bd524cf0" formatted="false">"长休息间隔 / 轮"</string>
+    <string name="copy_359eb10d89b6" formatted="false">"本次总轮数"</string>
+    <string name="copy_63091d69cc3b" formatted="false">"本组 {0} 分钟专注 · 阶段自动衔接"</string>
+    <string name="copy_9e39792b590d" formatted="false">"设置时长与轮数，安排本次专注"</string>
+    <string name="copy_6d3085a847a2" formatted="false">"本次安排"</string>
+    <string name="copy_44d14c89dfa2" formatted="false">"给这段时间一个清晰的目标"</string>
+    <string name="copy_a53a718ab120" formatted="false">"专注标题（选填）"</string>
+    <string name="copy_7af0b9a8f42c" formatted="false">"留空使用关联待办标题"</string>
+    <string name="copy_082b8bcc948b" formatted="false">"关联待办（选填）"</string>
+    <string name="copy_1ff382d3f8d4" formatted="false">"不关联也可以独立专注"</string>
+    <string name="copy_a47ec80e50f3" formatted="false">"正在开始…"</string>
+    <string name="copy_70a19605ec9d" formatted="false">"确认并开始专注"</string>
+    <string name="copy_56c5c6a09619" formatted="false">"最后一轮专注后结束 · 计时中可调整轮数"</string>
+    <string name="copy_7584afeca802" formatted="false">"后台提醒未就绪：{0}"</string>
+    <string name="copy_4d3b1ad8c04d" formatted="false">"番茄钟通知类别被关闭"</string>
+    <string name="copy_4bee8b571272" formatted="false">"准确提醒未开启，阶段切换可能延迟"</string>
+    <string name="copy_4c5087e43fd9" formatted="false">"检查提醒权限"</string>
+    <string name="copy_e113c7d13e87" formatted="false">"操作失败，请重试"</string>
+    <string name="copy_b7e691a59567" formatted="false">"本组结果"</string>
+    <string name="copy_cbcc82c19ef8" formatted="false">"休息片刻"</string>
+    <string name="copy_b91579f283ac" formatted="false">"专注空间"</string>
+    <string name="copy_d878efe56016" formatted="false">"返回专注页"</string>
+    <string name="copy_c414434c0ab6" formatted="false">"调整重复轮数"</string>
+    <string name="copy_a861a8c555a7" formatted="false">"关联待办 · {0}"</string>
+    <string name="copy_ca8a6a0de0f1" formatted="false">"上一版计时 · 保留当前阶段"</string>
+    <string name="copy_ff9ec1ec1210" formatted="false">"本轮结束，完成整组专注"</string>
+    <string name="copy_f42a61962cbb" formatted="false">"接下来 · {0} {1} 分钟"</string>
+    <string name="copy_fecf44fadea1" formatted="false">"调整轮数"</string>
+    <string name="copy_b33cc0563cad" formatted="false">"结束本组"</string>
+    <string name="copy_ea240da68564" formatted="false">"本阶段结束后查看结果，再配置新一组。"</string>
+    <string name="copy_f15f689c6b97" formatted="false">"放松一下，准备好后继续"</string>
+    <string name="copy_b727644635cb" formatted="false">"专心当下，其他的稍后再说"</string>
+    <string name="copy_eabe37386f2b" formatted="false">"让注意力休息一下"</string>
+    <string name="copy_9304b63105bd" formatted="false">"已提前结束"</string>
+    <string name="copy_2d545b3943c7" formatted="false">"本阶段已结束"</string>
+    <string name="copy_74e3003f580d" formatted="false">"实际专注时长"</string>
+    <string name="copy_e2b9574e1885" formatted="false">"已完成轮数"</string>
+    <string name="copy_a44c044b707c" formatted="false">"记录已保存，未完成的专注阶段不计入完成轮数。"</string>
+    <string name="copy_c8777ca2b1e8" formatted="false">"专注记录已保存，关联待办的完成状态保持不变。"</string>
+    <string name="copy_3d72ff2ec580" formatted="false">"结束本组专注？"</string>
+    <string name="copy_7b57eb54b5cd" formatted="false">"当前未完成的专注将按实际时长保存为中断；已完成的轮次保留。休息和暂停时间不计入。"</string>
+    <string name="copy_28bed534e816" formatted="false">"确认结束本组"</string>
+    <string name="copy_6a7f18c685f6" formatted="false">"继续当前计时"</string>
+    <string name="copy_de0cd5a7bc8d" formatted="false">"剩余 {0} 分 {1} 秒"</string>
+    <string name="copy_4372b8b632cd" formatted="false">"今日专注"</string>
+    <string name="copy_3db2deb72e77" formatted="false">"完成轮数"</string>
+    <string name="copy_ddcf4a8bcfbb" formatted="false">"只记录投入的时间，不含暂停与休息"</string>
+    <string name="copy_3b4dd0d8e122" formatted="false">"专注记录"</string>
+    <string name="copy_3eb2f2845265" formatted="false">"从第一段专注开始"</string>
+    <string name="copy_cfbe2d0d7c52" formatted="false">"每一次投入，都值得被记录"</string>
+    <string name="copy_51a031040375" formatted="false">"查看更多记录"</string>
+    <string name="copy_5c823925111f" formatted="false">"{0} 小时 {1} 分"</string>
+    <string name="copy_ecc44a4e55b9" formatted="false">"提前结束本组？"</string>
+    <string name="copy_927ec5862893" formatted="false">"已完成 {0} 轮，总轮数将改为 {1} 轮。确认后立即结束本组，当前未完成的专注按实际时长保存为中断。"</string>
+    <string name="copy_4bbaa8686dbf" formatted="false">"确认提前结束"</string>
+    <string name="copy_3160fc9159f0" formatted="false">"返回修改"</string>
+    <string name="copy_0ba087b831d6" formatted="false">"已完成 {0} 轮。调整总轮数不会重置当前阶段和剩余时间。"</string>
+    <string name="copy_848af5c37432" formatted="false">"本次总轮数（1–99）"</string>
+    <string name="copy_9269c986253c" formatted="false">"请输入 1–99 的整数"</string>
+    <string name="copy_63c73c4730f4" formatted="false">"应用"</string>
+    <string name="copy_6f0251e273e1" formatted="false">"关联待办"</string>
+    <string name="copy_2ff27c4cd719" formatted="false">"搜索未完成待办"</string>
+    <string name="copy_faac5559c726" formatted="false">"不关联待办，独立专注"</string>
+    <string name="copy_2c9b44700e40" formatted="false">"没有找到未完成待办。"</string>
+    <string name="copy_af90a08fec8e" formatted="false">"加载更多"</string>
+    <string name="copy_69bc6fd84762" formatted="false">"第 {0} 轮 · "</string>
+    <string name="copy_1d0fd5f9336d" formatted="false">"标签"</string>
+    <string name="copy_515559957fd3" formatted="false">"分类"</string>
+    <string name="copy_24e74914b271" formatted="false">"{0} 个{1}"</string>
+    <string name="copy_823537118321" formatted="false">"编辑 {0}"</string>
+    <string name="copy_c208d87c0687" formatted="false">"删除分组 {0}"</string>
+    <string name="copy_010f9c39b1c1" formatted="false">"为待办添加标签，方便查找。"</string>
+    <string name="copy_0432f176fb07" formatted="false">"建立分类，整理不同场景的安排。"</string>
+    <string name="copy_040692852ad5" formatted="false">"新建标签"</string>
+    <string name="copy_3d49d9fcb6d1" formatted="false">"新建分组"</string>
+    <string name="copy_0c3b4cf7aa25" formatted="false">"操作失败"</string>
+    <string name="copy_4c2d848272bb" formatted="false">"新建{0}"</string>
+    <string name="copy_ada049ccb659" formatted="false">"编辑{0}"</string>
+    <string name="copy_d44e9b3d3b31" formatted="false">"名称"</string>
+    <string name="copy_a3030bf8f16d" formatted="false">"保存"</string>
+    <string name="copy_64c3878b7399" formatted="false">"删除「{0}」？"</string>
+    <string name="copy_2fe195aa8da5" formatted="false">"移除这个标签，已有待办仍然保留。"</string>
+    <string name="copy_f404ea134c8f" formatted="false">"分组中的待办将移至未分类，已有提醒与历史保留。"</string>
+    <string name="copy_da9054ac44be" formatted="false">"应用语言"</string>
+    <string name="copy_1d891b115a71" formatted="false">"切换后立即生效，专注计时和局域网同步不会中断。"</string>
+    <string name="copy_45b4c1eb2456" formatted="false">"不支持的系统语言使用简体中文"</string>
+    <string name="copy_741100b0f2ac" formatted="false">"传输阶段已结束。"</string>
+    <string name="copy_b39374c12be7" formatted="false">"扫描另一台设备的待办配对二维码"</string>
+    <string name="copy_0f2215296960" formatted="false">"未授予相机权限，请开启相机权限后扫码，或选择已配对设备连接。"</string>
+    <string name="copy_ec4895a77c70" formatted="false">"取消本次同步？"</string>
+    <string name="copy_cd34dde11a50" formatted="false">"取消当前连接。若已开始保存，请重新连接并核对双方结果。"</string>
+    <string name="copy_5034ddc8102c" formatted="false">"取消同步"</string>
+    <string name="copy_fd4adea33813" formatted="false">"继续同步"</string>
+    <string name="copy_6ecb847eb4fe" formatted="false">"同步历史"</string>
+    <string name="copy_58d0399c5d1a" formatted="false">"最近 90 天的本机同步结果"</string>
+    <string name="copy_962d327a5ae0" formatted="false">"局域网同步"</string>
+    <string name="copy_de32e20193ad" formatted="false">"知道了"</string>
+    <string name="copy_07e55ef4b291" formatted="false">"局域网访问"</string>
+    <string name="copy_7fbd2b418aaf" formatted="false">"仅在此页面发现并连接你选择的设备，数据不会上传到云端。"</string>
+    <string name="copy_8dc5f2ab0603" formatted="false">"允许局域网访问"</string>
+    <string name="copy_ae5f0898ac61" formatted="false">"打开系统权限设置"</string>
+    <string name="copy_1722b54d9ca8" formatted="false">"同步方式"</string>
+    <string name="copy_3ca7f17512ba" formatted="false">"本次操作"</string>
+    <string name="copy_3bd92a9264c0" formatted="false">"双向同步"</string>
+    <string name="copy_5c4d828d44ee" formatted="false">"仅发送"</string>
+    <string name="copy_b431a37597fc" formatted="false">"扫码连接"</string>
+    <string name="copy_d479643417d6" formatted="false">"扫描对方二维码"</string>
+    <string name="copy_37a8f8e7708a" formatted="false">"让另一台设备扫描此配对二维码"</string>
+    <string name="copy_2b5b736ca4c9" formatted="false">"扫码后双方核对配对码，并各自点击确认。二维码仅在本次打开页面期间有效。"</string>
+    <string name="copy_e44a5ab7d1c2" formatted="false">"同步预览"</string>
+    <string name="copy_e735cb1dad78" formatted="false">"本机变更"</string>
+    <string name="copy_112bf21428f3" formatted="false">"{0} 项；对方变更 {1} 项"</string>
+    <string name="copy_cc60a0e60c69" formatted="false">"勾选删除会将对方对应待办移入回收站；分类删除仅移至未分类。重复规则同步后会继续生成未来期次。"</string>
+    <string name="copy_8a94c4a1cdbd" formatted="false">"本机"</string>
+    <string name="copy_ddfdac569e37" formatted="false">"对方"</string>
+    <string name="copy_6f251056da49" formatted="false">"继续显示（还有 {0} 项）"</string>
+    <string name="copy_3b798708cf42" formatted="false">"本机提醒未就绪：{0}。数据仍可同步。"</string>
+    <string name="copy_e9b3388b4271" formatted="false">"发送预览供对方确认"</string>
+    <string name="copy_75a2b10e3776" formatted="false">"确认接收并同步"</string>
+    <string name="copy_94aa7c80250b" formatted="false">"已传输 {0} KB"</string>
+    <string name="copy_51d17c539aa8" formatted="false">"取消本次同步"</string>
+    <string name="copy_678b02618ee7" formatted="false">"同步完成"</string>
+    <string name="copy_328257927000" formatted="false">"同步未完成"</string>
+    <string name="copy_4816b5feb170" formatted="false">"返回设备列表"</string>
+    <string name="copy_218bc702b98d" formatted="false">"重复与提醒规则"</string>
+    <string name="copy_eb0b4e37fd12" formatted="false">"工作日日历"</string>
+    <string name="copy_bf60d69a96ff" formatted="false">"确认配对码"</string>
+    <string name="copy_e1c88d9cf8e3" formatted="false">"配对码："</string>
+    <string name="copy_c27909700be7" formatted="false">"请核对两台设备上的配对码一致。双方都点击确认后才能继续。"</string>
+    <string name="copy_fdb94f18c2f0" formatted="false">"已确认，等待对方"</string>
+    <string name="copy_3687f953cfe8" formatted="false">"取消连接"</string>
+    <string name="copy_d56a511f498f" formatted="false">"已确认"</string>
+    <string name="copy_e5d2184f2fed" formatted="false">"等待确认"</string>
+    <string name="copy_0ed3af1e1341" formatted="false">"移除已配对设备？"</string>
+    <string name="copy_6db162c3ccea" formatted="false">"将移除与 {0} 的配对。待办和分组不会被删除，再次连接时需要重新确认配对。"</string>
+    <string name="copy_e961c3f3e875" formatted="false">"移除设备"</string>
+    <string name="copy_ed269d5a696c" formatted="false">"已配对设备"</string>
+    <string name="copy_aed4c551c494" formatted="false">"尚无已配对设备。扫码并在双方确认配对码后，会自动记住设备。"</string>
+    <string name="copy_17b2589028e1" formatted="false">"未发现 · 请让对方打开同步页面"</string>
+    <string name="copy_6043b97c2ec8" formatted="false">"可连接"</string>
+    <string name="copy_a5574109f020" formatted="false">"连接"</string>
+    <string name="copy_c55be61cc229" formatted="false">"删除设备 {0}"</string>
+    <string name="copy_53f886c7bfa9" formatted="false">"选择同步内容"</string>
+    <string name="copy_b3879f16b046" formatted="false">"发送给 {0}"</string>
+    <string name="copy_d2d3649ee59c" formatted="false">"选择本机要发送的内容"</string>
+    <string name="copy_2fe7c38d04ca" formatted="false">"选择分组会同时选中组内待办；删除记录需要单独勾选。"</string>
+    <string name="copy_a809b09d9825" formatted="false">"搜索待办、分组或删除记录"</string>
+    <string name="copy_880bc6e9bdd1" formatted="false">"全选内容"</string>
+    <string name="copy_5288519d856d" formatted="false">"清除选择"</string>
+    <string name="copy_5e415ae2bb86" formatted="false">"待办事项"</string>
+    <string name="copy_f2cf9101bb2d" formatted="false">"删除记录"</string>
+    <string name="copy_9b585259057d" formatted="false">"仅同步已勾选的删除操作；对方待办会移入回收站。"</string>
+    <string name="copy_772768f534e3" formatted="false">"{0} 项待办 · 同时选择组内内容"</string>
+    <string name="copy_480da2989ca1" formatted="false">"删除操作 · 需单独确认"</string>
+    <string name="copy_425c38816419" formatted="false">"没有可发送的内容，可保持空选以接收对方的内容。"</string>
+    <string name="copy_44837fd15466" formatted="false">"没有匹配的内容，请调整搜索关键词。"</string>
+    <string name="copy_5e38f9d8d8d8" formatted="false">"确认所选内容"</string>
+    <string name="copy_1a65ac5b8fc1" formatted="false">"处理冲突"</string>
+    <string name="copy_e7bf34973e8b" formatted="false">"{0} 项冲突 · 已处理 {1} 项"</string>
+    <string name="copy_308754957840" formatted="false">"保留本机"</string>
+    <string name="copy_be3f3de24ac5" formatted="false">"采用对方"</string>
+    <string name="copy_9fba03c981e1" formatted="false">"保留两份"</string>
+    <string name="copy_9e09420bc999" formatted="false">"处理方式"</string>
+    <string name="copy_04fbe1f84206" formatted="false">"待选择"</string>
+    <string name="copy_138ce70f22f4" formatted="false">"应用到本次同类冲突"</string>
+    <string name="copy_2b82c95569e5" formatted="false">"继续显示冲突（还有 {0} 项）"</string>
+    <string name="copy_5cb7a5d5a791" formatted="false">"查看同步预览"</string>
+    <string name="copy_167e2e484cae" formatted="false">"{0} · 完整备注"</string>
+    <string name="copy_077a6d37719a" formatted="false">"已删除"</string>
+    <string name="copy_daede9881787" formatted="false">"备注"</string>
+    <string name="copy_b87fe71e1cd2" formatted="false">"阅读完整备注"</string>
+    <string name="copy_c3405f8c7d9d" formatted="false">"标题"</string>
+    <string name="copy_6320b4a8722a" formatted="false">"状态"</string>
+    <string name="copy_4d2eb3e4598a" formatted="false">"分组类型"</string>
+    <string name="copy_8445d1bad03f" formatted="false">"无备注"</string>
+    <string name="copy_e87ec60c449c" formatted="false">"已移除分类"</string>
+    <string name="copy_4e61f10b5997" formatted="false">"已移除标签"</string>
+    <string name="copy_c25b85ec7166" formatted="false">"无标签"</string>
+    <string name="copy_fb37c61898d5" formatted="false">"截止"</string>
+    <string name="copy_8f5e2b1dc48e" formatted="false">"无日期"</string>
+    <string name="copy_d2bb025a2e51" formatted="false">"开始"</string>
+    <string name="copy_b5d72c5c00f2" formatted="false">"时区"</string>
+    <string name="copy_484d55613910" formatted="false">"无"</string>
+    <string name="copy_aa9e366f68d3" formatted="false">"低"</string>
+    <string name="copy_a567bdaa1136" formatted="false">"中"</string>
+    <string name="copy_b1c27820fec2" formatted="false">"高"</string>
+    <string name="copy_8f29b3132ccf" formatted="false">"提醒"</string>
+    <string name="copy_9545ff3ccb46" formatted="false">"普通通知"</string>
+    <string name="copy_98b552661af4" formatted="false">"提醒时间"</string>
+    <string name="copy_9b3232aca0f3" formatted="false">"{0} {1} 分钟"</string>
+    <string name="copy_8cfad3d3aca5" formatted="false">"开始前"</string>
+    <string name="copy_ffbb05f871cb" formatted="false">"截止前"</string>
+    <string name="copy_fc7a98a68bf6" formatted="false">"无提醒"</string>
+    <string name="copy_e297fae4731f" formatted="false">"全天提醒时间"</string>
+    <string name="copy_54b068e1aaa9" formatted="false">"催办间隔"</string>
+    <string name="copy_0b2e7b3846fc" formatted="false">"{0} · 间隔 {1}"</string>
+    <string name="copy_9e2edeb71949" formatted="false">" · 星期 {0}"</string>
+    <string name="copy_9b48f3fde9ae" formatted="false">" · 共 {0} 次"</string>
+    <string name="copy_3ae5435c44b4" formatted="false">" · 截至 {0}"</string>
+    <string name="copy_19dce44e562a" formatted="false">" · 月末"</string>
+    <string name="copy_71fcef1826a7" formatted="false">" · 第 {0} 周／星期 {1}"</string>
+    <string name="copy_188bc79127e8" formatted="false">"清单"</string>
+    <string name="copy_41d52e3839fb" formatted="false">"无清单"</string>
+    <string name="copy_dab990264bb3" formatted="false">"无附件"</string>
+    <string name="copy_4406da63c583" formatted="false">"完成状态"</string>
+    <string name="copy_6707de42c29d" formatted="false">"未完成"</string>
+    <string name="copy_71e95b289aad" formatted="false">"已跳过"</string>
+    <string name="copy_f50276449943" formatted="false">"结束时间"</string>
+    <string name="copy_fb47db5e65ff" formatted="false">"已置顶"</string>
+    <string name="copy_46609b4aa1ff" formatted="false">"未置顶"</string>
+    <string name="copy_4a59bd0d7fd9" formatted="false">"暂停提醒"</string>
+    <string name="copy_53b3c040d3bd" formatted="false">"未暂停"</string>
+    <string name="copy_1d9f701743a9" formatted="false">"未延后"</string>
+    <string name="copy_21576c3eb322" formatted="false">"未来重复"</string>
+    <string name="copy_ca4d973c0b00" formatted="false">"停止"</string>
+    <string name="copy_72db5c129fd3" formatted="false">"生效范围"</string>
+    <string name="copy_d4a60e3f7c78" formatted="false">"日历版本"</string>
+    <string name="copy_69e84c1e259b" formatted="false">"休假日期"</string>
+    <string name="copy_ebdc3594be5c" formatted="false">"不重复"</string>
+    <string name="copy_fd7b67c923cd" formatted="false">"每日"</string>
+    <string name="copy_92845d3b531d" formatted="false">"每周"</string>
+    <string name="copy_68b21af949de" formatted="false">"每月"</string>
+    <string name="copy_3fd8936ffb47" formatted="false">"每年"</string>
+    <string name="copy_fa3094617d23" formatted="false">"法定工作日"</string>
+    <string name="copy_3055a035f0eb" formatted="false">"更新"</string>
+    <string name="copy_01679253dade" formatted="false">"正在同步"</string>
+    <string name="copy_0cceeead9097" formatted="false">"连接与确认"</string>
+    <string name="copy_531e4bdee604" formatted="false">"不限开始"</string>
+    <string name="copy_2dffb30ff752" formatted="false">"不限结束"</string>
+    <string name="copy_5825a3a7afdd" formatted="false">"本次同步已取消"</string>
+    <string name="copy_2d88d503d0ff" formatted="false">"正在发送"</string>
+    <string name="copy_5f8b6cd3635a" formatted="false">"正在接收"</string>
+    <string name="copy_570d60206779" formatted="false">"正在保存"</string>
+    <string name="copy_c412380d930b" formatted="false">"等待对方确认"</string>
+    <string name="copy_322bbee21e17" formatted="false">"正在校验"</string>
+    <string name="copy_555c343c0c7a" formatted="false">"局域网同步传输"</string>
+    <string name="copy_b978abc53572" formatted="false">"双方已完成"</string>
+    <string name="copy_db6343cfca18" formatted="false">"需核对"</string>
+    <string name="copy_d79b1d0e5c61" formatted="false">"已结束"</string>
+    <string name="copy_be648fe46b68" formatted="false">"前台同步"</string>
+    <string name="copy_6497b82f90fa" formatted="false">"取消同步确认"</string>
+    <string name="copy_0a041f457ef7" formatted="false">"取消会结束当前连接。若已开始保存，请重新连接并核对双方数据。"</string>
+    <string name="copy_25af2a9ae8dd" formatted="false">"双方已确认完成"</string>
+    <string name="copy_fc0c09b77b9c" formatted="false">"数据向外流动"</string>
+    <string name="copy_2c18e9ff8177" formatted="false">"数据正在汇入"</string>
+    <string name="copy_06f9657bc10f" formatted="false">"写入本机数据"</string>
+    <string name="copy_36f88f904273" formatted="false">"核对同步状态"</string>
+    <string name="copy_8a3b38322eac" formatted="false">"此传输阶段已结束，正在显示下一步"</string>
+    <string name="copy_eac0c609a506" formatted="false">"本方向附件进度"</string>
+    <string name="copy_30b7a5d7edaa" formatted="false">"当前阶段"</string>
+    <string name="copy_694b71bc8013" formatted="false">"处理中"</string>
+    <string name="copy_19c129d4d31e" formatted="false">"传输操作已结束。"</string>
+    <string name="copy_aa01e2b2f69a" formatted="false">"正在接收内容，数量将在校验后确认。"</string>
+    <string name="copy_8701879b4877" formatted="false">"请保持双方应用在前台打开。本版不提供后台持续同步。"</string>
+    <string name="copy_c8110901222b" formatted="false">"本次实际变更"</string>
+    <string name="copy_52bc75cb7a62" formatted="false">"发送 · 对方应用"</string>
+    <string name="copy_c2f394ed2f0e" formatted="false">"接收 · 本机应用"</string>
+    <string name="copy_ab5879530aef" formatted="false">"附件：已发送 {0} 个（{1}），已接收并校验 {2} 个（{3}）"</string>
+    <string name="copy_1fa6970b768f" formatted="false">"已存在且校验一致的附件不重复传输。"</string>
+    <string name="copy_6062a8af951b" formatted="false">"分组关联调整不重复计入待办更新。"</string>
+    <string name="copy_2c1d5a1a69b4" formatted="false">"本机：{0} · 对方：{1}"</string>
+    <string name="copy_1bd91a7d0c53" formatted="false">"已保存"</string>
+    <string name="copy_28a690c46b2a" formatted="false">"未确认保存"</string>
+    <string name="copy_2ab713bb0da8" formatted="false">"已确认保存"</string>
+    <string name="copy_d939fa27ceb0" formatted="false">"本阶段内容"</string>
+    <string name="copy_c31107a0de41" formatted="false">"待办 {0} · 分组 {1} · 附件 {2}"</string>
+    <string name="copy_40c38bf59992" formatted="false">"待办：新增 {0} · 更新 {1} · 删除 {2}"</string>
+    <string name="copy_1c8ed6194b6c" formatted="false">"分组：新增 {0} · 更新 {1} · 删除 {2}"</string>
+    <string name="copy_f482cb6fc793" formatted="false">"发送至"</string>
+    <string name="copy_9b6a4a82e39d" formatted="false">"来自"</string>
+    <string name="copy_de1d5dd076fb" formatted="false">"与"</string>
+    <string name="copy_b8d2388abbcc" formatted="false">"已选设备"</string>
+    <string name="copy_c9a2c66ad6c5" formatted="false">" 同步"</string>
+    <string name="copy_c96905bc77d7" formatted="false">"应用图标"</string>
+    <string name="copy_02c8d40594ec" formatted="false">"当前使用 {0} · {1}"</string>
+    <string name="copy_0545f5b1d42c" formatted="false">"正在使用"</string>
+    <string name="copy_fadea6378d74" formatted="false">"默认方案"</string>
+    <string name="copy_f4dfe64726ba" formatted="false">"点击切换"</string>
+    <string name="copy_b1c9c1d036e2" formatted="false">"液态玻璃"</string>
+    <string name="copy_0e6375836e2c" formatted="false">"磨砂玻璃"</string>
+    <string name="copy_1c056a57a552" formatted="false">"当前设备使用实色外观"</string>
+    <string name="copy_cb529369bddb" formatted="false">"选择材质主题"</string>
+    <string name="copy_09aee47599d6" formatted="false">"Android 13 以下固定使用实色背景，保留交互动画；两种玻璃主题需要 Android 13 及以上。"</string>
+    <string name="copy_837ca079c19c" formatted="false">"当前设备属于低内存设备，液态玻璃已使用实色降级以保持流畅；所选主题仍会保存。"</string>
+    <string name="copy_da3f532c913e" formatted="false">"两组相同的示例，体验不同的光感。点击或拖动预览只演示效果，点击“使用此材质”才会应用并记住。"</string>
+    <string name="copy_0f046a9f3c48" formatted="false">"清透折射 · 弹性透镜"</string>
+    <string name="copy_a6b1faf06ace" formatted="false">"柔和模糊 · 经典光感"</string>
+    <string name="copy_525d013e08d2" formatted="false">"当前材质"</string>
+    <string name="copy_b075fa094c91" formatted="false">"此系统暂不支持"</string>
+    <string name="copy_d9e7fea3bef0" formatted="false">"使用此材质"</string>
+    <string name="copy_016ba1ac82ff" formatted="false">"示例数据 · 点击或拖动底栏体验"</string>
+    <string name="copy_3a48de5d8357" formatted="false">"专心阅读 30 分钟"</string>
+    <string name="copy_159bca8337d4" formatted="false">"留一点时间，给正在做的事"</string>
+    <string name="copy_ce9b12499c47" formatted="false">"阅读"</string>
+    <string name="copy_71ad0260a247" formatted="false">"预览选中：{0}"</string>
+    <string name="copy_5c55a67935af" formatted="false">"全部"</string>
+    <string name="copy_d6ce4307d1a2" formatted="false">"这是实际待办卡片，预览不会打开真实待办"</string>
+    <string name="copy_204f9529c0e2" formatted="false">"示例已完成 · 再次右滑可重新打开"</string>
+    <string name="copy_b25326bb3c59" formatted="false">"示例已重新打开"</string>
+    <string name="copy_6d0207179dc5" formatted="false">"预览新建按钮"</string>
+    <string name="copy_a94fd310711b" formatted="false">"新建按钮效果预览，不会创建真实待办"</string>
+    <string name="copy_b91e92919150" formatted="false">"打开我的"</string>
+    <string name="copy_7f1d9dd04cd1" formatted="false">"我的"</string>
+    <string name="copy_e319124a36c7" formatted="false">"统计与常用功能"</string>
+    <string name="copy_a000f0396cc3" formatted="false">"待办工具"</string>
+    <string name="copy_96a5252eb680" formatted="false">"筛选与排序"</string>
+    <string name="copy_d3860ff78b74" formatted="false">"返回待办"</string>
+    <string name="copy_6941fb405a30" formatted="false">"完成历史"</string>
+    <string name="copy_0493da6ad41f" formatted="false">"管理与设置"</string>
+    <string name="copy_52531a025dbe" formatted="false">"管理分类与标签"</string>
+    <string name="copy_df3d58c7d84b" formatted="false">"设置"</string>
+    <string name="copy_05592c1d1058" formatted="false">"本地数据概览"</string>
+    <string name="copy_1bad83c67d4f" formatted="false">"累计完成"</string>
+    <string name="copy_8f085ae128f3" formatted="false">"统计覆盖全部待办，不包含回收站；累计完成为当前保留的已完成事项。"</string>
+    <string name="copy_700043e4a5c9" formatted="false">"完成热力图"</string>
+    <string name="copy_699d0941f8b8" formatted="false">"最近 12 个月 · 按实际完成日期统计"</string>
+    <string name="copy_d75254d8f344" formatted="false">"正在加载完成记录…"</string>
+    <string name="copy_1d3db3b58aef" formatted="false">"当天完成 {0} 项"</string>
+    <string name="copy_49f270c694d7" formatted="false">"这一天还没有完成记录。"</string>
+    <string name="copy_5e622d3161aa" formatted="false">"正在加载当天待办…"</string>
+    <string name="copy_db7625a723ea" formatted="false">"查看更多（已显示 {0} 项）"</string>
+    <string name="copy_88c4627019bc" formatted="false">"常用功能"</string>
+    <string name="copy_51eb37aad48a" formatted="false">"备份／恢复"</string>
+    <string name="copy_63121332e047" formatted="false">"保存或恢复完整本地数据"</string>
+    <string name="copy_6beda481d19d" formatted="false">"备份与恢复"</string>
+    <string name="copy_ba35dc23b245" formatted="false">"回收站"</string>
+    <string name="copy_b3d4c868ee63" formatted="false">"恢复删除的事项 · 保留 7 天"</string>
+    <string name="copy_b1c3619b41a7" formatted="false">"提醒能力检查"</string>
+    <string name="copy_04b4316c5048" formatted="false">"检查权限并测试提醒"</string>
+    <string name="copy_6f901d023fa9" formatted="false">"外观、提醒与数据管理"</string>
+    <string name="copy_f876d2f64813" formatted="false">"提醒与备份状态"</string>
+    <string name="copy_e4c43faf5e50" formatted="false">"普通提醒"</string>
+    <string name="copy_ab27f80d046f" formatted="false">"已就绪"</string>
+    <string name="copy_ffcf372a457f" formatted="false">"需检查"</string>
+    <string name="copy_5f6ae689f837" formatted="false">"最近成功备份"</string>
+    <string name="copy_9ef5f33e93c8" formatted="false">"暂无备份记录"</string>
+    <string name="copy_b8160bc62732" formatted="false">"yyyy年M月d日 HH:mm"</string>
+    <string name="copy_d51fb61f526a" formatted="false">"从本版本起记录成功导出的备份；取消或失败不会更新记录。"</string>
+    <string name="copy_724e384c3cdf" formatted="false">"{0} {1} 项"</string>
+    <string name="copy_49ccde43a154" formatted="false">"项"</string>
+    <string name="copy_c800045ff21c" formatted="false">"{0}月{1}日完成 {2} 项"</string>
+    <string name="copy_a2e417f6433e" formatted="false">"{0}月{1}日 · {2} 项"</string>
+    <string name="copy_351cbe0862c6" formatted="false">"回收站为空"</string>
+    <string name="copy_644d03a36904" formatted="false">"从本版本起删除的待办将在这里保留 7 天"</string>
+    <string name="copy_345fcbfd7446" formatted="false">"恢复待办"</string>
+    <string name="copy_58601cf0c9cc" formatted="false">"选择待办"</string>
+    <string name="copy_bd5a99662df5" formatted="false">"原待办已置顶"</string>
+    <string name="copy_ff16a21fbbaa" formatted="false">"选择：{0}"</string>
+    <string name="copy_57333299161d" formatted="false">"删除于 "</string>
+    <string name="copy_7ea98484a6a0" formatted="false">"已删除待办"</string>
+    <string name="copy_aef5ae126f7f" formatted="false">"删除信息"</string>
+    <string name="copy_b0d53c3b5c4c" formatted="false">"删除时间"</string>
+    <string name="copy_febfb3b1ccf1" formatted="false">"自动清理时间"</string>
+    <string name="copy_b97bf3bf8319" formatted="false">"恢复保留原状态、分组和置顶信息；过去的提醒不会补发。"</string>
+    <string name="copy_acc4d9751520" formatted="false">"原安排"</string>
+    <string name="copy_8b6ff498515b" formatted="false">"时间"</string>
+    <string name="copy_3c5b356351cc" formatted="false">"{0} {1} 至 {2} {3}"</string>
+    <string name="copy_f0b19fcb3a58" formatted="false">"点击查看"</string>
+    <string name="copy_7928290ee89e" formatted="false">"永久删除 {0} 项待办？"</string>
+    <string name="copy_184ce909c9b5" formatted="false">"删除后无法从回收站恢复。仅处理本次确认的事项，不影响其他待办和后续重复。"</string>
+    <string name="copy_4b6ded8a7f18" formatted="false">"通知"</string>
+    <string name="copy_8dc1da489126" formatted="false">"允许接收待办提醒"</string>
+    <string name="copy_0216db1fe820" formatted="false">"待办可以保存；需要通知时可点击上方入口在系统设置中开启。"</string>
+    <string name="copy_36e27aa0b206" formatted="false">"准确提醒"</string>
+    <string name="copy_1c9b7d7bc24d" formatted="false">"此系统无需单独申请准确提醒权限"</string>
+    <string name="copy_5f5553d41cd6" formatted="false">"按设置时间触发；未开启时可能延迟"</string>
+    <string name="copy_f9de4023dfd4" formatted="false">"强提醒通知分类"</string>
+    <string name="copy_00350066d1b9" formatted="false">"普通提醒通知分类"</string>
+    <string name="copy_405f3a14e974" formatted="false">"允许该通知分类显示和弹出"</string>
+    <string name="copy_efd863f12f76" formatted="false">"检查该通知分类是否被关闭"</string>
+    <string name="copy_22e826e9b679" formatted="false">"全屏提醒"</string>
+    <string name="copy_3abfac565bf5" formatted="false">"允许系统显示全屏提醒"</string>
+    <string name="copy_25f5124eff60" formatted="false">"由通知与系统显示策略控制，无独立授权开关"</string>
+    <string name="copy_822e976484e3" formatted="false">"显示在其他应用上层"</string>
+    <string name="copy_40a49fd7beaf" formatted="false">"在使用其他应用时请求显示强提醒页面"</string>
+    <string name="copy_b8fdd9b135bc" formatted="false">"闹钟音量"</string>
+    <string name="copy_61dd9376e956" formatted="false">"当前音量 {0}；应用不会自动调高音量"</string>
+    <string name="copy_72b21b0c9bd0" formatted="false">"电池优化"</string>
+    <string name="copy_c22b7fe03c77" formatted="false">"可选：检查后台省电限制，厂商设置仍需单独确认"</string>
+    <string name="copy_3d70ed7a2897" formatted="false">"{0} · 后台设置"</string>
+    <string name="copy_740eb2e6fc9e" formatted="false">"不同机型、系统版本和地区的菜单可能不同，请按关键词搜索。以下入口打开系统页面，由你检查对应设置。"</string>
+    <string name="copy_ae31ac00b0cc" formatted="false">"打开应用详情"</string>
+    <string name="copy_ea891ab8a3e4" formatted="false">"打开电池设置"</string>
+    <string name="copy_e29254a22bf4" formatted="false">"打开系统设置搜索"</string>
+    <string name="copy_b1070658013a" formatted="false">"本机人工确认"</string>
+    <string name="copy_0d09314d7f0b" formatted="false">"我已检查本机后台设置"</string>
+    <string name="copy_a8b0bd9c65f7" formatted="false">"待确认"</string>
+    <string name="copy_a28206c7279d" formatted="false">"已记录人工确认，建议再运行提醒测试。"</string>
+    <string name="copy_5dcd87093d9d" formatted="false">"待人工确认，不代表应用能检测厂商开关。"</string>
+    <string name="copy_82cecb8ea893" formatted="false">"换机恢复备份或系统版本变更后需重新确认。强制停止、关机及厂商省电限制仍会影响提醒。"</string>
+    <string name="copy_354c7c77dd85" formatted="false">"设置强提醒"</string>
+    <string name="copy_2e94f66f2cf7" formatted="false">"设置待办提醒"</string>
+    <string name="copy_219190773115" formatted="false">"按使用场景申请权限。你可以先保存待办，之后再补充设置；应用会标明未就绪的提醒能力。"</string>
+    <string name="copy_a9d6ebf06a86" formatted="false">"继续保存待办"</string>
+    <string name="copy_fd4b9e3b6c68" formatted="false">"继续编辑"</string>
+    <string name="copy_16b38790d59b" formatted="false">"返回编辑"</string>
+    <string name="copy_4c9befbd0f3c" formatted="false">"强提醒未就绪"</string>
+    <string name="copy_13d034779e40" formatted="false">"提醒未就绪"</string>
+    <string name="copy_c8c7053feafa" formatted="false">"搜索标题与备注"</string>
+    <string name="copy_7bf03ba61d4c" formatted="false">"搜索已展开"</string>
+    <string name="copy_da90e7e7120f" formatted="false">"搜索正在展开"</string>
+    <string name="copy_717b57bec909" formatted="false">"搜索正在收回"</string>
+    <string name="copy_074e4aa46df6" formatted="false">"搜索已收起"</string>
+    <string name="copy_ab008ef18dac" formatted="false">"关闭搜索"</string>
+    <string name="copy_786e97a37aca" formatted="false">"搜索待办"</string>
+    <string name="copy_ad45789de631" formatted="false">"备份已导出"</string>
+    <string name="copy_a9573b29dadd" formatted="false">界面风格</string>
+    <string name="copy_86a63f23a076" formatted="false">"外观"</string>
+    <string name="copy_ce47fc9667cd" formatted="false">"已切换为 {0} · {1}"</string>
+    <string name="copy_788db1cfec2a" formatted="false">"主题"</string>
+    <string name="copy_8b91a131263f" formatted="false">"显示模式"</string>
+    <string name="copy_aa0819dfc4d8" formatted="false">"浅色"</string>
+    <string name="copy_a6b75d068032" formatted="false">"深色"</string>
+    <string name="copy_d21ab44086db" formatted="false">"文字与颜色"</string>
+    <string name="copy_f71561b5af0a" formatted="false">"字号"</string>
+    <string name="copy_23e2319252f6" formatted="false">"跟随设备系统设置"</string>
+    <string name="copy_0f132a452ea8" formatted="false">"主题色"</string>
+    <string name="copy_9bc4605998d4" formatted="false">"冰蓝色"</string>
+    <string name="copy_32d346909dba" formatted="false">"提醒默认值"</string>
+    <string name="copy_282b5f5eca7a" formatted="false">"到期提醒上岛"</string>
+    <string name="copy_7abff2a74fc0" formatted="false">"提醒方式"</string>
+    <string name="copy_4ab6588f5746" formatted="false">"默认使用强提醒"</string>
+    <string name="copy_f90b63d8c88f" formatted="false">"强提醒振动"</string>
+    <string name="copy_20714d950588" formatted="false">"时间与延后"</string>
+    <string name="copy_ea47f501fdbb" formatted="false">"上次延后间隔（分钟）"</string>
+    <string name="copy_473400815c0f" formatted="false">"声音"</string>
+    <string name="copy_0271339c0331" formatted="false">"选择闹钟铃声"</string>
+    <string name="copy_65e8e0a61be2" formatted="false">"实时更新权限"</string>
+    <string name="copy_070b3e3715ca" formatted="false">"系统实时更新"</string>
+    <string name="copy_ca571030f6a4" formatted="false">"使用普通通知"</string>
+    <string name="copy_a3121d439e6f" formatted="false">"已获准"</string>
+    <string name="copy_762328d14b7d" formatted="false">"未获准"</string>
+    <string name="copy_29351c1dcf2c" formatted="false">"提醒权限"</string>
+    <string name="copy_ce1c8653e4d8" formatted="false">"勿扰规则"</string>
+    <string name="copy_8eb4191ed24b" formatted="false">"勿扰设置访问"</string>
+    <string name="copy_11260e96eb12" formatted="false">"测试普通提醒"</string>
+    <string name="copy_ef752074e1bf" formatted="false">"普通提醒测试"</string>
+    <string name="copy_b245d4d879a0" formatted="false">"已创建 15 秒后的普通提醒测试，可切换应用或锁屏验证"</string>
+    <string name="copy_ffea721cf189" formatted="false">"已保存普通提醒测试；请先开启通知及普通提醒通知分类，再重新测试"</string>
+    <string name="copy_bcd280bf1d3c" formatted="false">"创建普通提醒测试"</string>
+    <string name="copy_16eed9cf7c52" formatted="false">"通知尚未就绪，请先检查上方通知权限。"</string>
+    <string name="copy_4de382d9c5c8" formatted="false">"调度检查：{0}"</string>
+    <string name="copy_23dfaf74a96d" formatted="false">"测试强提醒"</string>
+    <string name="copy_b8590fd35081" formatted="false">"全屏强提醒测试"</string>
+    <string name="copy_e1f7901420e0" formatted="false">"已创建 15 秒后的强提醒测试，可切换到其他应用或锁屏验证"</string>
+    <string name="copy_543ce519267b" formatted="false">"创建强提醒测试"</string>
+    <string name="copy_8ca26763031f" formatted="false">"设备后台设置"</string>
+    <string name="copy_1c9b201f3f4b" formatted="false">"Xiaomi 后台设置"</string>
+    <string name="copy_3fcdff867739" formatted="false">"分类与标签"</string>
+    <string name="copy_9857a25aebce" formatted="false">"法定工作日日历"</string>
+    <string name="copy_6a810fc71450" formatted="false">"已导入年度"</string>
+    <string name="copy_e233cfb5eb07" formatted="false">"暂无年度日历，请导入后使用法定工作日重复。"</string>
+    <string name="copy_783acfb2167c" formatted="false">"导入年度日历"</string>
+    <string name="copy_b856e9ba4508" formatted="false">"导入年度 JSON 日历"</string>
+    <string name="copy_e9d3dd690a4e" formatted="false">"导出备份"</string>
+    <string name="copy_d83dd6782107" formatted="false">"待办-{0}.todopack"</string>
+    <string name="copy_9c282c544089" formatted="false">"导出完整备份"</string>
+    <string name="copy_1ae486278078" formatted="false">"恢复备份"</string>
+    <string name="copy_cd684a792b52" formatted="false">"选择备份并检查"</string>
+    <string name="copy_b1dcf25a251f" formatted="false">"完全本地存储"</string>
+    <string name="copy_5f76b2bf82dd" formatted="false">"版本"</string>
+    <string name="copy_384e7fbc5a65" formatted="false">"确认恢复备份"</string>
+    <string name="copy_54d61733b995" formatted="false">"检查通过：{0} 条任务规则，{1} 期待办，{2} 个附件。\n恢复将替换当前数据；过去的提醒不会补响。"</string>
+    <string name="copy_8e712ccb0f0f" formatted="false">"备份已恢复"</string>
+    <string name="copy_cbcdd6bd765d" formatted="false">"替换并恢复"</string>
+    <string name="copy_ee8fb554585f" formatted="false">"导入 {0} 年日历"</string>
+    <string name="copy_2340c70beeb6" formatted="false">"{0}\n休假 {1} 天，调休上班 {2} 天。\n来源：{3}\n请确认文件内容符合该年度官方安排。"</string>
+    <string name="copy_afc5a944d129" formatted="false">"将取消 {0} 个尚未到期的自动工作日期次；已完成、逾期、正在响铃及单独修改的事项保留。"</string>
+    <string name="copy_4e0da9d8693d" formatted="false">"另有 {0} 个期次"</string>
+    <string name="copy_210b9d46f5d9" formatted="false">"年度日历已导入"</string>
+    <string name="copy_4a8d6841b402" formatted="false">"确认导入"</string>
+    <string name="copy_8a4ef3e48e4e" formatted="false">"已开启"</string>
+    <string name="copy_d4cf4dc9f15b" formatted="false">"使用体验"</string>
+    <string name="copy_2fb02b8320be" formatted="false">"提醒与后台"</string>
+    <string name="copy_725d596d035b" formatted="false">"整理与数据"</string>
+    <string name="copy_31d713a6f810" formatted="false">"应用信息"</string>
+    <string name="copy_cb62ebd689ee" formatted="false">"当前"</string>
+    <string name="copy_90bb34c2f1de" formatted="false">"收起面板"</string>
+    <string name="copy_41457ebc161b" formatted="false">"展开面板"</string>
+    <string name="copy_2353806e2538" formatted="false">"同步记录"</string>
+    <string name="copy_1ef3de06b32e" formatted="false">"清空"</string>
+    <string name="copy_33bbe7534899" formatted="false">"记录仅保存在本机，保留最近 90 天；双方实际结果可能不同。删除历史不影响同步数据。"</string>
+    <string name="copy_004381383055" formatted="false">"暂无同步历史"</string>
+    <string name="copy_f59ef25d802d" formatted="false">"开始同步后，这里会保存本机的实际结果。"</string>
+    <string name="copy_f68d42b59abc" formatted="false">"查看变更明细"</string>
+    <string name="copy_6a9906c79f26" formatted="false">"开始时间"</string>
+    <string name="copy_1121471a0ff4" formatted="false">"方向"</string>
+    <string name="copy_0b895c66fe66" formatted="false">"本机写入"</string>
+    <string name="copy_a181777d3247" formatted="false">"结果未知，请核对"</string>
+    <string name="copy_11afe61319d1" formatted="false">"对方写入"</string>
+    <string name="copy_e323b43b113e" formatted="false">"附件传输"</string>
+    <string name="copy_105eae2208d9" formatted="false">"发送 {0} 个（{1} KB） · 校验接收 {2} 个（{3} KB）"</string>
+    <string name="copy_3d91b21c178c" formatted="false">"发送字节是本机已发送的数据，不代表对方已保存；接收字节可能包含未校验完成的部分。"</string>
+    <string name="copy_95a5af50e177" formatted="false">"该历史记录已被清理。"</string>
+    <string name="copy_4752ef4eec50" formatted="false">"清空同步历史？"</string>
+    <string name="copy_9dfecb48bf1e" formatted="false">"删除这条历史？"</string>
+    <string name="copy_5fc300b0fe54" formatted="false">"只删除本机的历史记录和变更明细，不影响已同步的待办、分组和附件。此操作无法撤销。"</string>
+    <string name="copy_09e7b98edc4d" formatted="false">"清理失败"</string>
+    <string name="copy_3f41ea1bcab2" formatted="false">"变更明细"</string>
+    <string name="copy_f291e2bf7b68" formatted="false">"发送 {0} {1} 项 · 接收 {2} {3} 项"</string>
+    <string name="copy_d8e6c5f8b5e4" formatted="false">"尚未生成可写入的变更计划，或本次没有待办与分组变更。"</string>
+    <string name="copy_8081bc26ea60" formatted="false">"以下是计划中的有效变更，逐项状态以双方写入确认结果为准。"</string>
+    <string name="copy_0274e1cf0f3e" formatted="false">"继续加载（{0} / {1}）"</string>
+    <string name="copy_cd4bf97f70f3" formatted="false">"yyyy年M月d日 HH:mm:ss"</string>
+    <string name="copy_e648b9f7e3f4" formatted="false">"仅发送至对方"</string>
+    <string name="copy_12df5bd7557f" formatted="false">"接收对方发送"</string>
+    <string name="copy_dce212bd5ca0" formatted="false">"本机发送"</string>
+    <string name="copy_6302ae57b5af" formatted="false">"本机接收"</string>
+    <string name="copy_051836569928" formatted="false">"编辑"</string>
+    <string name="copy_42e4cd33e559" formatted="false">"待完成 · 后续提醒已暂停"</string>
+    <string name="copy_7f750504c5ba" formatted="false">"待完成"</string>
+    <string name="copy_f5b4fbac2d41" formatted="false">"{0}于 {1}"</string>
+    <string name="copy_fc50a99caae0" formatted="false">"跳过"</string>
+    <string name="copy_2c5e4be9d3bd" formatted="false">"时间与提醒"</string>
+    <string name="copy_dcd8f5c6b669" formatted="false">"开始至到期"</string>
+    <string name="copy_9ca4b75d0326" formatted="false">"到期时间"</string>
+    <string name="copy_3731a95d170f" formatted="false">"本期后续提醒已停止，可在下方恢复。"</string>
+    <string name="copy_4629b76e023a" formatted="false">"子任务"</string>
+    <string name="copy_ea946bf50828" formatted="false">"{0} / {1} 已完成"</string>
+    <string name="copy_9d9382cf8476" formatted="false">"提醒操作"</string>
+    <string name="copy_2cdb11bd5dbc" formatted="false">"延后本次提醒"</string>
+    <string name="copy_6293c129733d" formatted="false">"保留待办和后续提醒"</string>
+    <string name="copy_e1f960d2638d" formatted="false">"恢复本期后续提醒"</string>
+    <string name="copy_56b2b6ee8791" formatted="false">"后续重复仍继续"</string>
+    <string name="copy_9d366d53c345" formatted="false">"删除待办"</string>
+    <string name="copy_574ec7517de1" formatted="false">"正在处理…"</string>
+    <string name="copy_9f24062367f0" formatted="false">"重新打开"</string>
+    <string name="copy_562662d770fa" formatted="false">"{0} KB · 点击打开"</string>
+    <string name="copy_90b42904a41d" formatted="false">"{0} 分"</string>
+    <string name="copy_a18e901a0115" formatted="false">"自定义分钟（最多 10080）"</string>
+    <string name="copy_819f43fd5e77" formatted="false">"或指定日期与时间"</string>
+    <string name="copy_aee0a303a4ca" formatted="false">"请选择未来 7 天内的时间"</string>
+    <string name="copy_f05ba07e356b" formatted="false">"延后到指定时间"</string>
+    <string name="copy_db50888f3992" formatted="false">"按分钟延后"</string>
+    <string name="copy_1f29b74ad60c" formatted="false">"到期"</string>
+    <string name="copy_b5d8bd5ae20b" formatted="false">"时提醒"</string>
+    <string name="copy_7dcf78142cb0" formatted="false">"前 {0} 分钟"</string>
+    <string name="copy_4ad395c5e5b8" formatted="false">"附件添加失败"</string>
+    <string name="copy_8d71b5a996b5" formatted="false">"待办已保存；{0}：{1}"</string>
+    <string name="copy_6309a3bb5ba4" formatted="false">"保存失败"</string>
+    <string name="copy_6cb1f607afcb" formatted="false">"新建待办"</string>
+    <string name="copy_2c279284f7d1" formatted="false">"编辑待办"</string>
+    <string name="copy_7a688306423b" formatted="false">"内容"</string>
+    <string name="copy_184ca9518614" formatted="false">"输入待办标题"</string>
+    <string name="copy_4c5ce16c86a0" formatted="false">"补充说明…"</string>
+    <string name="copy_895e92a5ce74" formatted="false">"时间类型"</string>
+    <string name="copy_6ac8b7718121" formatted="false">"日期时间"</string>
+    <string name="copy_7c3873c69792" formatted="false">"起止时间"</string>
+    <string name="copy_f2d789476659" formatted="false">"无截止时间"</string>
+    <string name="copy_959467e6294a" formatted="false">"待办日期"</string>
+    <string name="copy_ef0859bc1b40" formatted="false">"提醒与重复"</string>
+    <string name="copy_b7b1cfe47a69" formatted="false">"{0} 个提醒点"</string>
+    <string name="copy_fc66757c4858" formatted="false">"可设置多个提醒点；提前时间以分钟填写"</string>
+    <string name="copy_2fe2f650cef5" formatted="false">"删除此提醒点"</string>
+    <string name="copy_7fcbcf170e10" formatted="false">"基准"</string>
+    <string name="copy_c5353e52db53" formatted="false">"提前分钟"</string>
+    <string name="copy_7a8a11ead507" formatted="false">"添加"</string>
+    <string name="copy_b43da524b034" formatted="false">"独立提醒时间"</string>
+    <string name="copy_ed78f126763f" formatted="false">"添加独立提醒"</string>
+    <string name="copy_609cf2fdf6ff" formatted="false">"重复"</string>
+    <string name="copy_eea1694c235b" formatted="false">"每天"</string>
+    <string name="copy_5e91ccab7d26" formatted="false">"间隔（{0}）"</string>
+    <string name="copy_62ef900a8f5d" formatted="false">"年"</string>
+    <string name="copy_49da61ceeea2" formatted="false">"天"</string>
+    <string name="copy_9cdb2082936f" formatted="false">"月份规则"</string>
+    <string name="copy_5580a2a50c90" formatted="false">"对应日期（月底截断）"</string>
+    <string name="copy_9de7e7f4357a" formatted="false">"每月最后一天"</string>
+    <string name="copy_5415c9dd46f8" formatted="false">"第几个星期"</string>
+    <string name="copy_9249ca6c2aab" formatted="false">"顺序"</string>
+    <string name="copy_09fb114b459d" formatted="false">"第1个"</string>
+    <string name="copy_934def9c8c58" formatted="false">"第2个"</string>
+    <string name="copy_6384eb2ea8d4" formatted="false">"第3个"</string>
+    <string name="copy_8cbf731905f9" formatted="false">"第4个"</string>
+    <string name="copy_13dfaa709740" formatted="false">"最后一个"</string>
+    <string name="copy_64dff664710e" formatted="false">"第{0}个"</string>
+    <string name="copy_c398134d7d1f" formatted="false">"星期"</string>
+    <string name="copy_c430f4c12eaa" formatted="false">"周一"</string>
+    <string name="copy_d1378a68e620" formatted="false">"周二"</string>
+    <string name="copy_2961168962be" formatted="false">"周三"</string>
+    <string name="copy_e9d3b01a5a00" formatted="false">"周四"</string>
+    <string name="copy_572388f3b096" formatted="false">"周五"</string>
+    <string name="copy_f9aa11dbb15c" formatted="false">"周六"</string>
+    <string name="copy_ee239f394329" formatted="false">"周日"</string>
+    <string name="copy_0738fed8d4d9" formatted="false">"总发生次数（0 为不限）"</string>
+    <string name="copy_a12fddd39c4c" formatted="false">"结束日期：{0}"</string>
+    <string name="copy_f203d577d142" formatted="false">"不限"</string>
+    <string name="copy_bce2377283c2" formatted="false">"清除"</string>
+    <string name="copy_539fbf15d34d" formatted="false">"最近发生：{0}"</string>
+    <string name="copy_8f659d2b2637" formatted="false">"{0} 年工作日安排未确认，将暂停生成"</string>
+    <string name="copy_ff0934736802" formatted="false">"整理"</string>
+    <string name="copy_2f5f1d6fbfb0" formatted="false">"未设置"</string>
+    <string name="copy_6202bbfd455f" formatted="false">"无分类"</string>
+    <string name="copy_34544a92724c" formatted="false">"标签（逗号分隔）"</string>
+    <string name="copy_ce85dd8c8ffc" formatted="false">"收起更多选项"</string>
+    <string name="copy_c611656faf0c" formatted="false">"更多选项"</string>
+    <string name="copy_62dad5cb90e7" formatted="false">"子任务、附件、逾期处理"</string>
+    <string name="copy_487c4971e94d" formatted="false">"移除子任务"</string>
+    <string name="copy_0a1bfdb2cf6f" formatted="false">"新子任务"</string>
+    <string name="copy_7ee8b2d0ae7a" formatted="false">"移除附件"</string>
+    <string name="copy_7962947ea56f" formatted="false">"添加图片或文件"</string>
+    <string name="copy_4382ef935f0a" formatted="false">"修改范围"</string>
+    <string name="copy_60051593d445" formatted="false">"本期及以后"</string>
+    <string name="copy_d3497647c9d4" formatted="false">"仅本期"</string>
+    <string name="copy_02f057dfa913" formatted="false">"重复次数从本期重新计数，之前的历史保持原样"</string>
+    <string name="copy_ebdc1e7907b0" formatted="false">"逾期催办间隔（分钟，0 为仅标记逾期）"</string>
+    <string name="copy_2c70fdd26136" formatted="false">"省电状态下普通通知可能延迟，无法保证此间隔"</string>
+    <string name="copy_79df8dea7d52" formatted="false">"引导记录保存失败"</string>
+    <string name="copy_84d6bc820a4f" formatted="false">"保留修改？"</string>
+    <string name="copy_71744988ba24" formatted="false">"当前内容尚未保存。"</string>
+    <string name="copy_1942a38eed31" formatted="false">"丢弃修改"</string>
+    <string name="copy_7d58b6422cac" formatted="false">"时"</string>
+    <string name="copy_464c14c1d28f" formatted="false">"待办专注统计"</string>
+    <string name="copy_e9f64f95d0f3" formatted="false">"当前期次"</string>
+    <string name="copy_342c639760cf" formatted="false">"整个系列"</string>
+    <string name="copy_b94b32df39ba" formatted="false">"累计专注时长"</string>
+    <string name="copy_1dfdbbcc104a" formatted="false">"完整番茄数"</string>
+    <string name="copy_b6d462f70c4c" formatted="false">"统计本机已保存记录；不含休息和暂停，中断仅计实际时长。"</string>
+    <string name="copy_6b75f8205bff" formatted="false">"关联专注已暂停"</string>
+    <string name="copy_a0dfa7d4fea3" formatted="false">"关联专注进行中"</string>
+    <string name="copy_005fd6b29397" formatted="false">"关联专注正在休息"</string>
+    <string name="copy_58648b544e69" formatted="false">"本阶段尚未入账 · {0}"</string>
+    <string name="copy_276249bb64b5" formatted="false">"还没有保存的专注记录"</string>
+    <string name="copy_8ee3a256338b" formatted="false">"查看更多记录（{0}）"</string>
+    <string name="copy_7eb2c00ca068" formatted="false">"完成关联待办"</string>
+    <string name="copy_367008554c8c" formatted="false">"关联待办已完成"</string>
+    <string name="copy_7795340a4b85" formatted="false">"关联待办已删除或不可用；专注记录已保留。"</string>
+    <string name="copy_168ac54f371d" formatted="false">"已撤销完成"</string>
+    <string name="copy_df2d3c5155ac" formatted="false">"待办已有其他修改，无法撤销"</string>
+    <string name="copy_00af4f1097e7" formatted="false">"撤销完成"</string>
+    <string name="copy_603a74c99023" formatted="false">"完成关联待办？"</string>
+    <string name="copy_5cf30c1d7f99" formatted="false">"待办状态已变化，未重复完成"</string>
+    <string name="copy_588815962b9c" formatted="false">"待办已完成，可撤销"</string>
+    <string name="copy_8fac14d4b362" formatted="false">"确认完成"</string>
+    <string name="copy_4db13808ac5e" formatted="false">"所选待办已发生变化，没有需要处理的事项"</string>
+    <string name="copy_f4409ba5b828" formatted="false">"已完成 {0} 项待办"</string>
+    <string name="copy_9ea12cf17653" formatted="false">"已删除 {0} 项待办"</string>
+    <string name="copy_926a50b98ece" formatted="false">"撤销"</string>
+    <string name="copy_200d6250f654" formatted="false">"批量操作失败，请重试"</string>
+    <string name="copy_24fb0fcee6af" formatted="false">"请先保存或关闭当前编辑"</string>
+    <string name="copy_09cb889f18c7" formatted="false">"该待办已不存在"</string>
+    <string name="copy_0a379c1e7398" formatted="false">"全部状态"</string>
+    <string name="copy_9b0dc0647a70" formatted="false">"选择一个待办"</string>
+    <string name="copy_b1050fddc297" formatted="false">"在左侧查看安排，右侧处理详情"</string>
+    <string name="copy_3c38868a5ba5" formatted="false">"{0} 项 · 删除后保留 7 天"</string>
+    <string name="copy_08735ac0d2d4" formatted="false">"清空回收站"</string>
+    <string name="copy_cfa14350814a" formatted="false">"{0} 项搜索结果"</string>
+    <string name="copy_5349e6db31ac" formatted="false">"M月d日 EEEE"</string>
+    <string name="copy_fbcc0453ddd2" formatted="false">" · {0} 项{1}"</string>
+    <string name="copy_b0385cfe4b42" formatted="false">"历史"</string>
+    <string name="copy_657d9cbf45ec" formatted="false">"清除筛选"</string>
+    <string name="copy_734754ce2d6f" formatted="false">"{0} 年工作日未确认 · 导入日历"</string>
+    <string name="copy_530689ddf133" formatted="false">"没有找到相关待办"</string>
+    <string name="copy_b9e4d07e4fcf" formatted="false">"暂无完成记录"</string>
+    <string name="copy_e5bf582f5e57" formatted="false">"暂无待办"</string>
+    <string name="copy_b47c2d696bda" formatted="false">"试试其他关键词，或调整筛选条件"</string>
+    <string name="copy_c79a32e4e240" formatted="false">"完成或跳过的待办会显示在这里"</string>
+    <string name="copy_618c9ea1ff87" formatted="false">"添加待办，安排时间与提醒"</string>
+    <string name="copy_7cca554dcc83" formatted="false">"继续加载 · 已显示 {0} / {1} 项"</string>
+    <string name="copy_f8ef14428ca7" formatted="false">"新增待办"</string>
+    <string name="copy_73385818c366" formatted="false">"全部优先级"</string>
+    <string name="copy_b709cb12f0ab" formatted="false">"全部标签"</string>
+    <string name="copy_a96c9a854190" formatted="false">"排序"</string>
+    <string name="copy_8dedc0332f89" formatted="false">"只看重复"</string>
+    <string name="copy_b7be19c20923" formatted="false">"完成筛选"</string>
+    <string name="copy_35d720b4db73" formatted="false">"删除仅影响本期；也可以停止此规则的未来重复。"</string>
+    <string name="copy_60117f3a97c4" formatted="false">"删除「{0}」后可在回收站恢复，保留 7 天。"</string>
+    <string name="copy_438f26769a0a" formatted="false">"仅删除本期"</string>
+    <string name="copy_7a62ffae412f" formatted="false">"停止未来重复"</string>
+    <string name="copy_e6ad7a1dbc1e" formatted="false">"以后"</string>
+    <string name="copy_8fa49b1fec79" formatted="false">"暂无分组"</string>
+    <string name="copy_3952ddb95f0f" formatted="false">"为待办建立分组，方便整理"</string>
+    <string name="copy_683e44913e21" formatted="false">"添加第一个分组"</string>
+    <string name="copy_cbfb6bbdb8f5" formatted="false">"今日到期 {0}"</string>
+    <string name="copy_a49d020f9e76" formatted="false">"逾期 {0}"</string>
+    <string name="copy_0aabe7b1b17c" formatted="false">"松手完成"</string>
+    <string name="copy_6b4acf41eec6" formatted="false">"右滑完成"</string>
+    <string name="copy_1942873824f8" formatted="false">"松手重新打开"</string>
+    <string name="copy_7cc04b83ac25" formatted="false">"右滑重新打开"</string>
+    <string name="copy_979a332955c8" formatted="false">"详情"</string>
+    <string name="copy_af5a4452d62f" formatted="false">"多选待办"</string>
+    <string name="copy_f4bbea8aa88e" formatted="false">"完成待办"</string>
+    <string name="copy_e76336008353" formatted="false">"重新打开待办"</string>
+    <string name="copy_168b218cb403" formatted="false">"高优先级"</string>
+    <string name="copy_56fbc5065c65" formatted="false">"中优先级"</string>
+    <string name="copy_fe1f521da6ac" formatted="false">"低优先级"</string>
+    <string name="copy_2e108871b957" formatted="false">"取消选中：{0}"</string>
+    <string name="copy_666575d9be80" formatted="false">"选中：{0}"</string>
+    <string name="copy_5b00733302b8" formatted="false">"逾期 {0} 分钟"</string>
+    <string name="copy_4781f51ef6b2" formatted="false">"逾期 {0} 小时"</string>
+    <string name="copy_369fee7918c1" formatted="false">"逾期 {0} 天"</string>
+    <string name="copy_3dc54aedba44" formatted="false">"添加任务，设置日期和提醒"</string>
+    <string name="copy_da172ef489bd" formatted="false">"已恢复 {0} 项待办"</string>
+    <string name="copy_4c6e6df340d5" formatted="false">"已永久删除 {0} 项待办"</string>
+    <string name="copy_12aeff11cde0" formatted="false">"部分待办已到期或状态已变化，未恢复"</string>
+    <string name="copy_b78df84b5b29" formatted="false">"回收站操作失败，请重试"</string>
+    <string name="copy_051587643ffd" formatted="false">"已{0} {1} 项待办"</string>
+    <string name="copy_206742bb92ba" formatted="false">"置顶操作失败，请重试"</string>
+    <string name="copy_52fa25d8c166" formatted="false">"已撤销 {0} 项完成{1}"</string>
+    <string name="copy_e5720d9d9ac7" formatted="false">"，已修改的待办保持现状"</string>
+    <string name="copy_ea519ad97fcc" formatted="false">"撤销失败，请重试"</string>
+    <string name="copy_66891e15bd35" formatted="false">"正在检查新版本…"</string>
+    <string name="copy_bc41060ec19d" formatted="false">"下载中 · {0} / {1}"</string>
+    <string name="copy_c84d73657549" formatted="false">"正在校验安装包…"</string>
+    <string name="copy_26259af68582" formatted="false">"新版本已下载，点击安装"</string>
+    <string name="copy_6a82ac84aecd" formatted="false">"下载失败，点击重试"</string>
+    <string name="copy_1b9e9d2bae45" formatted="false">"当前版本 {0}"</string>
+    <string name="copy_cccd9dcb9122" formatted="false">"{0} 源"</string>
+    <string name="copy_4244476d1981" formatted="false">"接收预发布更新"</string>
+    <string name="copy_64c230d22567" formatted="false">"应用更新"</string>
+    <string name="copy_a9cd6e9d619b" formatted="false">"GitHub 更新源 · Gitee 暂停使用"</string>
+    <string name="copy_9229e5de26a2" formatted="false">"使用GitHub更新源需启用魔法（七根木棍）才能正常使用。无法使用魔法（7根木棍）的用户请在粉丝交流群内手动下载最新.apk软件包更新。"</string>
+    <string name="copy_81dee8a82284" formatted="false">"未允许安装更新。你可稍后点击“立即安装”继续，应用仍可正常使用。"</string>
+    <string name="copy_0855a7d27715" formatted="false">"无法打开安装界面，请稍后重试"</string>
+    <string name="copy_42bcba9a9f19" formatted="false">"正在下载更新"</string>
+    <string name="copy_3f095fdf88bb" formatted="false">"正在校验安装包"</string>
+    <string name="copy_fecd2f255c23" formatted="false">"更新已准备好"</string>
+    <string name="copy_fa4f9e37c609" formatted="false">"更新暂未完成"</string>
+    <string name="copy_0d47abe618eb" formatted="false">"正在检查更新"</string>
+    <string name="copy_ac217e4d1ca4" formatted="false">"发现新版本"</string>
+    <string name="copy_6c89d3260903" formatted="false">"更新内容"</string>
+    <string name="copy_7306a12090f2" formatted="false">"稍后也可在设置 → 关于中查看进度。"</string>
+    <string name="copy_14d1e349b140" formatted="false">"取消下载"</string>
+    <string name="copy_3cb931c15a0c" formatted="false">"安装将由安卓系统确认。"</string>
+    <string name="copy_efe7c7260d3a" formatted="false">"下一步可能需要允许此应用安装更新，然后由安卓系统确认。"</string>
+    <string name="copy_88eab834cb5f" formatted="false">"立即安装"</string>
+    <string name="copy_ff8d2afbf63e" formatted="false">"重新下载"</string>
+    <string name="copy_12487befb4ba" formatted="false">"立即更新"</string>
+    <string name="copy_c25fb86b1e96" formatted="false">"重新检查"</string>
+    <string name="copy_9d2ca261281a" formatted="false">"稍后"</string>
+    <string name="copy_c748fafe62d1" formatted="false">"忽略此版本"</string>
+    <string name="copy_cd6f61ce9cd1" formatted="false">"Beta 预发布"</string>
+    <string name="copy_79cc20b391f4" formatted="false">"无法读取安装包"</string>
+    <string name="copy_570d1e4903e8" formatted="false">"安装包的应用标识不符"</string>
+    <string name="copy_3c2b814022fb" formatted="false">"安装包版本不符或不是更新版本"</string>
+    <string name="copy_ce3b90b93942" formatted="false">"安装包版本信息不符"</string>
+    <string name="copy_ed56861d8d3a" formatted="false">"安装包系统要求不符"</string>
+    <string name="copy_667b95ed5671" formatted="false">"安装包签名不符，已停止安装"</string>
+    <string name="copy_41141151cd13" formatted="false">"GitHub 更新源无法访问，或版本清单无效；请检查网络或手动下载安装包"</string>
+    <string name="copy_920209a13dfd" formatted="false">"更新源重定向次数过多"</string>
+    <string name="copy_d3a449a587d3" formatted="false">"更新源跳转地址缺失"</string>
+    <string name="copy_df360eb85093" formatted="false">"更新源暂不可用"</string>
+    <string name="copy_76d9229391af" formatted="false">"版本信息过大"</string>
+    <string name="copy_078db1f09015" formatted="false">"无法保存下载状态"</string>
+    <string name="copy_fd02770f5351" formatted="false">"{0} 首选源暂不可用；{1} 备用源清单中没有更新版本"</string>
+    <string name="copy_7cb6cfd686b3" formatted="false">"当前已是所选渠道的最新版本"</string>
+    <string name="copy_dffe3964762b" formatted="false">"检查源：{0}{1}"</string>
+    <string name="copy_54e8ac5e407b" formatted="false">"（备用源）"</string>
+    <string name="copy_8564a33df6c8" formatted="false">"无法连接更新服务，请检查网络后重试"</string>
+    <string name="copy_dbc13694715f" formatted="false">"无法开始下载，请检查存储空间和系统下载管理器后重试"</string>
+    <string name="copy_a553da04bca3" formatted="false">"下载存储不可用"</string>
+    <string name="copy_a67f66ee70a6" formatted="false">"首选下载源不可用，已自动切换到 {0} 备用源"</string>
+    <string name="copy_40649dcb5fd8" formatted="false">"下载源：{0}{1}"</string>
+    <string name="copy_75c5e8e7b28b" formatted="false">"存储空间不足，请清理后重试"</string>
+    <string name="copy_a3842ae78c92" formatted="false">"下载存储不可用，请检查后重试"</string>
+    <string name="copy_803b370e022a" formatted="false">"下载源返回 HTTP {0}，请检查发行版附件或稍后重试"</string>
+    <string name="copy_56c9fa3659cf" formatted="false">"下载失败（系统错误 {0}），请检查网络后重试"</string>
+    <string name="copy_412827813b04" formatted="false">"下载已取消"</string>
+    <string name="copy_d7553b25bb19" formatted="false">"下载记录已丢失，请重新下载"</string>
+    <string name="copy_527cb4704619" formatted="false">"等待网络或系统恢复下载"</string>
+    <string name="copy_2caea48dd23e" formatted="false">"无法读取下载进度，请重试"</string>
+    <string name="copy_7c3dd26833a7" formatted="false">"无法保存安装包"</string>
+    <string name="copy_c06dc8b0ac66" formatted="false">"安装包校验失败，请重新下载"</string>
+    <string name="copy_d8c0c291d02a" formatted="false">"请先下载更新"</string>
+    <string name="copy_d75c92e455ad" formatted="false">"安装包尚未完成校验"</string>
+    <string name="copy_11b62a8d2fa9" formatted="false">"待办 {0} 已下载"</string>
+    <string name="copy_f09745887483" formatted="false">"校验通过，点击安装更新"</string>
+    <string name="copy_d1bba28b3496" formatted="false">"版本清单格式无效"</string>
+    <string name="copy_b4d848a4b97d" formatted="false">"暂不支持该版本信息格式"</string>
+    <string name="copy_d837a70c334d" formatted="false">"更新包不属于此应用"</string>
+    <string name="copy_824f021b1250" formatted="false">"更新下载地址无效"</string>
+    <string name="copy_de16901257cb" formatted="false">"更新源重定向不受支持"</string>
+    <string name="copy_8f3dba09007d" formatted="false">"安装包大小不符，请重新下载"</string>
+    <string name="copy_7681a9454ba0" formatted="false">"安装包下载不完整，请重新下载"</string>
+    <string name="copy_40ec0c946384" formatted="false">"待办 {0}"</string>
+    <string name="copy_49d7df6607ed" formatted="false">"正在下载更新，完成后将校验安装包"</string>
+    <string name="copy_243713af43ce" formatted="false">"解锁后查看"</string>
+    <string name="copy_71b4a91e0593" formatted="false">"选择分组"</string>
+    <string name="copy_c609fcead036" formatted="false">"随时记下一件事"</string>
+    <string name="copy_6eaa1cd43492" formatted="false">"点击安排下一件事"</string>
+    <string name="copy_860405500a51" formatted="false">"{0} 项未完成"</string>
+    <string name="copy_2275d61156c9" formatted="false">"{0} 项逾期"</string>
+    <string name="copy_8fa6754f9d88" formatted="false">"内容已隐藏 · 打开应用查看"</string>
+    <string name="copy_cf9e4c0d50cc" formatted="false">"解锁后恢复内容"</string>
+    <string name="copy_517335fae0de" formatted="false">"设置{0}"</string>
+    <string name="copy_fb46ad9671a9" formatted="false">"内容已隐藏"</string>
+    <string name="copy_ed0afb120608" formatted="false">"点击进入应用查看"</string>
+    <string name="copy_fdd1750a34ec" formatted="false">"解锁后恢复本地待办"</string>
+    <string name="copy_0a4ebbfd2d32" formatted="false">"原待办已删除"</string>
+    <string name="copy_7ce5bea516d3" formatted="false">"请选择分组"</string>
+    <string name="copy_9b904c0e2faf" formatted="false">"重新选择"</string>
+    <string name="copy_e32328c24445" formatted="false">"{0} 截止"</string>
+    <string name="copy_a0d4a8b575f5" formatted="false">"暂无截止时间"</string>
+    <string name="copy_2e4c8dca79a6" formatted="false">"未设置截止时间"</string>
+    <string name="copy_84b058156452" formatted="false">"{0} 天"</string>
+    <string name="copy_a61e557c4827" formatted="false">"估算{0} · {1} {2}"</string>
+    <string name="copy_26b731ce8606" formatted="false">" · 时:分"</string>
+    <string name="copy_aba054bfc734" formatted="false">"{0} / {1} 子项完成{2}"</string>
+    <string name="copy_0c4799438089" formatted="false">" · 待办已完成"</string>
+    <string name="copy_6dd485aaf1b8" formatted="false">"勾选只修改子项"</string>
+    <string name="copy_286cd6471bcb" formatted="false">"下次 {0}"</string>
+    <string name="copy_4c62bd72a8b9" formatted="false">"本期已完成"</string>
+    <string name="copy_c0b6ee07240e" formatted="false">"{0}月{1}日 · 余 {2} 项"</string>
+    <string name="copy_1f43fd48119f" formatted="false">"查看全部 {0} 项"</string>
+    <string name="copy_22711efe1a49" formatted="false">"下次提醒"</string>
+    <string name="copy_1e271426d73e" formatted="false">"截止 {0}"</string>
+    <string name="copy_73201667202e" formatted="false">"提醒设置"</string>
+    <string name="copy_1fdb858996f4" formatted="false">"{0} 项待重新安排"</string>
+    <string name="copy_fd094431c8ca" formatted="false">"调整时间"</string>
+    <string name="copy_778083df2cbd" formatted="false">"按截止日期统计 · 打开周日历"</string>
+    <string name="copy_30c3a962a150" formatted="false">"今天 {0} 项"</string>
+    <string name="copy_11ba42139af9" formatted="false">"今日安排 · {0} 项"</string>
+    <string name="copy_20b62f66a117" formatted="false">"新建今日待办"</string>
+    <string name="copy_af79670ae4e2" formatted="false">"新建分组待办"</string>
+    <string name="copy_c0c83f419cde" formatted="false">"近 7 日完成 {0} 项"</string>
+    <string name="copy_684134665ec0" formatted="false">"最近完成"</string>
+    <string name="copy_e369852ced8e" formatted="false">"查看完成历史"</string>
+    <string name="copy_5343f747e30e" formatted="false">"已完成 · 撤销"</string>
+    <string name="copy_50ef2f4cf6a4" formatted="false">"新建"</string>
+    <string name="copy_5c9cf5e0dd47" formatted="false">"今日"</string>
+    <string name="copy_b4c6c3eb0bce" formatted="false">"本周"</string>
+    <string name="copy_5040a46d88d4" formatted="false">"月历"</string>
+    <string name="copy_a14f23af7016" formatted="false">"日程"</string>
+    <string name="copy_1fe9d18bb48b" formatted="false">"回顾"</string>
+    <string name="copy_dfa428f1046e" formatted="false">"请重新选择待办"</string>
+    <string name="copy_46e2d091abfd" formatted="false">"记下一件事"</string>
+    <string name="copy_81f8b3c0292e" formatted="false">"{0} / {1} 项完成"</string>
+    <string name="copy_d3b3879757f8" formatted="false">"未设置时间"</string>
+    <string name="copy_99b32a4fd49f" formatted="false">"还剩 {0} 天"</string>
+    <string name="copy_f6b5da8bc039" formatted="false">"还剩 {0} 小时"</string>
+    <string name="copy_d9cacd8f0afe" formatted="false">"还剩 {0} 分钟"</string>
+    <string name="copy_cfa76aeb19cb" formatted="false">"本周 {0} 项"</string>
+    <string name="copy_635a1bc60e8c" formatted="false">"{0} / {1} 子项完成"</string>
+    <string name="copy_84e507e3a097" formatted="false">"完成 {0} 项"</string>
+    <string name="copy_ec5b34f12b4c" formatted="false">"{0}月 · 今日 {1} 项"</string>
+    <string name="copy_312907c41d2c" formatted="false">" 提醒"</string>
+    <string name="copy_0f0d8276fbee" formatted="false">"暂无提醒"</string>
+    <string name="copy_c580dc6b6d49" formatted="false">"完成待办：{0}"</string>
+    <string name="copy_87effae88f01" formatted="false">"{0} 全天"</string>
+    <string name="copy_a67fad3c1856" formatted="false">"点击打开应用"</string>
+    <string name="copy_2223de9a94a5" formatted="false">"项未完成"</string>
+    <string name="copy_8825f72aead5" formatted="false">"已完成 {0} / {1} · {2}%"</string>
+    <string name="copy_fd7c76b07c51" formatted="false">"完成 {0} / {1} · 余 {2} 项"</string>
+    <string name="copy_22e6944dc051" formatted="false">"已完成 {0} / {1}"</string>
+    <string name="copy_80caf9b17cf2" formatted="false">"一二三四五六日"</string>
+    <string name="copy_35442c038db9" formatted="false">"取消勾选"</string>
+    <string name="copy_c6cdcd00b6a5" formatted="false">"勾选"</string>
+    <string name="copy_1e14beaf4938" formatted="false">"随手新建"</string>
+    <string name="copy_5554a1567ad6" formatted="false">"下一件事"</string>
+    <string name="copy_1015db4ed063" formatted="false">"接下来没有安排"</string>
+    <string name="copy_808aa34ba174" formatted="false">"今日余量"</string>
+    <string name="copy_2a125896f3d6" formatted="false">"今天已全部完成"</string>
+    <string name="copy_bcee8e977ea5" formatted="false">"逾期待办"</string>
+    <string name="copy_235f747f0b33" formatted="false">"没有逾期，很好"</string>
+    <string name="copy_f9b9e94fa346" formatted="false">"分组入口"</string>
+    <string name="copy_94a7fcb72b6e" formatted="false">"分组暂无待办"</string>
+    <string name="copy_13dae241b5f8" formatted="false">"今日进度"</string>
+    <string name="copy_72f123360542" formatted="false">"今天自由安排"</string>
+    <string name="copy_eb29f04a417e" formatted="false">"置顶事项"</string>
+    <string name="copy_79b9686f3cf6" formatted="false">"选择一件重要的事"</string>
+    <string name="copy_1b35a08131bf" formatted="false">"截止倒计时"</string>
+    <string name="copy_0a8d16c04425" formatted="false">"清单速览"</string>
+    <string name="copy_3b12ff121783" formatted="false">"选择一条带清单的待办"</string>
+    <string name="copy_8698cd6eb46c" formatted="false">"重复安排"</string>
+    <string name="copy_efec0fbe81d9" formatted="false">"选择一条重复待办"</string>
+    <string name="copy_8ecc1c9957a6" formatted="false">"今日安排"</string>
+    <string name="copy_39c15a0fa623" formatted="false">"今天没有待办"</string>
+    <string name="copy_2255b0e578df" formatted="false">"没有已安排的提醒"</string>
+    <string name="copy_990ba4d4fcf5" formatted="false">"逾期整理"</string>
+    <string name="copy_481868c4832f" formatted="false">"一周安排"</string>
+    <string name="copy_024ec485ebe1" formatted="false">"本周自由安排"</string>
+    <string name="copy_14fbca6c032f" formatted="false">"分组速达"</string>
+    <string name="copy_0dfdc032906a" formatted="false">"选择常用分组"</string>
+    <string name="copy_ffbbdf7bb8a1" formatted="false">"月历日程"</string>
+    <string name="copy_4935a2a5ec66" formatted="false">"今天没有安排"</string>
+    <string name="copy_3761294f1ae3" formatted="false">"今日时间轴"</string>
+    <string name="copy_f565a6046e06" formatted="false">"分组工作台"</string>
+    <string name="copy_0f896f0d4213" formatted="false">"清单工作台"</string>
+    <string name="copy_4b892b5f040f" formatted="false">"完成回顾"</string>
+    <string name="copy_8253c39a48b2" formatted="false">"完成待办后在这里回顾"</string>
+    <string name="copy_5cdf559d7d79" formatted="false">"无法读取待办，请重新打开配置页"</string>
+    <string name="copy_c0eadef3383b" formatted="false">"取消配置"</string>
+    <string name="copy_722d55135b74" formatted="false">"组件设置"</string>
+    <string name="copy_407a8f72df4e" formatted="false">"每个桌面组件独立保存设置。"</string>
+    <string name="copy_d4725372cad5" formatted="false">"隐藏具体内容"</string>
+    <string name="copy_a5bd1324b404" formatted="false">"选择最多 3 个常用分组"</string>
+    <string name="copy_1905ea724b6c" formatted="false">"固定分组"</string>
+    <string name="copy_0bdf350d7fc6" formatted="false">"统计／默认分组"</string>
+    <string name="copy_140e85a15cfe" formatted="false">"全部分组"</string>
+    <string name="copy_2444aa8b7780" formatted="false">"余量包含逾期事项"</string>
+    <string name="copy_1761842b009c" formatted="false">"新建时提醒方式"</string>
+    <string name="copy_8d10b01f6240" formatted="false">"跟随应用默认"</string>
+    <string name="copy_9ecd0c10f1cc" formatted="false">"倒计时内容"</string>
+    <string name="copy_5984e8b36e2b" formatted="false">"最近到期待办"</string>
+    <string name="copy_8ade30750209" formatted="false">"固定一条待办"</string>
+    <string name="copy_d30a299c3bde" formatted="false">"选择固定待办"</string>
+    <string name="copy_4ac5d790df7a" formatted="false">"暂无符合条件的待办，请先在应用中添加。"</string>
+    <string name="copy_fc8fad4b11b4" formatted="false">"倒计时为估算值，刷新受系统后台调度影响；截止时间始终保留，提醒仍按应用设置触发。"</string>
+    <string name="copy_3e7e4fdba7c5" formatted="false">"请选择有效的待办"</string>
+    <string name="copy_f42a1238b44a" formatted="false">"保存失败，请重试"</string>
+    <string name="copy_a7ec01a65f09" formatted="false">"保存并应用"</string>
+    <string name="copy_58b6df105908" formatted="false">" · 已完成"</string>
+    <string name="copy_bf25a728aa45" formatted="false">"待办列表"</string>
+    <string name="copy_211d36ccbe1e" formatted="false">"今日概览"</string>
+    <string name="copy_291350f7bb48" formatted="false">"待办 · 随手新建"</string>
+    <string name="copy_2d959dd14891" formatted="false">"随手新建，2×1，一个明确入口，想起就记下，不在桌面内输入。"</string>
+    <string name="copy_990fb9a65cca" formatted="false">"待办 · 下一件事"</string>
+    <string name="copy_56beeb84f103" formatted="false">"下一件事，2×1，仅展示最近一个未完成待办，时间先于标题。"</string>
+    <string name="copy_8360751ddd68" formatted="false">"待办 · 今日余量"</string>
+    <string name="copy_c623b4cebec7" formatted="false">"今日余量，2×1，突出今天尚未完成的数量，适合极简桌面。"</string>
+    <string name="copy_3fe2c1e558fc" formatted="false">"待办 · 逾期待办"</string>
+    <string name="copy_d5e7432d8c3f" formatted="false">"逾期待办，2×1，用数量与文字共同提示逾期，不用大面积红色制造焦虑。"</string>
+    <string name="copy_7a2f2634e6ca" formatted="false">"待办 · 分组入口"</string>
+    <string name="copy_9341f0e183b8" formatted="false">"分组入口，2×1，固定常用分组，显示名称和剩余数量。"</string>
+    <string name="copy_66161e18ddcc" formatted="false">"待办 · 今日进度"</string>
+    <string name="copy_ba04e85a45dd" formatted="false">"今日进度，2×2，完成比例、已完成数与余量一眼可见。"</string>
+    <string name="copy_896415d1c29a" formatted="false">"待办 · 置顶事项"</string>
+    <string name="copy_880cbe2d58a0" formatted="false">"置顶事项，2×2，固定一条重要待办，突出截止时间和标题。"</string>
+    <string name="copy_918651c1cda3" formatted="false">"待办 · 截止倒计时"</string>
+    <string name="copy_2228b9330fbd" formatted="false">"截止倒计时，2×2，显示距下一截止的小时／分钟，同时保留绝对截止时间。"</string>
+    <string name="copy_31f14e94a8bc" formatted="false">"待办 · 清单速览"</string>
+    <string name="copy_15731d0fe8b2" formatted="false">"清单速览，2×2，显示一项待办的清单摘要与进度，空间小时不放逐项操作。"</string>
+    <string name="copy_7e3da53bd306" formatted="false">"待办 · 重复安排"</string>
+    <string name="copy_36721c0bb285" formatted="false">"重复安排，2×2，只看重复待办的下一期，区分今天与下次发生日期。"</string>
+    <string name="copy_e2c500f64dae" formatted="false">"待办 · 今日安排"</string>
+    <string name="copy_2ddb8bb2c25e" formatted="false">"今日安排，4×2，按截止时间排列当前最相关事项，不在组件内滚动。"</string>
+    <string name="copy_6f316dedc5ce" formatted="false">"待办 · 下次提醒"</string>
+    <string name="copy_d967c9e437d4" formatted="false">"下次提醒，4×2，区分提醒触发时间与待办截止时间，避免把提前提醒看成截止。"</string>
+    <string name="copy_0e8e40b10949" formatted="false">"待办 · 逾期整理"</string>
+    <string name="copy_bfaad12217ab" formatted="false">"逾期整理，4×2，显示最需处理的逾期待办和逾期时长，给出调整时间入口。"</string>
+    <string name="copy_745cd77df2ec" formatted="false">"待办 · 一周安排"</string>
+    <string name="copy_752e1b51f5d0" formatted="false">"一周安排，4×2，展示本周每日未完成数量，今天明确高亮。"</string>
+    <string name="copy_0c3ae528ee18" formatted="false">"待办 · 分组速达"</string>
+    <string name="copy_318ff5691990" formatted="false">"分组速达，4×2，三个常用分组分列，名称、数量、今日到期分层展示。"</string>
+    <string name="copy_06be5fcce6d3" formatted="false">"待办 · 月历日程"</string>
+    <string name="copy_369d56eed895" formatted="false">"月历日程，4×4，月视图与今日安排上下分区，日期标记和时间信息各有层级。"</string>
+    <string name="copy_66f06c72f821" formatted="false">"待办 · 今日时间轴"</string>
+    <string name="copy_039359a8972b" formatted="false">"今日时间轴，4×4，全天与定时事项分区，时间独立成列，支持少量直接完成。"</string>
+    <string name="copy_31f02d462d45" formatted="false">"待办 · 分组工作台"</string>
+    <string name="copy_b6345f929f03" formatted="false">"分组工作台，4×4，一个分组的进度、临近截止与待办列表汇总。"</string>
+    <string name="copy_3315b47cd02e" formatted="false">"待办 · 清单工作台"</string>
+    <string name="copy_f767f832c0db" formatted="false">"清单工作台，4×4，固定含清单的待办，直接勾选子项，不等同完成整个待办。"</string>
+    <string name="copy_2b9ac998a8b8" formatted="false">"待办 · 完成回顾"</string>
+    <string name="copy_a850e596f8d5" formatted="false">"完成回顾，4×4，查看近 7 日完成量、每日分布和今日完成记录。"</string>
+    <string name="copy_ce3ba078aa59" formatted="false">"开始时提醒"</string>
+    <string name="copy_6146c625a990" formatted="false">"到期时提醒"</string>
+    <string name="copy_0ca3f5ba8663" formatted="false">"开始前 {0} 分钟"</string>
+    <string name="copy_0a44c192f0bc" formatted="false">"到期前 {0} 分钟"</string>
+    <string name="copy_64d59358e075" formatted="false">"“液态玻璃”主题下主页底部操作栏（四联功能栏）跟手控件边缘的折射效果在选中态时依然存在"</string>
+    <string name="copy_2202b3be2410" formatted="false">"LiquidGlass效果"</string>
+    <string name="copy_20ebd964a666" formatted="false">"英语语言下的部分单词/句子没有正确的显示首字母大写"</string>
+    <string name="copy_074e10c73813" formatted="false">"调整LiquidGlass的效果"</string>
+    <string name="copy_cbbdf615ed86" formatted="false">"示例开关"</string>
+    <string name="copy_a5a2b049f3c6" formatted="false">"示例进度"</string>
+    <string name="copy_b72242399e55" formatted="false">"LiquidGlass 材质效果与控件交互动效"</string>
+    <string name="copy_bdde3ac2a341" formatted="false">"“关于”页面"</string>
+    <string name="copy_536eba1de44a" formatted="false">"英语界面部分文本大小写及长文本排版问题"</string>
+    <string name="copy_ba2842bb5a37" formatted="false">"调整部分板块UI"</string>
+    <string name="copy_5fd27a1aa2f7" formatted="false">"已将旧专注配置就近调整到新的范围与步长，正在进行的计时保持不变。"</string>
+    <string name="copy_58ad2b41710d" formatted="false">"原计划为 {0} 轮，仅在点击应用后才会修改。"</string>
+    <string name="copy_38f60c0c8fdc" formatted="false">"调整部分UI的显示问题"</string>
+    <string name="copy_b57ea410fd96" formatted="false">"解决了在LiquidGlass主题下的部分UI特性及性能问题"</string>
+    <string name="copy_1e4ada925c3f" formatted="false">"解决了在LiquidGlass主题下底栏的跟手控件在特定位置下触发的闪退BUG"</string>
+    <string name="copy_79c5fffcb18e" formatted="false">"“专注”功能"</string>
+    <string name="copy_ad32092ddf6b" formatted="false">"今日已专注 {0}"</string>
+    <string name="copy_6039b1f3996f" formatted="false">"{0} 个完整番茄"</string>
+    <string name="copy_0d73ace99c4a" formatted="false">"{0} 轮"</string>
+    <string name="copy_24c6aef03f67" formatted="false">"本次目标 · 选填"</string>
+    <string name="copy_190b65cc145f" formatted="false">"未关联待办"</string>
+    <string name="copy_fc107498ec60" formatted="false">"已完成 {0} / {1} 轮"</string>
+    <string name="copy_a52d704cc3ac" formatted="false">"接下来"</string>
+    <string name="copy_eff6e7c48311" formatted="false">"本组完成"</string>
+    <string name="copy_85b2e0a42ae4" formatted="false">"{0} · {1} 分钟"</string>
+    <string name="copy_eec6a07009e1" formatted="false">"不再进入休息"</string>
+    <string name="copy_2db293717d59" formatted="false">"自动衔接"</string>
+    <string name="copy_ff8e5bfec5d2" formatted="false">"第 {0} 轮"</string>
+    <string name="copy_ef74cd8e3a76" formatted="false">"专注设置"</string>
+    <string name="copy_6b40fb2a1a96" formatted="false">"本组已结束"</string>
+    <string name="copy_c423b928ff63" formatted="false">"每 {0} 轮长休息"</string>
+    <string name="copy_3688a7a2bd79" formatted="false">"最后一轮后结束"</string>
+    <string name="copy_a0c09e12077a" formatted="false">"开始 {0} 分钟专注"</string>
+    <string name="copy_447f9d7d10ee" formatted="false">"{0} 轮 · 预计 {1}，含休息"</string>
+    <string name="copy_480ec60efd25" formatted="false">"专注 {0} 分钟 · 短休息 {1} 分钟 · 长休息 {2} 分钟"</string>
+    <string name="copy_895d417f08a0" formatted="false">"本组时长保持不变，可调整总轮数。"</string>
+    <string name="copy_759233fe1fa3" formatted="false">"留一点时间，慢慢恢复。"</string>
+    <string name="copy_99ada8bde17f" formatted="false">"站起来，松一口气。"</string>
+    <string name="copy_459910616ac9" formatted="false">"本轮休息结束后自动进入专注"</string>
+    <string name="copy_df739b017fd3" formatted="false">"返回后仍继续计时"</string>
+    <string name="copy_5764123ffb38" formatted="false">"这一段专注，完成了。"</string>
+    <string name="copy_4903f0b653d6" formatted="false">"个完整番茄"</string>
+    <string name="copy_f420130123ce" formatted="false">"记录已保存，休息和暂停不计入专注时长。"</string>
+    <string name="copy_fff33732fc97" formatted="false">"休息"</string>
+    <string name="copy_c3e860113dc3" formatted="false">"轮数"</string>
+    <string name="copy_a47e7eb4dfa5" formatted="false">"共 {0} 轮 · {1} 专注"</string>
+    <string name="copy_0998163f6395" formatted="false">"含休息预计 {0}"</string>
+    <string name="copy_c8550237ba70" formatted="false">"保存设置"</string>
+    <string name="copy_e19cceef030c" formatted="false">"不关联，独立专注"</string>
+    <string name="copy_b03af623d4cd" formatted="false">"取消关联待办"</string>
+    <string name="copy_231530ddc697" formatted="false">"保存安排"</string>
+    <string name="copy_e5fd7b780170" formatted="false">"共 {0} 轮 · 余 {1} 轮"</string>
+    <string name="copy_6f63cc088c7e" formatted="false">"关闭专注设置"</string>
+    <string name="copy_1c41b97dea29" formatted="false">"下拉关闭"</string>
+    <string name="copy_062448a34286" formatted="false">"“专注设置”页面布局"</string>
+    <string name="copy_1d72728923bb" formatted="false">"专注过程中在应用主页的体现"</string>
+    <string name="copy_2af738221d61" formatted="false">"专注设置页面"</string>
+    <string name="copy_233185bc06e5" formatted="false">"专注时在主页的提醒的视觉元素"</string>
+    <string name="copy_79cd8b92c344" formatted="false">"在部分搭载4纳米芯片的平板设备上使用LiquidGlass主题时的性能问题"</string>
+</resources>

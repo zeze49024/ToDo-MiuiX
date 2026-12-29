@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name" formatted="false">"Tasks"</string>
+    <string name="widget_list" formatted="false">"to-do list"</string>
+    <string name="widget_overview" formatted="false">"Today\'s overview"</string>
+    <string name="widget_s01" formatted="false">"Tasks · Quick Add"</string>
+    <string name="widget_s01_description" formatted="false">"Create a new one at will, 2×1, with a clear entrance, write it down when you think of it, do not enter it on the desktop."</string>
+    <string name="widget_s02" formatted="false">"Tasks · Next Task"</string>
+    <string name="widget_s02_description" formatted="false">"Next thing, 2×1, shows only the most recent unfinished to-do, with the time preceded by the title."</string>
+    <string name="widget_s03" formatted="false">"Tasks · Remaining Today"</string>
+    <string name="widget_s03_description" formatted="false">"Today\'s balance, 2×1, highlights the unfinished quantity today, suitable for a minimalist desktop."</string>
+    <string name="widget_s04" formatted="false">"Tasks · Overdue Tasks"</string>
+    <string name="widget_s04_description" formatted="false">"Overdue actions, 2×1, use numbers and words to remind overdue items, without using a large area of red to create anxiety."</string>
+    <string name="widget_s05" formatted="false">"Tasks · Group Shortcut"</string>
+    <string name="widget_s05_description" formatted="false">"Group entrance, 2×1, fixed commonly used groups, display name and remaining quantity."</string>
+    <string name="widget_m01" formatted="false">"Tasks · Today\'s Progress"</string>
+    <string name="widget_m01_description" formatted="false">"Today\'s progress, 2×2, completion ratio, completed number and remaining amount can be seen at a glance."</string>
+    <string name="widget_m02" formatted="false">"Tasks · Pinned Task"</string>
+    <string name="widget_m02_description" formatted="false">"Pinned items, 2×2, fix an important to-do item and highlight the deadline and title."</string>
+    <string name="widget_m03" formatted="false">"Tasks · Deadline Countdown"</string>
+    <string name="widget_m03_description" formatted="false">"Deadline countdown, 2×2, showing hours/minutes until the next deadline, while retaining the absolute deadline time."</string>
+    <string name="widget_m04" formatted="false">"Tasks · Checklist Overview"</string>
+    <string name="widget_m04_description" formatted="false">"List overview, 2×2, shows the summary and progress of a to-do list, and does not banish operations when the space is small."</string>
+    <string name="widget_m05" formatted="false">"Tasks · Recurring Schedule"</string>
+    <string name="widget_m05_description" formatted="false">"Repeat schedule, 2×2, only look at the next issue of the repeated to-do, distinguish today and next occurrence date."</string>
+    <string name="widget_w01" formatted="false">"Tasks · Today\'s Schedule"</string>
+    <string name="widget_w01_description" formatted="false">"Today’s schedule, 4×2, arranges the most relevant items currently by deadline and does not scroll within the component."</string>
+    <string name="widget_w02" formatted="false">"Tasks · Next Reminder"</string>
+    <string name="widget_w02_description" formatted="false">"Next reminder, 4×2, distinguish the reminder trigger time and the to-do deadline to avoid treating the early reminder as a deadline."</string>
+    <string name="widget_w03" formatted="false">"Tasks · Overdue Overview"</string>
+    <string name="widget_w03_description" formatted="false">"Overdue sorting, 4×2, displays the overdue tasks that need to be dealt with most and their overdue duration, and provides an entry for adjustment time."</string>
+    <string name="widget_w04" formatted="false">"Tasks · Weekly Schedule"</string>
+    <string name="widget_w04_description" formatted="false">"Weekly schedule, 4×2, showing the daily unfinished quantity for the week, with today clearly highlighted."</string>
+    <string name="widget_w05" formatted="false">"Tasks · Quick Group Access"</string>
+    <string name="widget_w05_description" formatted="false">"Group speed, 4×2, three commonly used groups are arranged, and the name, quantity, and today’s expiry are displayed in layers."</string>
+    <string name="widget_l01" formatted="false">"Tasks · Monthly Calendar"</string>
+    <string name="widget_l01_description" formatted="false">"Monthly calendar schedule, 4×4, monthly view and today\'s schedule are divided into upper and lower sections, date stamps and time information have their own levels."</string>
+    <string name="widget_l02" formatted="false">"Tasks · Today\'s Timeline"</string>
+    <string name="widget_l02_description" formatted="false">"Today\'s timeline is 4×4, divided into all-day and timed items, and the time is arranged in independent columns, supporting a small amount of direct completion."</string>
+    <string name="widget_l03" formatted="false">"Tasks · Group Workspace"</string>
+    <string name="widget_l03_description" formatted="false">"Group workbench, 4×4, a group’s progress, upcoming deadlines and to-do list summary."</string>
+    <string name="widget_l04" formatted="false">"Tasks · Checklist Workspace"</string>
+    <string name="widget_l04_description" formatted="false">"List workbench, 4×4, fixed to-do with list, directly checking sub-items does not mean completing the entire to-do."</string>
+    <string name="widget_l05" formatted="false">"Tasks · Completed Tasks"</string>
+    <string name="widget_l05_description" formatted="false">"Completion review, 4×4, view the completion volume, daily distribution and today\'s completion record in the past 7 days."</string>
+</resources>
