@@ -6,4 +6,6 @@
     <string name="miuix_4">MiuiX で画面と操作を刷新しました。</string>
     <string name="miuix_5">設定で HyperOS 4 と HyperOS 3 のスタイルを切り替えられます。</string>
     <string name="miuix_6">スマートフォンとタブレットのレイアウトとナビゲーションを改善しました。</string>
+    <string name="expand_rail">サイドバーを展開</string>
+    <string name="collapse_rail">サイドバーを折りたたむ</string>
 </resources>

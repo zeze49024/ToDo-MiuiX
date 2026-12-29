@@ -215,7 +215,10 @@ import java.time.format.DateTimeFormatter
     }
     val density=LocalDensity.current
     BoxWithConstraints(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
-        val expandedRail=maxWidth>=1100.dp && liquidGlassEnabled();val rail=maxWidth>=840.dp;val wide=rail && tab!=2;val compact=maxHeight<500.dp
+        val canExpandRail=maxWidth>=1100.dp && liquidGlassEnabled()
+        var railOpen by rememberSaveable { mutableStateOf(true) }
+        val expandedRail=canExpandRail && railOpen
+        val rail=maxWidth>=840.dp;val wide=rail && tab!=2;val compact=maxHeight<500.dp
         val keyboard=WindowInsets.ime.getBottom(density)>0
         val pane=PaneLayout(wide,compact,if(wide && !keyboard) 100.dp else 0.dp)
         SideEffect {
@@ -275,7 +278,8 @@ import java.time.format.DateTimeFormatter
             }
             val switchPage:(Int)->Unit={ index -> tab=index;recycleMode=false;showMy=false;trashDetail=null;search=false;history=false;group=null;vm.query.value=Query();date="全部日期";state="未完成";tag="";repeatOnly=false;detail=null;editor=null;adding=false;showSettings=false }
             Row(Modifier.fillMaxSize(),horizontalArrangement=Arrangement.spacedBy(if(wide) 24.dp else 0.dp)) {
-                if(rail) FloatingNavigation(haze,tab,switchPage,Modifier.width(if(expandedRail) 232.dp else 88.dp).fillMaxHeight().systemBarsPadding(),enabled=!selecting && !adding && editor==null && !motion.addButtonOwned,rail=true,expanded=expandedRail)
+                if(rail) FloatingNavigation(haze,tab,switchPage,Modifier.width(if(expandedRail) 232.dp else 88.dp).fillMaxHeight().systemBarsPadding(),enabled=!selecting && !adding && editor==null && !motion.addButtonOwned,rail=true,expanded=expandedRail,
+                    logo=settings.logo, onToggleRail=if(canExpandRail) ({railOpen=!railOpen}) else null)
                 Box(Modifier.weight(1f).fillMaxHeight().then(if(batchDeleteItems!=null || trashDeleteItems!=null || (!wide && (overlay || motion.overlayVisible))) Modifier.clearAndSetSemantics { } else Modifier)) {
                     val margin=if(wide) 32.dp else 20.dp
                     val top=WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + if(compact) 76.dp+headerExtra() else 124.dp+headerExtra()

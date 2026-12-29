@@ -6,4 +6,6 @@
     <string name="miuix_4">Redesigned the app and its interactions with MiuiX.</string>
     <string name="miuix_5">Switch between HyperOS 4 and HyperOS 3 in Settings.</string>
     <string name="miuix_6">Improved layouts and navigation on phones and tablets.</string>
+    <string name="expand_rail">Expand Sidebar</string>
+    <string name="collapse_rail">Collapse Sidebar</string>
 </resources>

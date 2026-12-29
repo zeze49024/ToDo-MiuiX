@@ -6,4 +6,6 @@
     <string name="miuix_4">基於 MiuiX 重製應用程式介面及互動體驗</string>
     <string name="miuix_5">可在設定中切換 HyperOS 4 與 HyperOS 3 介面風格</string>
     <string name="miuix_6">手機與平板裝置的版面配置及導覽體驗</string>
+    <string name="expand_rail">展開側欄</string>
+    <string name="collapse_rail">收起側欄</string>
 </resources>

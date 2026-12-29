@@ -6,4 +6,6 @@
     <string name="miuix_4">基于 MiuiX 重做应用界面及交互体验</string>
     <string name="miuix_5">HyperOS 4、HyperOS 3 两种界面风格，支持在设置中切换</string>
     <string name="miuix_6">手机与平板设备上的页面布局及导航体验</string>
+    <string name="expand_rail">展开侧栏</string>
+    <string name="collapse_rail">收起侧栏</string>
 </resources>
