@@ -3,6 +3,10 @@ package cn.local.todo.ui
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import top.yukonga.miuix.kmp.icon.symbol.Log1
+import top.yukonga.miuix.kmp.symbol.toImageVector
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.shape.CircleShape
@@ -15,8 +19,9 @@ import cn.local.todo.i18n.tr
     haze:GlassState,selected:Int,onSelected:(Int)->Unit,
     modifier:Modifier=Modifier,enabled:Boolean=true,rail:Boolean=false,expanded:Boolean=false,
 ) {
+    val tasksIcon = if (rail) Icons.Filled.TaskAlt else remember { MiuixIcons.Symbol.Log1.toImageVector() }
     val items=listOf(
-        GlassNavigationItem(Icons.Filled.TaskAlt,tr("待办")),
+        GlassNavigationItem(tasksIcon,tr("待办")),
         GlassNavigationItem(Icons.Filled.CalendarMonth,tr("日历")),
         GlassNavigationItem(Icons.Filled.Timer,tr("专注")),
         GlassNavigationItem(Icons.Filled.Folder,tr("分组")),
