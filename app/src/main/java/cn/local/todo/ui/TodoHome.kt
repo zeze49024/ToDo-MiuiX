@@ -3,7 +3,6 @@ package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
 import top.yukonga.miuix.kmp.glass.*
-import top.yukonga.miuix.kmp.theme.MiuixTheme
 
 import cn.local.todo.app
 
@@ -363,26 +362,17 @@ import java.time.format.DateTimeFormatter
                                     },modifier=Modifier.semantics {testTagsAsResourceId=true}.testTag("focus-history-button"),enabled=enabled)
                                     Spacer(Modifier.width(8.dp))
                                 }
-                                Box(Modifier.size(HeaderButtonSize).motionAnchor("menu",motion),
-                                    contentAlignment=Alignment.Center) {
-                                    val opacity by animateFloatAsState(
-                                        targetValue=if(menu) 0f else 1f,
-                                        animationSpec=tween(durationMillis=80,delayMillis=if(menu) 0 else 100),
-                                        label="menu-glyph"
-                                    )
-                                    GlassIconButton(
-                                        onClick={ if(enabled) { focusManager.clearFocus();menu=true } },
-                                        modifier=Modifier.size(HeaderButtonSize)
-                                            .glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled)
-                                            .semantics {
-                                                contentDescription=tr("更多")
-                                                if(!enabled) disabled()
-                                            },
-                                        size=HeaderButtonSize,shape=RoundGlassShape,backdrop=glassBackdrop(haze)
-                                    ) {}
-                                    Box(Modifier.graphicsLayer { alpha=opacity }) {
-                                        GlassGlyph(AppIcons.More,null,MiuixTheme.colorScheme.onSurface)
-                                    }
+                                GlassIconButton(
+                                    onClick={ if(enabled) { focusManager.clearFocus();menu=true } },
+                                    modifier=Modifier.motionAnchor("menu",motion)
+                                        .glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled)
+                                        .semantics {
+                                            contentDescription=tr("更多")
+                                            if(!enabled) disabled()
+                                        },
+                                    size=HeaderButtonSize,shape=RoundGlassShape,backdrop=glassBackdrop(haze)
+                                ) {
+                                    MoreMenuGlyph(Modifier.glassPopupAnchorContent(anchor))
                                 }
                             }
                             GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,

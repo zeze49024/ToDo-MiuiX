@@ -18,4 +18,5 @@
     <string name="m3_beta5_1">タスク詳細と新規作成のレイアウトを統一</string>
     <string name="m3_beta5_2">ヘッダーのタイトルが早く縮小する問題</string>
     <string name="m3_beta5_3">メニューを閉じるときにその他アイコンがずれる問題</string>
+    <string name="m3_beta6_menu">その他メニューの MiuiX 標準の変形アニメーションを復元</string>
 </resources>

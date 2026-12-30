@@ -18,4 +18,5 @@
     <string name="m3_beta5_1">统一待办详情与新建待办的页面布局</string>
     <string name="m3_beta5_2">顶栏标题过早收起的问题</string>
     <string name="m3_beta5_3">更多菜单收起时图标瞬移的问题</string>
+    <string name="m3_beta6_menu">恢复更多菜单的 MiuiX 原生形变动画</string>
 </resources>

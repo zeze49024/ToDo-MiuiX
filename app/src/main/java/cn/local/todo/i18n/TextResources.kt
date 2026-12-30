@@ -5,6 +5,7 @@ import cn.local.todo.R
 /** Generated from tools/locales; keys are authored copy, never user data. */
 internal object TextResources {
     val ids: Map<String,Int> = mapOf(
+        "恢复更多菜单的 MiuiX 原生形变动画" to R.string.m3_beta6_menu,
         "下调底部悬浮导航栏位置" to R.string.m3_beta5_0,
         "统一待办详情与新建待办的页面布局" to R.string.m3_beta5_1,
         "顶栏标题过早收起的问题" to R.string.m3_beta5_2,

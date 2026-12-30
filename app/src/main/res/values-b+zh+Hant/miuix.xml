@@ -18,4 +18,5 @@
     <string name="m3_beta5_1">統一待辦詳情與新增待辦的頁面配置</string>
     <string name="m3_beta5_2">頂部標題過早收合的問題</string>
     <string name="m3_beta5_3">更多選單收合時圖示瞬移的問題</string>
+    <string name="m3_beta6_menu">恢復更多選單的 MiuiX 原生形變動畫</string>
 </resources>

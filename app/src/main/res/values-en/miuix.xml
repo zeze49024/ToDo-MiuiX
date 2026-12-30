@@ -18,4 +18,5 @@
     <string name="m3_beta5_1">Aligned Task Details with the New Task layout</string>
     <string name="m3_beta5_2">The header title collapsed too early</string>
     <string name="m3_beta5_3">The More icon jumped when the menu closed</string>
+    <string name="m3_beta6_menu">Restored the native MiuiX transform animation for the More menu</string>
 </resources>

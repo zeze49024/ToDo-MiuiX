@@ -198,8 +198,14 @@ import java.time.format.DateTimeFormatter
                     val timeText=if(overdue) overdueText(now-item.due) else compactTime(task)
                     val timeStyle=AppType.cardTime
                     val lineBox=with(androidx.compose.ui.platform.LocalDensity.current) { timeStyle.lineHeight.toDp() }
+                    // MiSans digits and CJK ink sit above the centre of the first line box.
+                    val opticalLift=with(androidx.compose.ui.platform.LocalDensity.current) {
+                        if(cn.local.todo.i18n.Localizer.locale.language=="en") 0.dp
+                        else timeStyle.fontSize.toDp() * 0.10f
+                    }
                     Box(Modifier.height(lineBox),contentAlignment=Alignment.Center) {
-                        Icon(if(overdue) AppIcons.Schedule else AppIcons.OnThisDay,null,Modifier.size(lineBox*0.8f),tint=timeColor)
+                        Icon(if(overdue) AppIcons.Schedule else AppIcons.OnThisDay,null,
+                            Modifier.size(lineBox*0.8f).offset(y = -opticalLift),tint=timeColor)
                     }
                     // Prefer wrapping a range between its endpoints on narrow,
                     // enlarged-text cards; expose the original time to readers.
