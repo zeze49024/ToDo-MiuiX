@@ -60,7 +60,9 @@ import androidx.compose.ui.unit.dp
 @Composable fun AppIconButton(onClick: ()->Unit,modifier: Modifier=Modifier,enabled: Boolean=true,
     colors: IconButtonColors=IconButtonDefaults.iconButtonColors(),interactionSource: MutableInteractionSource?=null,
     content: @Composable ()->Unit) {
-    top.yukonga.miuix.kmp.basic.IconButton(onClick,modifier,enabled,content=content)
+    top.yukonga.miuix.kmp.glass.GlassIconButton(
+        onClick={if(enabled) onClick()},backdrop=glassBackdrop(LocalGlassState.current),
+        modifier=if(enabled) modifier else modifier.alpha(.38f).semantics {disabled()},content=content)
 }
 
 @Composable fun AppSwitch(checked: Boolean,onCheckedChange: ((Boolean)->Unit)?,modifier: Modifier=Modifier,enabled: Boolean=true) {

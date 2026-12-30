@@ -50,7 +50,7 @@ fun LazyListScope.calendarAgenda(items: List<Occurrence>,day: LocalDate,onOpen: 
                 IconTile(Icons.Outlined.EventAvailable)
                 Text(tr("这一天还没有安排"),style=AppType.cardTitle)
                 Text(tr("留一点时间给自己，也可以安排新的待办"),style=AppType.caption,color=LocalExtra.current.secondary)
-                AppTextButton(onAdd) { Text(tr("为这天添加待办"),style=AppType.groupLabel) }
+
             }
         }
     }

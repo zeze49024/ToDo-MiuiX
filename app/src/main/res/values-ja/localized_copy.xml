@@ -472,7 +472,7 @@
     <string name="copy_4e50faa62a4e" formatted="false">"お気に入りの本の数ページを読んでください"</string>
     <string name="copy_12502c5616ef" formatted="false">"毎日自分のための時間を確保しましょう。"</string>
     <string name="copy_3e4ccd99921d" formatted="false">"デモ インターフェイスはまだ準備ができていません。この手順をもう一度実行してください。"</string>
-    <string name="copy_698d7282876d" formatted="false">"新しい ToDo を開始するには、右下隅にある色ガラスのボタンをクリックします。"</string>
+    <string name="copy_698d7282876d" formatted="false">"タスク画面の右上の＋をタップして、タスクを作成します。"</string>
     <string name="copy_a5c28d4dd63d" formatted="false">"タイトルを入力し、やりたいことを簡潔に書きます。"</string>
     <string name="copy_da740494c9a6" formatted="false">"期日と時刻を設定します。例: 明日の 18:00。"</string>
     <string name="copy_80a3e829ef86" formatted="false">"リマインダー時間を拡張し、期限切れの 10 分前にリマインダーを設定します。"</string>

@@ -2,6 +2,8 @@
 package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
+import top.yukonga.miuix.kmp.basic.TopAppBar as HomeTopAppBar
+import top.yukonga.miuix.kmp.glass.*
 
 import cn.local.todo.app
 
@@ -86,7 +88,7 @@ import java.time.format.DateTimeFormatter
         if(guide==null && !adding && editor==null && !motion.overlayVisible) vm.clearEditor()
     }
     var detail by rememberSaveable(stateSaver=saver) { mutableStateOf<Occurrence?>(null) };var delete by remember { mutableStateOf<Occurrence?>(null) }
-    var search by rememberSaveable { mutableStateOf(false) };var menu by remember { mutableStateOf(false) };var filters by remember { mutableStateOf(false) }
+    val search=query.text.isNotBlank();var menu by remember { mutableStateOf(false) };var filters by remember { mutableStateOf(false) }
     var history by rememberSaveable { mutableStateOf(false) };var state by rememberSaveable { mutableStateOf("未完成") }
     var date by rememberSaveable { mutableStateOf("全部日期") };var sort by rememberSaveable { mutableStateOf("截止时间") }
     var repeatOnly by rememberSaveable { mutableStateOf(false) };var tag by rememberSaveable { mutableStateOf("") }
@@ -162,7 +164,7 @@ import java.time.format.DateTimeFormatter
             onOpened();vm.widgetRequest.value=null;return@LaunchedEffect
         }
         if(route.kind=="DETAIL") { showSettings=false;adding=false;editor=null;detail=withContext(Dispatchers.IO) { vm.repo.dao.occurrence(route.taskId)?.takeIf { it.state!="DELETED" } };onOpened();vm.widgetRequest.value=null;return@LaunchedEffect }
-        vm.exitSelection();search=false;history=false;group=null;detail=null;editor=null;adding=false;showSettings=false
+        vm.exitSelection();history=false;group=null;detail=null;editor=null;adding=false;showSettings=false
         state="未完成";date="全部日期";tag="";repeatOnly=false;tab=0
         vm.query.value=Query(category=route.category)
         when(route.kind) {
@@ -240,7 +242,7 @@ import java.time.format.DateTimeFormatter
             val groupPage=if(tab==3 && group!=null) MotionPage("group",name=group,groupKind=grouping) else null
             @Composable fun destinationPage(page: MotionPage) {
                 when(page.kind) {
-                    "my"->PersonalPage(vm,{ showMy=false },{ showMy=false;tab=0;recycleMode=true;history=false;search=false;vm.exitSelection();vm.query.value=Query() },{ section ->
+                    "my"->PersonalPage(vm,{ showMy=false },{ showMy=false;tab=0;recycleMode=true;history=false;vm.exitSelection();vm.query.value=Query() },{ section ->
                         settingsInitial=section;settingSection=section?:"外观";showSettings=true
                     },onOpen={openTask(it)})
                     "trash-detail"->trashEntries.firstOrNull { it.occurrenceId==page.name }?.let { entry -> RecycleDetails(vm,entry,{ trashDetail=null },{ trashDeleteItems=listOf(entry) }) }
@@ -276,13 +278,16 @@ import java.time.format.DateTimeFormatter
                     }
                 }
             }
-            val switchPage:(Int)->Unit={ index -> tab=index;recycleMode=false;showMy=false;trashDetail=null;search=false;history=false;group=null;vm.query.value=Query();date="全部日期";state="未完成";tag="";repeatOnly=false;detail=null;editor=null;adding=false;showSettings=false }
+            val switchPage:(Int)->Unit={ index -> tab=index;recycleMode=false;showMy=false;trashDetail=null;history=false;group=null;vm.query.value=Query();date="全部日期";state="未完成";tag="";repeatOnly=false;detail=null;editor=null;adding=false;showSettings=false }
             Row(Modifier.fillMaxSize(),horizontalArrangement=Arrangement.spacedBy(if(wide) 24.dp else 0.dp)) {
                 if(rail) FloatingNavigation(haze,tab,switchPage,Modifier.width(if(expandedRail) 232.dp else 88.dp).fillMaxHeight().systemBarsPadding(),enabled=!selecting && !adding && editor==null && !motion.addButtonOwned,rail=true,expanded=expandedRail,
                     logo=settings.logo, onToggleRail=if(canExpandRail) ({railOpen=!railOpen}) else null)
                 Box(Modifier.weight(1f).fillMaxHeight().then(if(batchDeleteItems!=null || trashDeleteItems!=null || (!wide && (overlay || motion.overlayVisible))) Modifier.clearAndSetSemantics { } else Modifier)) {
                     val margin=if(wide) 32.dp else 20.dp
-                    val top=WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + if(compact) 76.dp+headerExtra() else 124.dp+headerExtra()
+                    val showSearch=tab!=2 && !showSettings && !selecting
+                    var headerHeight by remember(tab,showSearch,selecting,wide) { mutableStateOf(0) }
+                    val top=if(headerHeight>0) with(density){headerHeight.toDp()}+8.dp
+                        else WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+if(showSearch) 132.dp else 72.dp
                     val bottom=WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()+112.dp+headerExtra()+companionSpace+if(selecting && largeText()) 112.dp else 0.dp
                     GlassSource(haze,Modifier.fillMaxSize().cardBackdrop()) {
                         MotionContent(tab,Modifier.fillMaxSize(),direction={ from,to -> if(to>from) 1 else -1 }) { visibleTab ->
@@ -315,32 +320,55 @@ import java.time.format.DateTimeFormatter
                     }
                     }
                     }
-                    PageTopGradient()
-                    Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start=margin,end=margin,top=if(compact) 4.dp else 24.dp,bottom=8.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-                        if(selecting) BatchHeader(selection.ids.size,matchingIds.isNotEmpty() && selection.ids.containsAll(matchingIds),!batchBusy,selectionReady,
-                            { vm.selectAll(matchingIds) },{ vm.exitSelection();batchDeleteItems=null;trashDeleteItems=null }) else {
-                        if(tab==2) Text(tr("专注"),Modifier.weight(1f),style=if(compact) AppType.sheetTitle else AppType.pageTitle) else SearchHeader(if(showSettings) tr("设置") else if(recycleMode && tab==0) tr("回收站") else if(history) tr("完成历史") else listOf(tr("待办"),tr("日历"),tr("专注"),tr("分组"))[tab],
-                            if(compact) AppType.sheetTitle else AppType.pageTitle,search,query.text,
-                            { vm.query.value=query.copy(text=it,limit=100) },{ search=!search;vm.query.value=Query() },Modifier.weight(1f),
-                            enabled=!adding && editor==null,
-                            focusAllowed=!overlay && !motion.overlayVisible && !menu && !filters && !newGroup && delete==null)
-                        if(tab==2 && !showSettings) GlassButton(Icons.Outlined.History,tr("专注记录"),{
-                            context.startActivity(android.content.Intent(context,cn.local.todo.focus.FocusHistoryActivity::class.java))
-                        },modifier=Modifier.semantics {testTagsAsResourceId=true}.testTag("focus-history-button"),enabled=!adding && editor==null)
-                        Box {
-                            GlassButton(Icons.Outlined.MoreHoriz,tr("更多"),{
-                                if(search) { keyboardController?.hide();focusManager.clearFocus() }
-                                menu=true
-                            },modifier=Modifier.motionAnchor("menu",motion),enabled=!adding && editor==null)
-                            MoreActionsMenu(menu,{menu=false},haze,history,!recycleMode && tab!=2,
+                    val anchor=rememberGlassPopupAnchor()
+                    val enabled=!adding && editor==null && !motion.addButtonOwned
+                    val caption=when {
+                        showSettings -> tr("设置")
+                        recycleMode && tab==0 -> tr("回收站")
+                        history -> tr("完成历史")
+                        else -> listOf(tr("待办"),tr("日历"),tr("专注"),tr("分组"))[tab]
+                    }
+                    Column(Modifier.fillMaxWidth().onSizeChanged { headerHeight=it.height }
+                        .background(MaterialTheme.colorScheme.background)) {
+                        if(selecting) Row(Modifier.statusBarsPadding().padding(horizontal=margin,vertical=8.dp),
+                            verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
+                            BatchHeader(selection.ids.size,matchingIds.isNotEmpty() && selection.ids.containsAll(matchingIds),!batchBusy,selectionReady,
+                                { vm.selectAll(matchingIds) },{ vm.exitSelection();batchDeleteItems=null;trashDeleteItems=null })
+                        } else {
+                            val actions:@Composable RowScope.()->Unit={
+                                if(tab==0 && !showSettings && !recycleMode && !history) {
+                                    GlassButton(Icons.Outlined.Add,tr("新增待办"),{
+                                        focusManager.clearFocus();startAdd()
+                                    },modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("add-glass-button")
+                                        .motionAnchor("add",motion).featureGuideAnchor("add")
+                                        .graphicsLayer { alpha=if(motion.addButtonOwned) 0f else 1f },
+                                        enabled=enabled,haptic=true)
+                                    Spacer(Modifier.width(8.dp))
+                                }
+                                if(tab==2 && !showSettings) {
+                                    GlassButton(Icons.Outlined.History,tr("专注记录"),{
+                                        context.startActivity(android.content.Intent(context,cn.local.todo.focus.FocusHistoryActivity::class.java))
+                                    },modifier=Modifier.semantics {testTagsAsResourceId=true}.testTag("focus-history-button"),enabled=enabled)
+                                    Spacer(Modifier.width(8.dp))
+                                }
+                                GlassButton(Icons.Outlined.MoreHoriz,tr("更多"),{
+                                    focusManager.clearFocus();menu=true
+                                },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,24.dp,floating=true),enabled=enabled)
+                            }
+                            if(liquidGlassEnabled()) GlassTopAppBar(title=caption,isContentScrolled=true,expandable=!compact && !wide,
+                                backdrop=glassBackdrop(haze),actions=actions)
+                            else HomeTopAppBar(title=caption,expandable=!compact && !wide,actions=actions)
+                            if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
+                                vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
+                            },Modifier.padding(horizontal=margin).padding(bottom=6.dp))
+                        }
+                    }
+                    MoreActionsMenu(menu,{menu=false},haze,history,!recycleMode && tab!=2,anchor=anchor,
                                 onMy={menu=false;motion.from("menu");showMy=true},
                                 onFilter={menu=false;filters=true},
                                 onHistory={menu=false;recycleMode=false;history=!history;tab=0;state="未完成";vm.query.value=Query();date="全部日期";tag="";repeatOnly=false},
                                 onGroups={menu=false;motion.from("menu");settingsInitial="分类与标签";settingSection="分类与标签";showSettings=true},
                                 onSettings={menu=false;motion.from("menu");settingsInitial=null;settingSection="外观";showSettings=true})
-                        }
-                        }
-                    }
                 }
                 if(wide) Box(Modifier.weight(1f).fillMaxHeight()) {
                     idlePane()
@@ -350,8 +378,6 @@ import java.time.format.DateTimeFormatter
                 }
             }
             if(!wide) GroupPagePortal(groupPage,motion,Modifier.fillMaxSize().then(if(destination!=null || detail!=null || motion.activePortals["card"]==true) Modifier.clearAndSetSemantics { } else Modifier)) { destinationPage(it) }
-            val menuDim by animateFloatAsState(if(menu) .08f else 0f,tween(180),label="Menu backdrop")
-            if(menuDim>0f) Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha=menuDim)).clickable { menu=false }.clearAndSetSemantics { })
             val navigationAlpha by animateFloatAsState(if(!wide && motion.addButtonOwned && adding) 0f else 1f,tween(120),label="Navigation behind expanding button")
             // Keep the origin's layout fixed until the surface returns. The
             // portal owns its visual, preventing a second button or a gap.
@@ -363,9 +389,8 @@ import java.time.format.DateTimeFormatter
                     activeFocus?.takeIf {it.active()}?.let {focus->FocusCompanion(context.app.focus,focus,Modifier.fillMaxWidth().onSizeChanged {companionHeight=with(density) {it.height.toDp()}}) {message->scope.launch {snack.showSnackbar(message)}}}
                 }
             }
-            AnimatedVisibility(!selecting && (!overlay || wide || motion.addButtonOwned) && !keyboard,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180))+slideInVertically(tween(180)) { it/8 },exit=fadeOut(tween(120))) { Row(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(horizontal=20.dp,vertical=14.dp).then(if(rail) Modifier else Modifier.widthIn(max=560.dp)).fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp,Alignment.End),verticalAlignment=Alignment.CenterVertically) {
-                if(!rail) FloatingNavigation(haze,tab,switchPage,Modifier.weight(1f).graphicsLayer { alpha=navigationAlpha }.then(if(!wide && motion.addButtonOwned) Modifier.clearAndSetSemantics { } else Modifier),enabled=!adding && editor==null && !motion.addButtonOwned)
-                GlassButton(Icons.Outlined.Add,tr("新增待办"),{ startAdd() },modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("add-glass-button").motionAnchor("add",motion).featureGuideAnchor("add").graphicsLayer { alpha=if(motion.addButtonOwned) 0f else 1f }.then(if(motion.addButtonOwned) Modifier.clearAndSetSemantics { } else Modifier),enabled=!adding && editor==null && !motion.addButtonOwned,size=56.dp,tone=GlassTone.Blue,haptic=true)
+            AnimatedVisibility(!rail && !selecting && (!overlay || motion.addButtonOwned) && !keyboard,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180))+slideInVertically(tween(180)) { it/8 },exit=fadeOut(tween(120))) { Row(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(horizontal=20.dp,vertical=14.dp).widthIn(max=560.dp).fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp,Alignment.End),verticalAlignment=Alignment.CenterVertically) {
+                FloatingNavigation(haze,tab,switchPage,Modifier.weight(1f).graphicsLayer { alpha=navigationAlpha }.then(if(!wide && motion.addButtonOwned) Modifier.clearAndSetSemantics { } else Modifier),enabled=!adding && editor==null && !motion.addButtonOwned)
             }
             }
             AnimatedVisibility(selecting,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180)),exit=fadeOut(tween(120))) {
@@ -392,7 +417,8 @@ import java.time.format.DateTimeFormatter
             if(busy || batchBusy) LinearProgressIndicator(Modifier.align(Alignment.TopCenter).fillMaxWidth())
             BackHandler(enabled=LocalBackNavigationEnabled.current && !selecting && !overlay && trashDeleteItems==null && (search || history || group!=null || recycleMode)) {
                 if(search && keyboard) { keyboardController?.hide();focusManager.clearFocus() }
-                else { search=false;history=false;group=null;recycleMode=false;vm.query.value=Query() }
+                else if(search) vm.query.value=query.copy(text="")
+                else { history=false;group=null;recycleMode=false;vm.query.value=Query() }
             }
             BackHandler(enabled=LocalBackNavigationEnabled.current && selecting && trashDeleteItems==null) { if(!batchBusy) { vm.exitSelection();batchDeleteItems=null;trashDeleteItems=null } }
             batchDeleteItems?.let { selected -> BatchDeleteDialog(selected,haze,!batchBusy,{ batchDeleteItems=null },{
@@ -474,7 +500,7 @@ import java.time.format.DateTimeFormatter
         LaunchedEffect(items.size) { val info=grid.layoutInfo;if(info.totalItemsCount>0 && (info.visibleItemsInfo.maxOfOrNull { it.index }?:0)>=info.totalItemsCount-5) loadMore?.invoke() }
         LazyVerticalStaggeredGrid(state=grid,columns=StaggeredGridCells.Fixed(adaptiveCardColumns(maxWidth)),modifier=Modifier.fillMaxSize(),contentPadding=PaddingValues(start=margin,end=margin,top=top,bottom=bottom),horizontalArrangement=Arrangement.spacedBy(12.dp),verticalItemSpacing=12.dp) {
             if(header!=null) item(span=StaggeredGridItemSpan.FullLine) { Column(Modifier.onSizeChanged { headerHeight=with(density) { it.height.toDp() } }) { header() } }
-            if(items.isEmpty()) item(span=StaggeredGridItemSpan.FullLine) { Box(Modifier.fillMaxWidth().heightIn(min=emptyHeight),contentAlignment=Alignment.Center) { EmptyState(emptyTitle,emptyDescription,action=if(multiSelect) null else tr("新增待办"),onAction=onAdd) } }
+            if(items.isEmpty()) item(span=StaggeredGridItemSpan.FullLine) { Box(Modifier.fillMaxWidth().heightIn(min=emptyHeight),contentAlignment=Alignment.Center) { EmptyState(emptyTitle,emptyDescription) } }
             groups.forEach { (label,rows) ->
                 if(label.isNotBlank()) item(key="group:$label",span=StaggeredGridItemSpan.FullLine) { SectionHeading(tr(label),rows.size,label=="逾期") }
                 items(rows,key={ it.id }) { item -> TaskRow(item,now,modifier=Modifier.animateItem(fadeInSpec=tween(240),placementSpec=AppMotion.placement(),fadeOutSpec=tween(200)),selected=item.id==selectedId,onOpen={ onOpen(item) },onComplete={ onComplete(item) },multiSelect=multiSelect,checked=item.id in checkedIds,selectionLocked=selectionLocked,onSelect={ onSelect(item) },onLongPress=onLongPress?.let { { it(item) } }) }

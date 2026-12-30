@@ -69,7 +69,7 @@ import top.yukonga.miuix.kmp.theme.MiuixTheme
 }
 
 @Composable private fun RailToggleButton(expanded:Boolean,onClick:()->Unit) {
-    IconButton(onClick=onClick,modifier=Modifier.size(48.dp)) {
+    AppIconButton(onClick=onClick,modifier=Modifier.size(48.dp)) {
         Icon(if(expanded) Icons.Filled.MenuOpen else Icons.Filled.Menu,
             stringResource(if(expanded) R.string.collapse_rail else R.string.expand_rail),
             modifier=Modifier.size(24.dp),tint=MiuixTheme.colorScheme.onSurface)

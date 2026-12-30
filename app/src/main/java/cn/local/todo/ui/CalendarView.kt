@@ -1,6 +1,7 @@
 package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
+import top.yukonga.miuix.kmp.blur.layerBackdrop
 
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
@@ -63,9 +64,18 @@ import java.util.Locale
 
 @Composable internal fun CalendarControls(month: Boolean,onMode: (Boolean)->Unit,onToday: ()->Unit) {
     FlowRow(Modifier.fillMaxWidth(),verticalArrangement=Arrangement.spacedBy(8.dp),horizontalArrangement=Arrangement.SpaceBetween) {
-        GlassCapsuleTabs(LocalGlassState.current,if(month) 0 else 1,{ onMode(it==0) },
-            listOf(CapsuleTab(tr("月"),tag="calendar-mode-month"),CapsuleTab(tr("周"),tag="calendar-mode-week")),
-            Modifier.width(136.dp).semantics { testTagsAsResourceId=true }.testTag("calendar-mode-switch"),minHeight=48.dp)
+        // The calendar sits inside the page recording layer. Never sample that layer from itself.
+        val track=if(glassRendering()!=GlassRendering.SOLID) top.yukonga.miuix.kmp.blur.rememberLayerBackdrop(
+            backgroundColor=MaterialTheme.colorScheme.background) else null
+        val labels=listOf(tr("月"),tr("周"))
+        val selected=if(month) 0 else 1
+        val modeModifier=Modifier.width(136.dp).semantics {testTagsAsResourceId=true}.testTag("calendar-mode-switch")
+        val choose:(Int)->Unit={onMode(it==0)}
+        if(track!=null) Box(modeModifier) {
+            Box(Modifier.matchParentSize().layerBackdrop(track).background(MaterialTheme.colorScheme.background))
+            top.yukonga.miuix.kmp.glass.GlassSegmentedTabRow(labels,selected,choose,track,Modifier.fillMaxWidth())
+        }
+        else top.yukonga.miuix.kmp.basic.TabRow(labels,selected,choose,modeModifier)
         @Composable fun todayAction() {
             AppTextButton(onToday,Modifier.heightIn(min=48.dp).semantics { testTagsAsResourceId=true }.testTag("calendar-today"),contentPadding=PaddingValues(horizontal=16.dp,vertical=10.dp)) {
                 Icon(Icons.Outlined.Today,null,Modifier.size(17.dp));Spacer(Modifier.width(6.dp));Text(tr("今天"),style=AppType.groupLabel)

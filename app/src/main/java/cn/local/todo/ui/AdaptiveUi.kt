@@ -47,10 +47,11 @@ private val LocalMeasuredPageTop=compositionLocalOf<Dp?> { null }
     val tint=when { !enabled->LocalExtra.current.tertiary; tone==GlassTone.Blue->palette.onPrimary
         tone==GlassTone.Red->palette.error;else->palette.onSurface }
     val glyph:@Composable ()->Unit={ Icon(icon,label,Modifier.size(if(size>48.dp) 28.dp else 24.dp),tint=tint) }
-    if(liquidGlassEnabled() && enabled) top.yukonga.miuix.kmp.glass.GlassIconButton(
-        onClick=click,modifier=modifier.size(size),size=size,fill=fill,
+    val button=modifier.size(size).then(if(enabled) Modifier else Modifier.semantics { disabled() })
+    top.yukonga.miuix.kmp.glass.GlassIconButton(
+        onClick={ if(enabled) click() },modifier=button,size=size,
+        fill=if(tone==GlassTone.Blue) fill else top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaults.buttonFill(),
         backdrop=if(tone==GlassTone.Blue) null else glassBackdrop(LocalGlassState.current),content=glyph)
-    else top.yukonga.miuix.kmp.basic.IconButton(click,modifier.size(size),enabled=enabled,backgroundColor=fill,cornerRadius=size/2,content=glyph)
 }
 
 enum class PageNavigation { Back, Cancel }
@@ -84,7 +85,7 @@ enum class PageNavigation { Back, Cancel }
             }.then(chromeModifier)
             val actions:@Composable RowScope.()->Unit={if(action!=null) Box(Modifier.widthIn(max=144.dp)) {action()}}
             if(liquidGlassEnabled()) top.yukonga.miuix.kmp.glass.GlassTopAppBar(
-                title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
+                isContentScrolled=true,title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)
             else top.yukonga.miuix.kmp.basic.TopAppBar(title=caption,modifier=bar,expandable=expand,
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)

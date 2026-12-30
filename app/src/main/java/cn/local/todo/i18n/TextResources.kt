@@ -484,7 +484,7 @@ internal object TextResources {
         "读几页喜欢的书" to R.string.copy_4e50faa62a4e,
         "每天留一点时间给自己。" to R.string.copy_12502c5616ef,
         "演示界面尚未准备好，请重播本步骤。" to R.string.copy_3e4ccd99921d,
-        "点击右下角的彩色玻璃按钮，开始新建待办。" to R.string.copy_698d7282876d,
+        "点击待办页右上角的加号，新建待办。" to R.string.copy_698d7282876d,
         "填写标题，简洁地写下要做的事。" to R.string.copy_a5c28d4dd63d,
         "设置截止日期和时间。示例：明天 18:00。" to R.string.copy_da740494c9a6,
         "展开提醒时间，设置到期前 10 分钟提醒。" to R.string.copy_80a3e829ef86,

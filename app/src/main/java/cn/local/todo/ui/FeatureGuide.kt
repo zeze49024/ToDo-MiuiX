@@ -109,7 +109,7 @@ class FeatureGuideSession(val replay: Boolean) {
         elapsed = 0f; error = null
         when (progress.step) {
             0 -> {
-                focus("add", tr("点击右下角的彩色玻璃按钮，开始新建待办。"))
+                focus("add", tr("点击待办页右上角的加号，新建待办。"))
                 delay(1000); tap(); action(add)
                 focus("title", tr("填写标题，简洁地写下要做的事。"))
                 val title = tr("下班后去散步")

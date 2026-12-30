@@ -2,6 +2,7 @@
 package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
+import top.yukonga.miuix.kmp.preference.ArrowPreference as HomeArrowPreference
 import androidx.compose.ui.semantics.clearAndSetSemantics
 
 import android.content.Intent
@@ -76,7 +77,12 @@ import kotlinx.coroutines.*
                         vm.messages.emit(tr("已切换为 {0} · {1}" ,logo.name,logo.title))
                     } }
                     ContentSection(tr("主题"),Icons.Outlined.Palette) {
-                        FormChoice(tr("显示模式"),listOf(tr("跟随系统"),"浅色","深色"),when(settings.theme) { "LIGHT"->"浅色";"DARK"->"深色";else->tr("跟随系统") }) { value -> vm.setting { it.copy(theme=when(value) { "浅色"->"LIGHT";"深色"->"DARK";else->"SYSTEM" }) } }
+                        val modes=listOf("SYSTEM","LIGHT","DARK")
+                        top.yukonga.miuix.kmp.preference.OverlayDropdownPreference(
+                            items=listOf(tr("跟随系统"),tr("浅色"),tr("深色")),
+                            selectedIndex=modes.indexOf(settings.theme).coerceAtLeast(0),
+                            title=tr("显示模式"),enabled=!busy,insideMargin=PaddingValues(vertical=12.dp),
+                            onSelectedIndexChange={ index->vm.setting { it.copy(theme=modes[index]) } })
                     }
                     ContentSection(tr("文字与颜色"),Icons.Outlined.TextFields) {
                         DetailValue(tr("字号"),tr("跟随设备系统设置"))
@@ -218,7 +224,11 @@ private fun settingsIcon(title: String)=when(title) {
                 Text(label,Modifier.padding(start=8.dp),style=AppType.sectionLabel,color=LocalExtra.current.secondary)
                 FormCard { Column { titles.filter {it in settingsSections}.forEachIndexed { index,title ->
                     if(index>0) FormDivider()
-                    ActionRow(tr(title),icon=settingsIcon(title),value=if(selected==title) tr("当前") else null,onClick={ onSelect(title) },selected=selected==title)
+                    HomeArrowPreference(
+                        title=tr(title),insideMargin=PaddingValues(vertical=12.dp),
+                        startAction={ Box(Modifier.padding(end=12.dp)) { IconTile(settingsIcon(title)) } },
+                        endActions={ if(selected==title) Text(tr("当前"),color=MaterialTheme.colorScheme.primary) },
+                        onClick={onSelect(title)})
                 } } }
             }
         }

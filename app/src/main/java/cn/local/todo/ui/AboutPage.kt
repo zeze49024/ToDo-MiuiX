@@ -25,6 +25,10 @@ import cn.local.todo.app
 
 internal data class AboutChange(val kind: String,val text: String,val issue: String="")
 internal val currentAboutChanges get()=listOf(
+    AboutChange("优化",tr("主页顶栏、新建待办入口及搜索布局")),
+    AboutChange("优化",tr("更多菜单、圆形图标按钮及日历月周切换")),
+    AboutChange("优化",tr("设置页面布局及交互体验")))
+private val firstMiuixChanges get()=listOf(
     AboutChange("重制",tr("基于 MiuiX 重做应用界面及交互体验")),
     AboutChange("新增",tr("HyperOS 4、HyperOS 3 两种界面风格，支持在设置中切换")),
     AboutChange("优化",tr("手机与平板设备上的页面布局及导航体验")))
@@ -35,6 +39,7 @@ private val stable202Changes get()=listOf(
 internal data class AboutRelease(val version: String,val tag: String,val changes: List<AboutChange>)
 /** The current version is separate; keep only the five most recent historical versions. */
 internal val historicalAboutReleases get()=listOf(
+    AboutRelease("3.0.0-beta1","about-300-beta1",firstMiuixChanges),
     AboutRelease("2.0.2","about-202-release",stable202Changes),
     AboutRelease("2.0.2-beta2","about-202-beta2-release",listOf(AboutChange("优化",tr("“专注设置”页面布局")),AboutChange("优化",tr("专注过程中在应用主页的体现")))),
     AboutRelease("2.0.2-beta1","about-202-beta1-release",listOf(AboutChange("优化",tr("“专注”功能")))),

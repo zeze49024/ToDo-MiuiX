@@ -140,7 +140,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
                 val y=(it.center.y-h/2).coerceIn(0f,host.height-h)
                 Rect(x,y,x+w,y+h)
             }
-            val startRadius=with(density) { (if(originKey=="add") 28.dp else 24.dp).toPx() }
+            val startRadius=with(density) { 24.dp.toPx() }
             val moving by remember { derivedStateOf { progress.value<.999f } }
             val background=MaterialTheme.colorScheme.background
             val sourceColor=if(originKey?.startsWith("card:")==true) MaterialTheme.colorScheme.surface else background
@@ -180,7 +180,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
 ) {
     val density=LocalDensity.current
     val background=MaterialTheme.colorScheme.background
-    val iconColor=MaterialTheme.colorScheme.primary
+    val iconColor=MaterialTheme.colorScheme.onSurface
     val dark=LocalExtra.current.dark
     val ice=if(dark) Color(0xFF9AC7FF) else Color(0xFFAFD5FF)
     val pageHaze=rememberGlassState()
@@ -188,7 +188,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
     val shape=RoundedCornerShape(buttonRadius*(1f-progress.value))
     val solid=((progress.value-.06f)/.50f).coerceIn(0f,1f)
     val opaque=usesSolidGlassBackground()
-    val startFill=solidGlassColor(GlassTone.Blue)
+    val startFill=solidGlassColor(GlassTone.Neutral)
     // Empty areas consume input too. On reverse, no outgoing control can run
     // twice or leak a click into the retained list.
     Box(Modifier.fillMaxSize().pointerInput(Unit) {
@@ -202,7 +202,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
             spotShadowColor=Color.Black.copy(alpha=if(dark) .20f else .12f)
         }) {
             if(opaque) Box(Modifier.matchParentSize().background(lerp(startFill,background,solid)))
-            if(solid<1f) Glass(LocalGlassState.current,shape,Modifier.matchParentSize().graphicsLayer { alpha=1f-solid },light=.12f*(1f-progress.value),tone=GlassTone.Blue) { }
+            if(solid<1f) Glass(LocalGlassState.current,shape,Modifier.matchParentSize().graphicsLayer { alpha=1f-solid },light=.12f*(1f-progress.value),tone=GlassTone.Neutral) { }
             Box(Modifier.matchParentSize().background(background.copy(alpha=solid)))
             Layout(modifier=Modifier.fillMaxSize().then(if(closing || progress.value<.95f) Modifier.clearAndSetSemantics { }.pointerInput(Unit) {
                 awaitPointerEventScope { while(true) { awaitPointerEvent(PointerEventPass.Initial).changes.forEach { it.consume() } } }
