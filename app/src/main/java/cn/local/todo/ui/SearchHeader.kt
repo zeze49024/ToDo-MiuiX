@@ -126,7 +126,7 @@ import androidx.compose.ui.unit.*
                 key(expanded) {
                 // The morphing capsule already owns the material. Its action must
                 // stay a plain hit target, otherwise LiquidGlass draws a second circle.
-                AppIconButton({ activation++;onToggle() },Modifier.align(Alignment.CenterEnd).size(48.dp)
+                AppIconButton({ activation++;onToggle() },Modifier.align(Alignment.CenterEnd).size(HeaderButtonSize)
                     .semantics { contentDescription=if(expanded) tr("关闭搜索") else tr("搜索待办") }.testTag("search-toggle"),
                     enabled=enabled,interactionSource=interaction,
                     colors=IconButtonDefaults.iconButtonColors(containerColor=Color.Transparent)) {

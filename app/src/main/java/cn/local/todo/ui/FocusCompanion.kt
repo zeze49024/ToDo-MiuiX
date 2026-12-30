@@ -50,8 +50,8 @@ import kotlinx.coroutines.*
                 AppIconButton({
                     if(!busy) {busy=true;scope.launch {try {if(paused)manager.resume(state.token) else manager.pause(state.token)}
                         catch(e: CancellationException) {throw e} catch(e: Exception) {onError(e.message?:tr("操作失败，请重试"))} finally {busy=false}}}
-                },Modifier.size(48.dp).testTag("focus-companion-pause"),enabled=!busy) {
-                    Icon(if(paused) Icons.Outlined.PlayArrow else Icons.Outlined.Pause,if(paused) tr("继续") else tr("暂停"),Modifier.size(20.dp),tint=accent)
+                },Modifier.size(HeaderButtonSize).testTag("focus-companion-pause"),enabled=!busy) {
+                    GlassGlyph(if(paused) Icons.Outlined.PlayArrow else Icons.Outlined.Pause,if(paused) tr("继续") else tr("暂停"),tint=accent)
                 }
             }
         }

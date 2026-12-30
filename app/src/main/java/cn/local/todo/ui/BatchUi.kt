@@ -43,14 +43,21 @@ import cn.local.todo.ui.GlassState
     return angle.asState()
 }
 
-@Composable fun RowScope.BatchHeader(count: Int, allSelected: Boolean, enabled: Boolean, ready: Boolean, onAll: () -> Unit, onCancel: () -> Unit) {
-    GlassButton(Icons.Outlined.Close, tr("退出多选"), onCancel, enabled = enabled)
-    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-        Text(tr("已选 {0} 项" ,count), modifier=Modifier.semantics { liveRegion=LiveRegionMode.Polite }, style = AppType.sheetTitle, maxLines = if(largeText()) 3 else 1, overflow = TextOverflow.Ellipsis)
-        Text(if(ready) tr("长按多选 · 点击切换选择") else tr("正在加载完整筛选结果…"), style = AppType.caption,
-            color = LocalExtra.current.secondary, maxLines = if(largeText()) 3 else 1, overflow = TextOverflow.Ellipsis)
-    }
-    AppTextButton(onAll, enabled = enabled && ready, modifier = Modifier.semantics { testTagsAsResourceId=true }.testTag("batch-all")) { Text(if(allSelected) tr("取消全选") else tr("全选")) }
+@Composable fun BatchHeader(count: Int, allSelected: Boolean, enabled: Boolean, ready: Boolean, onAll: () -> Unit, onCancel: () -> Unit) {
+    top.yukonga.miuix.kmp.glass.GlassTopAppBar(
+        title=tr("已选 {0} 项",count),
+        subtitle=if(ready) tr("长按多选 · 点击切换选择") else tr("正在加载完整筛选结果…"),
+        modifier=Modifier.semantics { liveRegion=LiveRegionMode.Polite },
+        expandable=false,isContentScrolled=true,backdrop=glassBackdrop(LocalGlassState.current),
+        buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
+        navigationIcon={ GlassButton(Icons.Outlined.Close,tr("退出多选"),onCancel,enabled=enabled) },
+        actions={
+            AppTextButton(onAll,enabled=enabled && ready,
+                modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("batch-all")) {
+                Text(if(allSelected) tr("取消全选") else tr("全选"))
+            }
+        }
+    )
 }
 
 object BatchWiggleProbe { val angles = java.util.concurrent.ConcurrentHashMap<String, Float>() }

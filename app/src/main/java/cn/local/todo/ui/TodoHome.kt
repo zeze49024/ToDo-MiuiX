@@ -2,7 +2,6 @@
 package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
-import top.yukonga.miuix.kmp.basic.TopAppBar as HomeTopAppBar
 import top.yukonga.miuix.kmp.glass.*
 
 import cn.local.todo.app
@@ -330,8 +329,7 @@ import java.time.format.DateTimeFormatter
                     }
                     Column(Modifier.fillMaxWidth().onSizeChanged { headerHeight=it.height }
                         .background(MaterialTheme.colorScheme.background)) {
-                        if(selecting) Row(Modifier.statusBarsPadding().padding(horizontal=margin,vertical=8.dp),
-                            verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
+                        if(selecting) {
                             BatchHeader(selection.ids.size,matchingIds.isNotEmpty() && selection.ids.containsAll(matchingIds),!batchBusy,selectionReady,
                                 { vm.selectAll(matchingIds) },{ vm.exitSelection();batchDeleteItems=null;trashDeleteItems=null })
                         } else {
@@ -353,11 +351,11 @@ import java.time.format.DateTimeFormatter
                                 }
                                 GlassButton(Icons.Outlined.MoreHoriz,tr("更多"),{
                                     focusManager.clearFocus();menu=true
-                                },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,24.dp,floating=true),enabled=enabled)
+                                },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,HeaderButtonSize/2,floating=true),enabled=enabled)
                             }
-                            if(liquidGlassEnabled()) GlassTopAppBar(title=caption,isContentScrolled=true,expandable=!compact && !wide,
+                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
+                                title=caption,isContentScrolled=true,expandable=!compact && !wide,
                                 backdrop=glassBackdrop(haze),actions=actions)
-                            else HomeTopAppBar(title=caption,expandable=!compact && !wide,actions=actions)
                             if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
                                 vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
                             },Modifier.padding(horizontal=margin).padding(bottom=6.dp))

@@ -328,7 +328,7 @@ private fun GuideOverlay(guide: FeatureGuideSession, glass: GlassState, saving: 
                 .verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(tr("功能引导 · {0} / {1}" ,step + 1,FEATURE_GUIDE_STEPS), Modifier.weight(1f), style = AppType.caption, color = blue)
-                    AppIconButton(onExit, enabled = !saving, modifier = Modifier.size(48.dp)) { Icon(Icons.Outlined.Close, tr("暂时退出引导")) }
+                    AppIconButton(onExit, enabled = !saving, modifier = Modifier.size(HeaderButtonSize)) { GlassGlyph(Icons.Outlined.Close, tr("暂时退出引导")) }
                 }
                 Text(guideTitles[step], style = AppType.sheetTitle)
                 Text(guide.caption.ifBlank { tr("正在准备演示…") }, style = AppType.body)

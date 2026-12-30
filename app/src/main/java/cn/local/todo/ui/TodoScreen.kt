@@ -185,7 +185,7 @@ import java.time.format.DateTimeFormatter
                             CardPill(when(task.priority) { 3->tr("高优先级");2->tr("中优先级");else->tr("低优先级") },color=pair.first,background=pair.second)
                         }
                     }
-                    if(multiSelect) AppIconButton(onSelect,Modifier.size(48.dp).testTag("batch-check-${item.id}"),enabled=!selectionLocked) {
+                    if(multiSelect) AppIconButton(onSelect,Modifier.size(HeaderButtonSize).testTag("batch-check-${item.id}"),enabled=!selectionLocked) {
                         Icon(if(checked) Icons.Outlined.CheckCircle else Icons.Outlined.RadioButtonUnchecked,
                             if(checked) tr("取消选中：{0}" ,task.title) else tr("选中：{0}" ,task.title),Modifier.size(24.dp),
                             tint=if(checked) MaterialTheme.colorScheme.primary else LocalExtra.current.secondary)

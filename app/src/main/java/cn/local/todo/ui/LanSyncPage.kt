@@ -179,7 +179,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
             Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                 Column(Modifier.weight(1f)) { Text(peer.name,style=AppType.settingsLabel);Text(if(nearby==null) tr("未发现 · 请让对方打开同步页面") else tr("可连接"),style=AppType.caption,color=LocalExtra.current.secondary) }
                 if(nearby!=null) AppTextButton({ onConnect(nearby.invitation) }) { Text(tr("连接")) }
-                AppIconButton({ removing=peer },Modifier.testTag("sync-forget-${peer.id}")) { Icon(Icons.Outlined.DeleteOutline,tr("删除设备 {0}" ,peer.name),tint=MaterialTheme.colorScheme.error) }
+                AppIconButton({ removing=peer },Modifier.testTag("sync-forget-${peer.id}")) { GlassGlyph(Icons.Outlined.DeleteOutline,tr("删除设备 {0}" ,peer.name),tint=MaterialTheme.colorScheme.error) }
             }
         }
     }

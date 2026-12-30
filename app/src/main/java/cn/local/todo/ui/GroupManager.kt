@@ -25,8 +25,8 @@ import kotlinx.coroutines.*
                     if(index>0) FormDivider()
                     Row(Modifier.fillMaxWidth().heightIn(min=56.dp),verticalAlignment=Alignment.CenterVertically) {
                         Text(value,Modifier.weight(1f),style=AppType.settingsLabel)
-                        AppIconButton({ tag=tags;old=value;name=value;error="";edit=true }) { Icon(Icons.Outlined.Edit,tr("编辑 {0}" ,value),Modifier.size(20.dp),tint=LocalExtra.current.secondary) }
-                        AppIconButton({ tag=tags;old=value;error="";remove=true }) { Icon(Icons.Outlined.DeleteOutline,tr("删除分组 {0}" ,value),Modifier.size(20.dp),tint=MaterialTheme.colorScheme.error) }
+                        AppIconButton({ tag=tags;old=value;name=value;error="";edit=true }) { GlassGlyph(Icons.Outlined.Edit,tr("编辑 {0}" ,value),tint=LocalExtra.current.secondary) }
+                        AppIconButton({ tag=tags;old=value;error="";remove=true }) { GlassGlyph(Icons.Outlined.DeleteOutline,tr("删除分组 {0}" ,value),tint=MaterialTheme.colorScheme.error) }
                     }
                 }
                 if(names.isEmpty()) ContentHint(if(tags) tr("为待办添加标签，方便查找。") else tr("建立分类，整理不同场景的安排。"))

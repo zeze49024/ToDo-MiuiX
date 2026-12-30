@@ -116,7 +116,7 @@ import java.time.*
                     Text(tr("可设置多个提醒点；提前时间以分钟填写"),style=AppType.caption,color=LocalExtra.current.secondary)
                     draft.reminders.forEachIndexed { index,point -> Row(verticalAlignment=Alignment.CenterVertically) {
                         Text(cn.local.todo.reminder.reminderLabel(point,draft.zone),Modifier.weight(1f),style=AppType.body)
-                        AppIconButton({ draft=draft.copy(reminders=draft.reminders.filterIndexed { i,_->i!=index }) }) { Icon(Icons.Outlined.Close,tr("删除此提醒点")) }
+                        AppIconButton({ draft=draft.copy(reminders=draft.reminders.filterIndexed { i,_->i!=index }) }) { GlassGlyph(Icons.Outlined.Close,tr("删除此提醒点")) }
                     } }
                     FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
                         if(draft.kind==TimeKind.RANGE) Choice(tr("基准"),listOf(tr("到期"),"开始"),if(anchor=="START") "开始" else tr("到期")) { anchor=if(it=="开始") "START" else "DUE" }
@@ -170,14 +170,14 @@ import java.time.*
                 draft.checklist.forEach { child -> Row(verticalAlignment=Alignment.CenterVertically) {
                     Checkbox(child.done,{ value -> draft=draft.copy(checklist=draft.checklist.map { if(it.id==child.id) it.copy(done=value) else it }) })
                     Text(child.text,Modifier.weight(1f),style=AppType.body)
-                    AppIconButton({ draft=draft.copy(checklist=draft.checklist.filter { it.id!=child.id }) }) { Icon(Icons.Outlined.Close,tr("移除子任务")) }
+                    AppIconButton({ draft=draft.copy(checklist=draft.checklist.filter { it.id!=child.id }) }) { GlassGlyph(Icons.Outlined.Close,tr("移除子任务")) }
                 } }
                 Row(verticalAlignment=Alignment.CenterVertically) {
                     AppTextField(checkText,{ checkText=it },label={ Text(tr("新子任务")) },modifier=Modifier.weight(1f),singleLine=true)
                     AppTextButton({ if(checkText.isNotBlank()) { draft=draft.copy(checklist=draft.checklist+CheckItem(text=checkText.trim()));checkText="" } }) { Text(tr("添加")) }
                 }
                 Section(tr("附件"))
-                draft.attachments.forEach { a -> Row(verticalAlignment=Alignment.CenterVertically) { Text("${a.name} · ${a.size/1024} KB",Modifier.weight(1f),style=AppType.body);AppIconButton({ draft=draft.copy(attachments=draft.attachments.filter { it.id!=a.id }) }) { Icon(Icons.Outlined.Close,tr("移除附件")) } } }
+                draft.attachments.forEach { a -> Row(verticalAlignment=Alignment.CenterVertically) { Text("${a.name} · ${a.size/1024} KB",Modifier.weight(1f),style=AppType.body);AppIconButton({ draft=draft.copy(attachments=draft.attachments.filter { it.id!=a.id }) }) { GlassGlyph(Icons.Outlined.Close,tr("移除附件")) } } }
                 AppOutlinedButton({ picker.launch(arrayOf("*/*")) },enabled=!saving) { Icon(Icons.Outlined.AttachFile,null);Text(tr("添加图片或文件")) }
                 if(item?.task()?.repeat?.kind!=RepeatKind.NONE && item!=null) {
                     Section(tr("修改范围"))

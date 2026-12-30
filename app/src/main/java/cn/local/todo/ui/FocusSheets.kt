@@ -66,8 +66,8 @@ import kotlinx.coroutines.launch
                             }
                             Row(Modifier.fillMaxWidth().padding(bottom=14.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                                 Text(title,Modifier.weight(1f).semantics {heading()},style=AppType.sheetTitle)
-                                if(onSave!=null) GlassButton(Icons.Outlined.Check,tr("保存设置"),onSave,Modifier.testTag("focus-settings-save"),size=48.dp,tone=GlassTone.Blue)
-                                else AppIconButton(onClose,Modifier.testTag("focus-sheet-close")) {Icon(Icons.Outlined.Close,tr("关闭"))}
+                                if(onSave!=null) GlassButton(Icons.Outlined.Check,tr("保存设置"),onSave,Modifier.testTag("focus-settings-save"),tone=GlassTone.Blue)
+                                else AppIconButton(onClose,Modifier.testTag("focus-sheet-close")) {GlassGlyph(Icons.Outlined.Close,tr("关闭"))}
                             }
                             Column(Modifier.fillMaxWidth().weight(1f,fill=false).verticalScroll(rememberScrollState()).padding(bottom=24.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
                                 content()

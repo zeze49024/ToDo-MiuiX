@@ -34,7 +34,7 @@ import androidx.compose.ui.platform.LocalFocusManager
 ) {
     Box {
         GlassTransformPopup(show=expanded,onDismissRequest=onDismiss,anchor=anchor,backdrop=glassBackdrop(source),
-            anchorContent={Icon(Icons.Outlined.MoreHoriz,null,Modifier.size(24.dp))},
+            anchorContent={GlassGlyph(Icons.Outlined.MoreHoriz,null)},
             modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("more-glass-menu")) {
             GlassPopupItem(tr("我的"),onMy,Modifier.testTag("more-my"),Icons.Outlined.PersonOutline,summary=tr("统计与常用功能"))
             if(showFilter) GlassPopupItem(tr("筛选与排序"),onFilter,Modifier.testTag("more-filter"),Icons.Outlined.FilterList)

@@ -106,9 +106,9 @@ fun LazyListScope.calendarAgenda(items: List<Occurrence>,day: LocalDate,onOpen: 
                 Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.Top,horizontalArrangement=Arrangement.spacedBy(4.dp)) {
                     Text(task.title,Modifier.weight(1f).padding(top=10.dp),style=AppType.cardTitle,maxLines=2,overflow=TextOverflow.Ellipsis,
                         textDecoration=if(done) TextDecoration.LineThrough else null,color=if(done) LocalExtra.current.secondary else MaterialTheme.colorScheme.onSurface)
-                    AppIconButton(onComplete,Modifier.size(48.dp),enabled=!pending) {
+                    AppIconButton(onComplete,Modifier.size(HeaderButtonSize),enabled=!pending) {
                         Icon(if(done) Icons.Outlined.CheckCircle else if(item.state=="SKIPPED") Icons.Outlined.SkipNext else Icons.Outlined.RadioButtonUnchecked,
-                            if(item.state=="OPEN") tr("完成 {0}" ,task.title) else tr("重新打开 {0}" ,task.title),Modifier.size(22.dp),tint=if(done) MaterialTheme.colorScheme.primary else LocalExtra.current.secondary)
+                            if(item.state=="OPEN") tr("完成 {0}" ,task.title) else tr("重新打开 {0}" ,task.title),Modifier.size(24.dp),tint=if(done) MaterialTheme.colorScheme.primary else LocalExtra.current.secondary)
                     }
                 }
                 if(task.note.isNotBlank()) Text(task.note,Modifier.padding(end=6.dp),style=AppType.taskMeta,color=LocalExtra.current.secondary,maxLines=1,overflow=TextOverflow.Ellipsis)

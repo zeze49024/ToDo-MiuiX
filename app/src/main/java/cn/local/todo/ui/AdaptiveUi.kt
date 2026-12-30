@@ -14,6 +14,10 @@ import androidx.compose.foundation.interaction.*
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import top.yukonga.miuix.kmp.icon.symbol.*
+import top.yukonga.miuix.kmp.symbol.toImageVector
+import androidx.compose.ui.draw.rotate
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.ui.platform.testTag
@@ -39,17 +43,47 @@ val LocalGlassState=staticCompositionLocalOf<GlassState?> { null }
 val LocalBackNavigationEnabled=staticCompositionLocalOf { true }
 private val LocalMeasuredPageTop=compositionLocalOf<Dp?> { null }
 
-@Composable fun GlassButton(icon: ImageVector,label: String,onClick: ()->Unit,modifier: Modifier=Modifier,enabled: Boolean=true,size: Dp=48.dp,tone: GlassTone=GlassTone.Neutral,haptic: Boolean=false) {
+// Resolve the radius against the measured diameter, including density rounding.
+internal val RoundGlassShape = androidx.compose.foundation.shape.CornerSize(50).let { half ->
+    top.yukonga.miuix.kmp.material.GlassShape(half, half, half, half, smoothing = 0f)
+}
+internal val HeaderButtonSize = top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaults.ButtonSize
+
+@Composable
+internal fun GlassGlyph(icon: ImageVector, label: String?, tint: Color = MaterialTheme.colorScheme.onSurface) {
+    val symbol = remember(icon) {
+        when (icon) {
+            Icons.Outlined.Add -> MiuixIcons.Symbol.Add
+            Icons.Outlined.MoreHoriz -> MiuixIcons.Symbol.More
+            Icons.Outlined.Close -> MiuixIcons.Symbol.Close1
+            Icons.Outlined.Check -> MiuixIcons.Symbol.Ok
+            Icons.Outlined.Edit -> MiuixIcons.Symbol.Edit
+            Icons.Outlined.DeleteOutline -> MiuixIcons.Symbol.Delete
+            Icons.Outlined.PlayArrow -> MiuixIcons.Symbol.Play
+            Icons.Outlined.Pause -> MiuixIcons.Symbol.Pause
+            Icons.AutoMirrored.Outlined.ArrowBack, Icons.Outlined.ChevronLeft -> MiuixIcons.Symbol.ChevronBackward
+            Icons.Outlined.ChevronRight -> MiuixIcons.Symbol.ChevronForward
+            else -> null
+        }?.toImageVector()
+    }
+    if (symbol == null) Icon(icon, label, Modifier.size(24.dp), tint = tint)
+    else top.yukonga.miuix.kmp.basic.Icon(
+        imageVector = symbol, contentDescription = label, tint = tint,
+        modifier = if (icon == Icons.Outlined.MoreHoriz) Modifier.rotate(90f) else Modifier
+    )
+}
+
+@Composable fun GlassButton(icon: ImageVector,label: String,onClick: ()->Unit,modifier: Modifier=Modifier,enabled: Boolean=true,size: Dp=HeaderButtonSize,tone: GlassTone=GlassTone.Neutral,haptic: Boolean=false) {
     val clickFeedback=rememberClickFeedback()
     val click={if(haptic) clickFeedback();onClick()}
     val palette=top.yukonga.miuix.kmp.theme.MiuixTheme.colorScheme
     val fill=if(tone==GlassTone.Blue) palette.primary else palette.surfaceContainer
     val tint=when { !enabled->LocalExtra.current.tertiary; tone==GlassTone.Blue->palette.onPrimary
         tone==GlassTone.Red->palette.error;else->palette.onSurface }
-    val glyph:@Composable ()->Unit={ Icon(icon,label,Modifier.size(if(size>48.dp) 28.dp else 24.dp),tint=tint) }
+    val glyph:@Composable ()->Unit={ GlassGlyph(icon,label,tint) }
     val button=modifier.size(size).then(if(enabled) Modifier else Modifier.semantics { disabled() })
     top.yukonga.miuix.kmp.glass.GlassIconButton(
-        onClick={ if(enabled) click() },modifier=button,size=size,
+        onClick={ if(enabled) click() },modifier=button,size=size,shape=RoundGlassShape,
         fill=if(tone==GlassTone.Blue) fill else top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaults.buttonFill(),
         backdrop=if(tone==GlassTone.Blue) null else glassBackdrop(LocalGlassState.current),content=glyph)
 }
@@ -84,11 +118,11 @@ enum class PageNavigation { Back, Cancel }
                 headerHeight=maxOf(headerHeight,with(density){size.height.toDp()})
             }.then(chromeModifier)
             val actions:@Composable RowScope.()->Unit={if(action!=null) Box(Modifier.widthIn(max=144.dp)) {action()}}
-            if(liquidGlassEnabled()) top.yukonga.miuix.kmp.glass.GlassTopAppBar(
+            top.yukonga.miuix.kmp.glass.GlassTopAppBar(
+                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
                 isContentScrolled=true,title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)
-            else top.yukonga.miuix.kmp.basic.TopAppBar(title=caption,modifier=bar,expandable=expand,
-                navigationIcon=back,actions=actions,scrollBehavior=scroll)
+
         }
     }
 }

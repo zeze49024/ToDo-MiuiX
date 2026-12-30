@@ -62,6 +62,7 @@ import androidx.compose.ui.unit.dp
     content: @Composable ()->Unit) {
     top.yukonga.miuix.kmp.glass.GlassIconButton(
         onClick={if(enabled) onClick()},backdrop=glassBackdrop(LocalGlassState.current),
+        size=HeaderButtonSize,shape=RoundGlassShape,
         modifier=if(enabled) modifier else modifier.alpha(.38f).semantics {disabled()},content=content)
 }
 
