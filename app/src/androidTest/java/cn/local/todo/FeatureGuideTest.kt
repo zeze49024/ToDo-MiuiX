@@ -98,8 +98,14 @@ class FeatureGuideTest {
         assertEquals(logs, Codec.encodeToString(dao.logs()))
         assertNull(dao.occurrence("feature-guide-example"))
     }
+    private fun manualGuide() {
+        node(By.desc("更多"))
+        assertNull(find(By.res("feature-guide")))
+        tap(By.desc("更多")); tap(By.text("设置")); tap(By.text("关于"))
+        tap(By.text("重新观看功能引导"))
+    }
     @Test fun phoneFullWatchAcknowledgementAndManualReplay() = runBlocking<Unit> {
-        phone(); launch(); watchAll("phone")
+        phone(); launch(); manualGuide(); watchAll("phone")
         launch(); node(By.desc("更多")); Thread.sleep(500)
         assertNull(find(By.res("feature-guide")))
         tap(By.desc("更多")); tap(By.text("设置")); tap(By.text("关于"))
@@ -109,19 +115,14 @@ class FeatureGuideTest {
         assertEquals(FEATURE_GUIDE_VERSION, c.app.settings.get().featureGuideVersion)
         launch(); node(By.desc("更多")); assertNull(find(By.res("feature-guide"))); assertUntouched()
     }
-    @Test fun incompleteBackgroundAndExitRestartAtFirstStep() = runBlocking<Unit> {
-        phone(); launch(); node(By.text("功能引导 · 1 / 5"))
-        withTimeout(15000) { while (find(By.res("guide-next"))?.isEnabled != true) delay(100) }
-        tap(By.res("guide-next")); node(By.text("功能引导 · 2 / 5"))
-        device.pressHome(); Thread.sleep(400)
-        c.startActivity(Intent(c, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-        node(By.text("功能引导 · 1 / 5")); assertFalse(node(By.res("guide-next")).isEnabled)
-        device.pressBack(); node(By.desc("更多"))
+    @Test fun freshInstallSkipsGuideAndDoesNotFakeCompletion() = runBlocking<Unit> {
+        phone(); launch(); node(By.desc("更多"))
+        assertNull(find(By.res("feature-guide")))
         assertEquals(0, c.app.settings.get().featureGuideVersion)
-        launch(); node(By.text("功能引导 · 1 / 5")); assertUntouched()
+        assertUntouched()
     }
     @Test fun unfinishedUserCanAcknowledgeThroughSettingsEntry() = runBlocking<Unit> {
-        phone(); launch(); node(By.text("功能引导 · 1 / 5")); device.pressBack()
+        phone(); launch(); assertNull(find(By.res("feature-guide")))
         node(By.desc("更多")); tap(By.desc("更多")); tap(By.text("设置")); tap(By.text("关于"))
         tap(By.text("重新观看功能引导")); watchAll("settings-first-completion")
         launch(); node(By.desc("更多")); assertNull(find(By.res("feature-guide")))
@@ -133,7 +134,7 @@ class FeatureGuideTest {
         device.executeShellCommand("settings put global transition_animation_scale 0")
         device.executeShellCommand("settings put global window_animation_scale 0")
         c.app.settings.set(previous.copy(featureGuideVersion = 0, theme = "DARK"))
-        launch(); watchAll("tablet-dark")
+        launch(); manualGuide(); watchAll("tablet-dark")
         launch(); node(By.desc("更多")); assertNull(find(By.res("feature-guide")))
     }
 }

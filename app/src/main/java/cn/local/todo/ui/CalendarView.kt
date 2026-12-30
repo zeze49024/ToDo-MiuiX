@@ -26,7 +26,7 @@ import java.time.format.DateTimeFormatter
 import java.time.temporal.TemporalAdjusters
 import java.util.Locale
 
-@Composable fun CalendarPage(items: List<Occurrence>,month: Boolean,onMode: (Boolean)->Unit,onOpen: (Occurrence)->Unit,onComplete: (Occurrence)->Unit,selected: LocalDate,onSelected: (LocalDate)->Unit,showDaily: Boolean,top: Dp,bottom: Dp,margin: Dp,onAdd: ()->Unit) {
+@Composable fun CalendarPage(items: List<Occurrence>,month: Boolean,onMode: (Boolean)->Unit,onOpen: (Occurrence)->Unit,onComplete: (Occurrence)->Unit,selected: LocalDate,onSelected: (LocalDate)->Unit,showDaily: Boolean,top: Dp,bottom: Dp,margin: Dp,onAdd: ()->Unit,searchRow: (@Composable ()->Unit)?=null,results: HomeMatches?=null) {
     val c=LocalContext.current;var calendar by remember { mutableStateOf(WorkCalendar(emptyMap())) }
     LaunchedEffect(Unit) { calendar=c.app.repository.calendar() }
     val monday=selected.with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY))
@@ -38,6 +38,12 @@ import java.util.Locale
     LaunchedEffect(month,selected.year,selected.month,monday.takeIf { !month }) { scroll.scrollToItem(0) }
     LazyColumn(Modifier.fillMaxSize().semantics { testTagsAsResourceId=true }.testTag("calendar-page"),state=scroll,
         contentPadding=PaddingValues(start=margin,end=margin,top=top,bottom=bottom),verticalArrangement=Arrangement.spacedBy(16.dp)) {
+        if(searchRow!=null) item(key="calendar-search") { searchRow() }
+        if(results!=null) {
+            item { results.Heading() }
+            items(results.rows,key={it.id}) { results.Row(it) }
+            return@LazyColumn
+        }
         item(key="calendar-controls") { CalendarControls(month,onMode,{ onSelected(LocalDate.now()) }) }
         if(month) {
             item(key="calendar-month") { MonthCard(selected,weeks,counts,calendar,onSelected) }

@@ -282,6 +282,7 @@ import java.time.format.DateTimeFormatter
                     logo=settings.logo, onToggleRail=if(canExpandRail) ({railOpen=!railOpen}) else null)
                 Box(Modifier.weight(1f).fillMaxHeight().then(if(batchDeleteItems!=null || trashDeleteItems!=null || (!wide && (overlay || motion.overlayVisible))) Modifier.clearAndSetSemantics { } else Modifier)) {
                     val margin=if(wide) 32.dp else 20.dp
+                    val enabled=!adding && editor==null && !motion.addButtonOwned
                     val showSearch=tab!=2 && !showSettings && !selecting
                     val barScroll = key(tab, showSettings, recycleMode, history) {
                         top.yukonga.miuix.kmp.basic.MiuixScrollBehavior()
@@ -289,14 +290,24 @@ import java.time.format.DateTimeFormatter
                     val scrolled by remember(barScroll) { derivedStateOf { barScroll.state.contentOffset < -1f } }
                     var headerHeight by remember(tab,showSearch,selecting,wide,compact,density,this@BoxWithConstraints.maxWidth) { mutableStateOf(0) }
                     val top=if(headerHeight>0) with(density){headerHeight.toDp()}+8.dp
-                        else WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+if(showSearch) 132.dp else 72.dp
+                        else WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+if(compact || wide) 72.dp else 116.dp
                     val bottom=WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()+112.dp+headerExtra()+companionSpace+if(selecting && largeText()) 112.dp else 0.dp
+                    val searchRow: @Composable () -> Unit = {
+                        if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
+                            vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
+                        },Modifier)
+                    }
                     GlassSource(haze,Modifier.fillMaxSize().cardBackdrop().nestedScroll(barScroll.nestedScrollConnection)) {
                         MotionContent(tab,Modifier.fillMaxSize(),direction={ from,to -> if(to>from) 1 else -1 }) { visibleTab ->
                         CompositionLocalProvider(LocalCardSource provides "master:$visibleTab:$calendarDate") {
+                        val results = if(search && visibleTab in listOf(1,3)) HomeMatches(
+                            filtered, matchingTotal, now, detail?.id, { openTask(it) }, { complete(it) },
+                            { categoryTags() }
+                        ) else null
                         when {
                             showSettings && wide->SettingsMenu({ settingSection=it },top,settingSection)
                             visibleTab==0 && recycleMode->RecycleGrid(shownTrash,now,top,bottom,margin,header={
+                                if(showSearch) { searchRow(); Spacer(Modifier.height(12.dp)) }
                                 categoryTags()
                                 Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalAlignment=Alignment.CenterVertically) {
                                     Text(tr("{0} 项 · 删除后保留 7 天" ,shownTrash.size),style=AppType.taskMeta,color=LocalExtra.current.secondary,modifier=Modifier.weight(1f))
@@ -305,9 +316,10 @@ import java.time.format.DateTimeFormatter
                             },multiSelect=selecting,checkedIds=selection.ids,locked=batchBusy,
                                 onOpen={ trashDetail=it },onSelect={ vm.toggleSelection(it) },onLongPress={ id->shownTrash.firstOrNull { it.occurrenceId==id }?.let { beginSelection(it.before()) } },onRestore={ vm.trashAction(setOf(it),true) })
                             visibleTab==2->FocusPage(vm,top,bottom) {settingsInitial="提醒能力检查";settingSection="提醒能力检查";showSettings=true}
-                            visibleTab==1 && !search->CalendarPage(filtered,settings.calendarMonth,{ vm.setting { s->s.copy(calendarMonth=it) } },{ openTask(it) },{ complete(it) },LocalDate.parse(calendarDate),{ calendarDate=it.toString() },!wide,top,bottom,margin,{ startAdd() })
-                            visibleTab==3 && !search->GroupsGrid(filtered,settings,grouping,{ grouping=it;group=null;closeDetail() },group,{ closeDetail();group=it },{ newGroup=true },top,bottom,margin,enabled=!adding && editor==null)
+                            visibleTab==1->CalendarPage(filtered,settings.calendarMonth,{ vm.setting { s->s.copy(calendarMonth=it) } },{ openTask(it) },{ complete(it) },LocalDate.parse(calendarDate),{ calendarDate=it.toString() },!wide,top,bottom,margin,{ startAdd() },searchRow,results)
+                            visibleTab==3->GroupsGrid(filtered,settings,grouping,{ grouping=it;group=null;closeDetail() },group,{ closeDetail();group=it },{ newGroup=true },top,bottom,margin,enabled=!adding && editor==null,searchRow=searchRow,results=results)
                             else->TasksGrid(filtered,now,{ openTask(it) },{ complete(it) },{ startAdd() },top,bottom,margin,grouped=!search && !history && state=="未完成" && sort=="截止时间",header={
+                                if(showSearch) { searchRow(); Spacer(Modifier.height(12.dp)) }
                                 categoryTags()
                                 Text(if(search) tr("{0} 项搜索结果" ,matchingTotal) else LocalDate.now().format(cn.local.todo.i18n.appDateFormatter("M月d日 EEEE"))+tr(" · {0} 项{1}" ,matchingTotal,if(history) tr("历史") else tr("未完成")),style=AppType.taskMeta,color=LocalExtra.current.secondary,modifier=Modifier.padding(top=12.dp))
                                 if(query.category.isNotBlank() || query.priority>=0 || date!="全部日期" || state!="未完成" || repeatOnly || tag.isNotBlank()) TextButton({ vm.query.value=Query(text=query.text);date="全部日期";state="未完成";repeatOnly=false;tag="" },enabled=!selecting && !batchBusy,modifier=Modifier.testTag("clear-filters")) { Text(tr("清除筛选")) }
@@ -322,15 +334,14 @@ import java.time.format.DateTimeFormatter
                     }
                     }
                     }
+                    HeaderBlur(haze,scrolled)
                     val anchor=rememberGlassPopupAnchor()
-                    val enabled=!adding && editor==null && !motion.addButtonOwned
                     val caption=when {
                         showSettings -> tr("设置")
                         recycleMode && tab==0 -> tr("回收站")
                         history -> tr("完成历史")
                         else -> listOf(tr("待办"),tr("日历"),tr("专注"),tr("分组"))[tab]
                     }
-                    // Leave content visible under MiuiX's fading band, including the search row.
                     Box(Modifier.fillMaxWidth().onSizeChanged { headerHeight=maxOf(headerHeight,it.height) }) {
                         if(selecting) {
                             BatchHeader(scrolled,selection.ids.size,matchingIds.isNotEmpty() && selection.ids.containsAll(matchingIds),!batchBusy,selectionReady,
@@ -356,14 +367,9 @@ import java.time.format.DateTimeFormatter
                                     focusManager.clearFocus();menu=true
                                 },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled),enabled=enabled)
                             }
-                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
+                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,bandOverhang=24.dp,
                                 title=caption,isContentScrolled=scrolled,scrollBehavior=barScroll,expandable=!compact && !wide,
-                                backdrop=glassBackdrop(haze),actions=actions,
-                                bottomContent={
-                                    if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
-                                        vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
-                                    },Modifier.padding(horizontal=margin).padding(bottom=6.dp))
-                                })
+                                backdrop=glassBackdrop(haze),actions=actions)
                         }
                     }
                     MoreActionsMenu(menu,{menu=false},haze,history,!recycleMode && tab!=2,anchor=anchor,
@@ -513,12 +519,18 @@ import java.time.format.DateTimeFormatter
     }
 }
 
-@Composable private fun GroupsGrid(items: List<Occurrence>,settings: AppSettings,kind: String,onKind: (String)->Unit,selected: String?,onOpen: (String)->Unit,onAdd: ()->Unit,top: Dp,bottom: Dp,margin: Dp,enabled: Boolean=true) {
+@Composable private fun GroupsGrid(items: List<Occurrence>,settings: AppSettings,kind: String,onKind: (String)->Unit,selected: String?,onOpen: (String)->Unit,onAdd: ()->Unit,top: Dp,bottom: Dp,margin: Dp,enabled: Boolean=true,searchRow: @Composable ()->Unit,results: HomeMatches?) {
     val names=if(kind=="标签") (settings.tags+items.flatMap { it.task().tags }).distinct() else (settings.categories+items.map { it.category }.filter { it.isNotBlank() }+if(items.any { it.category.isBlank() }) listOf("未分类") else emptyList()).distinct()
     val haze=LocalGlassState.current?:rememberGlassState()
     val motion=LocalAppMotion.current
     BoxWithConstraints(Modifier.fillMaxSize()) {
         LazyVerticalStaggeredGrid(StaggeredGridCells.Fixed(adaptiveCardColumns(maxWidth)),Modifier.fillMaxSize(),contentPadding=PaddingValues(start=margin,end=margin,top=top,bottom=bottom),horizontalArrangement=Arrangement.spacedBy(12.dp),verticalItemSpacing=12.dp) {
+            item(span=StaggeredGridItemSpan.FullLine) { searchRow() }
+            if(results!=null) {
+                item(span=StaggeredGridItemSpan.FullLine) { results.Heading() }
+                items(results.rows,key={it.id}) { results.Row(it) }
+                return@LazyVerticalStaggeredGrid
+            }
             item(span=StaggeredGridItemSpan.FullLine) { Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) { listOf("分类","标签").forEach { GlassFilter(tr(it),kind==it,haze) { onKind(it) } } } }
             if(names.isEmpty()) item(span=StaggeredGridItemSpan.FullLine) { EmptyState(tr("暂无分组"),tr("为待办建立分组，方便整理"),AppIcons.Folder,tr("添加第一个分组"),onAdd) }
             items(names,key={ it }) { name ->

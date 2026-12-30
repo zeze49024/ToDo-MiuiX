@@ -6,6 +6,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithCache
+import androidx.compose.ui.graphics.*
+import androidx.compose.ui.graphics.layer.drawLayer
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import cn.local.todo.data.GlassMaterial
@@ -35,4 +39,40 @@ private val Capturing=compositionLocalOf { emptySet<GlassState>() }
     Box(modifier.glassSource(state).background(MiuixTheme.colorScheme.surface)) {
         CompositionLocalProvider(Capturing provides Capturing.current+state) { content() }
     }
+}
+
+// Mount at the same pane origin as GlassSource. Sample the live layer at 1:1 scale,
+// with extra pixels beyond the fade so the blur kernel cannot clamp at the seam.
+@Composable
+internal fun HeaderBlur(source: GlassState?, scrolled: Boolean) {
+    val layer = glassBackdrop(source)?.graphicsLayer ?: return
+    val visibility = androidx.compose.animation.core.animateFloatAsState(
+        if (scrolled) 1f else 0f, label = "header blur"
+    )
+    if (!scrolled && visibility.value == 0f) return
+    val bar = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() +
+        top.yukonga.miuix.kmp.basic.TopAppBarDefaults.CollapsedHeight
+    val fadeEnd = bar + 24.dp
+    Spacer(Modifier.fillMaxWidth().height(fadeEnd + 40.dp)
+        .graphicsLayer {
+            compositingStrategy = CompositingStrategy.Offscreen
+            alpha = visibility.value
+        }
+        .drawWithCache {
+            val mask = Brush.verticalGradient(
+                0f to Color.Black, 0.4f to Color.Black,
+                0.64f to Color.Black.copy(alpha = 0.86f),
+                0.85f to Color.Black.copy(alpha = 0.25f),
+                1f to Color.Transparent, endY = fadeEnd.toPx()
+            )
+            onDrawWithContent {
+                drawContent()
+                drawRect(mask, blendMode = BlendMode.DstIn)
+            }
+        }
+        .graphicsLayer {
+            val radius = 12.dp.toPx()
+            renderEffect = BlurEffect(radius, radius, TileMode.Clamp)
+        }
+        .drawWithCache { onDrawBehind { drawLayer(layer) } })
 }

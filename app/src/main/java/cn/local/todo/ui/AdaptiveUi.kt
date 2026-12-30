@@ -86,6 +86,7 @@ enum class PageNavigation { Back, Cancel }
                     .overScrollVertical(onOffsetChanged={scroll.state.overscrollOffset=it})
                     .nestedScroll(scroll.nestedScrollConnection)) { Column(Modifier.fillMaxSize(),content=content) }
             }
+            HeaderBlur(haze,scroll.state.contentOffset < -1f)
             val back:@Composable ()->Unit={
                 GlassButton(if(navigation==PageNavigation.Back) AppIcons.ChevronBackward else AppIcons.Close1,
                     closeLabel?:if(navigation==PageNavigation.Back) tr("返回上一页") else tr("取消编辑"),onClose,
@@ -97,7 +98,7 @@ enum class PageNavigation { Back, Cancel }
             }.then(chromeModifier)
             val actions:@Composable RowScope.()->Unit={if(action!=null) Box(Modifier.widthIn(max=144.dp)) {action()}}
             top.yukonga.miuix.kmp.glass.GlassTopAppBar(
-                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
+                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,bandOverhang=24.dp,
                 title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)
 

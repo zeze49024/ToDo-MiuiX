@@ -37,7 +37,6 @@ import androidx.lifecycle.repeatOnLifecycle
 import cn.local.todo.data.*
 import cn.local.todo.domain.*
 import kotlinx.coroutines.*
-import kotlinx.coroutines.flow.map
 import java.time.LocalDate
 import cn.local.todo.ui.*
 
@@ -181,20 +180,10 @@ fun FeatureGuideHost(vm: TodoViewModel, openId: String?, onOpened: () -> Unit) {
 @Composable
 fun FeatureGuideHost(vm: TodoViewModel, openId: String?, onOpened: () -> Unit,
     updates: cn.local.todo.update.UpdateManager) {
-    // Read persisted settings before deciding: the ViewModel's default settings are not a migration signal.
-    val loaded by remember(vm) { vm.repo.settings.flow.map { it as AppSettings? } }
-        .collectAsStateWithLifecycle(initialValue = null)
-    var decided by remember { mutableStateOf(false) }
     var session by remember { mutableStateOf<FeatureGuideSession?>(null) }
     var saving by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val owner = LocalLifecycleOwner.current
-    LaunchedEffect(loaded) {
-        if (!decided && loaded != null) {
-            decided = true
-            if (loaded!!.featureGuideVersion < FEATURE_GUIDE_VERSION) session = FeatureGuideSession(false)
-        }
-    }
     DisposableEffect(owner) {
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_PAUSE && !saving) session?.let { session = FeatureGuideSession(it.replay) }
@@ -208,13 +197,11 @@ fun FeatureGuideHost(vm: TodoViewModel, openId: String?, onOpened: () -> Unit,
     val updateState by updates.state.collectAsStateWithLifecycle()
     CompositionLocalProvider(LocalReplayFeatureGuide provides { if (!saving) session = FeatureGuideSession(true) }) {
         Box(Modifier.fillMaxSize()) {
-            if (decided && (guide == null || guide.replay)) {
-                GlassSource(updateGlass,Modifier.fillMaxSize().then(if (guide != null || updateState.dialog) Modifier.clearAndSetSemantics { } else Modifier)) {
-                    CompositionLocalProvider(LocalBackNavigationEnabled provides !(guide == null && updateState.dialog)) {
-                        TodoScreen(vm, if (guide == null) openId else null, onOpened)
-                    }
+            GlassSource(updateGlass,Modifier.fillMaxSize().then(if (guide != null || updateState.dialog) Modifier.clearAndSetSemantics { } else Modifier)) {
+                CompositionLocalProvider(LocalBackNavigationEnabled provides !(guide == null && updateState.dialog)) {
+                    TodoScreen(vm, if (guide == null) openId else null, onOpened)
                 }
-            } else Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background))
+            }
             if (guide != null) key(guide) {
                 CompositionLocalProvider(LocalFeatureGuide provides guide) {
                     GlassSource(glass,Modifier.fillMaxSize().clearAndSetSemantics { }) { TodoScreen(vm, null, {}) }
@@ -235,7 +222,7 @@ fun FeatureGuideHost(vm: TodoViewModel, openId: String?, onOpened: () -> Unit,
                     })
                 }
             }
-            UpdateOverlay(updates, updateGlass, canShow = decided && guide == null)
+            UpdateOverlay(updates, updateGlass, canShow = guide == null)
         }
     }
 }

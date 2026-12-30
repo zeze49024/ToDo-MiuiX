@@ -8,4 +8,8 @@
     <string name="miuix_6">手機與平板裝置的版面配置及導覽體驗</string>
     <string name="expand_rail">展開側欄</string>
     <string name="collapse_rail">收起側欄</string>
+    <string name="beta3_0">搜尋列位置，隨頁面內容捲動</string>
+    <string name="beta3_1">頂欄漸進模糊錯位及邊界明顯的問題</string>
+    <string name="beta3_2">移除</string>
+    <string name="beta3_3">首次啟動引導動畫</string>
 </resources>

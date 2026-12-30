@@ -5,6 +5,10 @@ import cn.local.todo.R
 /** Generated from tools/locales; keys are authored copy, never user data. */
 internal object TextResources {
     val ids: Map<String,Int> = mapOf(
+        "搜索栏布局，随页面内容滚动" to R.string.beta3_0,
+        "顶栏渐进模糊错位及边界明显的问题" to R.string.beta3_1,
+        "移除" to R.string.beta3_2,
+        "首次启动引导动画" to R.string.beta3_3,
         "手机与平板设备上的页面布局及导航体验" to R.string.miuix_6,
         "HyperOS 4、HyperOS 3 两种界面风格，支持在设置中切换" to R.string.miuix_5,
         "基于 MiuiX 重做应用界面及交互体验" to R.string.miuix_4,

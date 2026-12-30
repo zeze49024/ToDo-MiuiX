@@ -76,6 +76,7 @@ import java.time.format.DateTimeFormatter
                     { id->vm.widgetRequest.value=WidgetRoute("ATTACHMENT_TASK",taskId=id) },{deleting=listOf(detail)},{restoring=listOf(detail)},{erasing=listOf(detail)})
             } else LazyColumn(state=listState,modifier=Modifier.widthIn(max=840.dp).fillMaxSize().align(Alignment.TopCenter).testTag("attachment-list"),
                 contentPadding=PaddingValues(start=20.dp,end=20.dp,top=pageTopSpace(),bottom=if(selecting) 140.dp else 40.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
+                item { OutlinedTextField(query,{query=it},Modifier.fillMaxWidth().testTag("attachment-search"),label={Text(tr("搜索文件、待办或来源"))},leadingIcon={Icon(AppIcons.Search,null)},singleLine=true,shape=AppShape.control) }
                 item { FormCard {
                     Text(tr("文件与空间"),style=AppType.sectionLabel)
                     FlowRow(horizontalArrangement=Arrangement.spacedBy(28.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
@@ -85,7 +86,6 @@ import java.time.format.DateTimeFormatter
                     }
                     ContentHint(tr("同一文件合并展示，空间按实际文件去重统计。"))
                 } }
-                item { OutlinedTextField(query,{query=it},Modifier.fillMaxWidth().testTag("attachment-search"),label={Text(tr("搜索文件、待办或来源"))},leadingIcon={Icon(AppIcons.Search,null)},singleLine=true,shape=AppShape.control) }
                 item { Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                     listOf("全部附件","使用中","待办回收站","附件回收站").forEach { label-> AttachmentFilter(label,mode==label) { mode=label;completed() } }
                 } }
@@ -232,8 +232,8 @@ import java.time.format.DateTimeFormatter
         Text(tr("默认恢复原关联，保留待办原状态。原待办已永久删除时，可选择其他待办；也可返回详情导出文件。"),style=AppType.body)
         AppTextButton({choose=!choose},enabled=!busy) {Text(if(choose) tr("改为恢复原关联") else tr("选择其他待办"))}
         if(choose) {
-            OutlinedTextField(search,{search=it},Modifier.fillMaxWidth(),label={Text(tr("搜索目标待办"))},singleLine=true)
             LazyColumn(Modifier.fillMaxWidth().heightIn(max=220.dp)) {
+                item { OutlinedTextField(search,{search=it},Modifier.fillMaxWidth(),label={Text(tr("搜索目标待办"))},singleLine=true) }
                 items(targets.filter { it.task().title.contains(search,true) },key={it.id}) { item->Row(Modifier.fillMaxWidth().toggleableAttachment(target==item.id,!busy){target=item.id},verticalAlignment=Alignment.CenterVertically) {RadioButton(target==item.id,null);Text(item.task().title,style=AppType.body,modifier=Modifier.weight(1f).padding(vertical=8.dp))} }
             }
         }

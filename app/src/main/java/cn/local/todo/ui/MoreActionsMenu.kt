@@ -43,3 +43,26 @@ import androidx.compose.ui.platform.LocalFocusManager
         }
     }
 }
+
+// Keep the search field mounted in its original lazy container when results replace the body.
+class HomeMatches(
+    val rows: List<cn.local.todo.data.Occurrence>,
+    private val total: Int,
+    private val now: Long,
+    private val selectedId: String?,
+    private val open: (cn.local.todo.data.Occurrence) -> Unit,
+    private val complete: (cn.local.todo.data.Occurrence) -> Unit,
+    private val filters: @Composable () -> Unit
+) {
+    @Composable fun Heading() {
+        Column(verticalArrangement=Arrangement.spacedBy(12.dp)) {
+            filters()
+            Text(tr("{0} 项搜索结果", total), style=AppType.taskMeta, color=LocalExtra.current.secondary)
+            if(rows.isEmpty()) EmptyState(tr("没有找到相关待办"), tr("试试其他关键词，或调整筛选条件"))
+        }
+    }
+
+    @Composable fun Row(item: cn.local.todo.data.Occurrence) {
+        TaskRow(item, now, selected=item.id==selectedId, onOpen={open(item)}, onComplete={complete(item)})
+    }
+}

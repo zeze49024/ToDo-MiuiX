@@ -135,9 +135,9 @@ import kotlinx.coroutines.launch
     val flow=remember(query,limit) {vm.repo.dao.observe(q=query.lowercase(),state="OPEN",limit=limit)}
     val tasks by flow.collectAsStateWithLifecycle(initialValue=emptyList())
     FocusSheet(tr("关联待办"),onClose) {
-        OutlinedTextField(query,{query=it;limit=50},Modifier.fillMaxWidth(),label={Text(tr("搜索未完成待办"))},singleLine=true,shape=RoundedCornerShape(16.dp))
-        AppTextButton({onPick(null)},Modifier.fillMaxWidth().testTag("focus-pick-none")) {Text(tr("不关联待办，独立专注"))}
         LazyColumn(Modifier.fillMaxWidth().heightIn(max=340.dp)) {
+            item { OutlinedTextField(query,{query=it;limit=50},Modifier.fillMaxWidth(),label={Text(tr("搜索未完成待办"))},singleLine=true,shape=RoundedCornerShape(16.dp)) }
+            item { AppTextButton({onPick(null)},Modifier.fillMaxWidth().testTag("focus-pick-none")) {Text(tr("不关联待办，独立专注"))} }
             items(tasks,key={it.id}) {item->
                 Row(Modifier.fillMaxWidth().heightIn(min=56.dp).clickable(role=Role.Button) {onPick(item)}.testTag("focus-pick-${item.id}").padding(vertical=12.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(10.dp)) {
                     Icon(AppIcons.NoCardSelected,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)

@@ -8,4 +8,8 @@
     <string name="miuix_6">Improved layouts and navigation on phones and tablets.</string>
     <string name="expand_rail">Expand Sidebar</string>
     <string name="collapse_rail">Collapse Sidebar</string>
+    <string name="beta3_0">Search bars now scroll with the page</string>
+    <string name="beta3_1">Corrected misaligned blur and harsh edges in the top bar</string>
+    <string name="beta3_2">Removed</string>
+    <string name="beta3_3">First-launch tutorial animation</string>
 </resources>

@@ -8,4 +8,8 @@
     <string name="miuix_6">スマートフォンとタブレットのレイアウトとナビゲーションを改善しました。</string>
     <string name="expand_rail">サイドバーを展開</string>
     <string name="collapse_rail">サイドバーを折りたたむ</string>
+    <string name="beta3_0">検索バーがページと一緒にスクロールするように変更</string>
+    <string name="beta3_1">上部バーのぼかしのずれと境界線を修正</string>
+    <string name="beta3_2">削除</string>
+    <string name="beta3_3">初回起動時のガイドアニメーション</string>
 </resources>

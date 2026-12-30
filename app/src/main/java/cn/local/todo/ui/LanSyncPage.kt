@@ -201,6 +201,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
         // Unchecking a task also unchecks group selections that would implicitly include it.
         if(!checked && record.kind==SyncKind.TASK && !record.deleted) chosen=chosen-groups.filter { record.key in members(it) }.map { it.key }.toSet()
     }
+    OutlinedTextField(search,{ search=it;visible=50 },Modifier.fillMaxWidth().testTag("sync-selection-search"),label={ Text(tr("搜索待办、分组或删除记录")) },singleLine=true)
     ContentSection(tr("选择同步内容"),AppIcons.Tasks) {
         Text(ui.peer?.name?.let { tr("发送给 {0}" ,it) }?:tr("选择本机要发送的内容"),style=AppType.caption,color=LocalExtra.current.secondary)
         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp)) {
@@ -209,7 +210,6 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
             SelectionCount(tr("删除"),chosen.count { k -> available.any { it.key==k && it.deleted } },Modifier.weight(1f),danger=true)
         }
         Text(tr("选择分组会同时选中组内待办；删除记录需要单独勾选。"),style=AppType.caption,color=LocalExtra.current.secondary)
-        OutlinedTextField(search,{ search=it;visible=50 },Modifier.fillMaxWidth().testTag("sync-selection-search"),label={ Text(tr("搜索待办、分组或删除记录")) },singleLine=true)
         Row { AppTextButton({ chosen=available.filterNot { it.deleted }.map { it.key }.toSet() },Modifier.testTag("sync-select-all")) { Text(tr("全选内容")) };AppTextButton({ chosen=emptySet() },Modifier.testTag("sync-clear-all")) { Text(tr("清除选择")) } }
     }
     val sections=listOf("待办事项" to tasks,"分类" to groups.filter { it.group?.tag==false },"标签" to groups.filter { it.group?.tag==true },"删除记录" to available.filter { it.deleted })
