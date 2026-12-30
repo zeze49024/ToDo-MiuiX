@@ -24,8 +24,8 @@ enum class UpdateSource(val label: String) {
 }
 
 object UpdatePolicy {
-    const val REPOSITORY = "https://github.com/zeze49024/todo-releases"
-    const val INDEX_URL = "https://zeze49024.github.io/todo-releases/updates.json"
+    const val REPOSITORY = "https://github.com/zeze49024/ToDo-MiuiX"
+    const val INDEX_URL = "https://raw.githubusercontent.com/zeze49024/ToDo-MiuiX/main/updates.json"
     const val GITEE_REPOSITORY = "https://gitee.com/zeze49024/todo-releases"
     // This public repository uses master. The API may reject anonymous clients even when raw access works.
     const val GITEE_INDEX_URL = "https://gitee.com/zeze49024/todo-releases/raw/master/updates.json"
@@ -55,8 +55,8 @@ object UpdatePolicy {
         require(release.publishedAt.length in 1..50)
         val uri = URI(release.apkUrl)
         require(uri.scheme == "https" && uri.host in listOf("github.com", "gitee.com") && uri.port == -1 && uri.userInfo == null && uri.fragment == null && uri.query == null)
-        require(uri.rawPath.startsWith("/zeze49024/todo-releases/releases/download/") && uri.rawPath.endsWith(".apk")) { tr("更新下载地址无效") }
-        require(uri.rawPath.matches(Regex("/zeze49024/todo-releases/releases/download/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+\\.apk")))
+        require(uri.rawPath.startsWith("/zeze49024/ToDo-MiuiX/releases/download/") && uri.rawPath.endsWith(".apk")) { tr("更新下载地址无效") }
+        require(uri.rawPath.matches(Regex("/zeze49024/ToDo-MiuiX/releases/download/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+\\.apk")))
         require(!uri.rawPath.contains(".."))
     }
 

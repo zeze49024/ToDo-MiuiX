@@ -35,16 +35,16 @@ import java.time.format.DateTimeFormatter
     val activeRoot by produceState<String?>(null,state?.taskId,state?.seriesId) {
         value=state?.seriesId?:state?.taskId?.let {vm.repo.dao.occurrence(it)}?.let {vm.repo.dao.definition(it.definitionId)?.focusSeriesId?:it.definitionId}
     }
-    ContentSection(tr("待办专注统计"),AppIcons.Timer,modifier=Modifier.testTag("task-focus-stats")) {
+    TaskDetailSection(tr("待办专注统计"),AppIcons.Timer,modifier=Modifier.testTag("task-focus-stats")) {
         if(item.task().repeat.kind!=RepeatKind.NONE) FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
             FilterChip(!series,{series=false},label={Text(tr("当前期次"))},modifier=Modifier.testTag("task-focus-current"))
             FilterChip(series,{series=true},label={Text(tr("整个系列"))},modifier=Modifier.testTag("task-focus-series"))
         }
-        FlowRow(horizontalArrangement=Arrangement.spacedBy(28.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
-            Column {Text(durationLabel(totals.duration),style=AppType.dashboardCount,color=MaterialTheme.colorScheme.primary,modifier=Modifier.testTag("task-focus-duration"));Text(tr("累计专注时长"),style=AppType.caption)}
-            Column {Text("${totals.completed}",style=AppType.dashboardCount,color=permissionStatusColor(true),modifier=Modifier.testTag("task-focus-count"));Text(tr("完整番茄数"),style=AppType.caption)}
+        Row(Modifier.fillMaxWidth().padding(vertical=6.dp)) {
+            Column(Modifier.weight(1f)) {Text(durationLabel(totals.duration),style=AppType.dashboardCount,color=MaterialTheme.colorScheme.primary,modifier=Modifier.testTag("task-focus-duration"));Text(tr("累计专注时长"),style=AppType.caption)}
+            Column(Modifier.weight(1f)) {Text("${totals.completed}",style=AppType.dashboardCount,color=permissionStatusColor(true),modifier=Modifier.testTag("task-focus-count"));Text(tr("完整番茄数"),style=AppType.caption)}
         }
-        ContentHint(tr("统计本机已保存记录；不含休息和暂停，中断仅计实际时长。"))
+        if(records.isNotEmpty()) ContentHint(tr("统计本机已保存记录；不含休息和暂停，中断仅计实际时长。"))
         if(state?.active()==true && (state.taskId==item.id || series && activeRoot==root)) {
             FormDivider()
             Text(if(state.status==FocusStatus.PAUSED) tr("关联专注已暂停") else if(state.phase==FocusPhase.WORK) tr("关联专注进行中") else tr("关联专注正在休息"),style=AppType.cardTitle)

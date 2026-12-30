@@ -10,6 +10,11 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
+import top.yukonga.miuix.kmp.basic.Text
+import top.yukonga.miuix.kmp.basic.Icon
+import top.yukonga.miuix.kmp.basic.TextField as MiuixField
+import top.yukonga.miuix.kmp.preference.CheckboxPreference
+import top.yukonga.miuix.kmp.preference.SwitchPreference
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.*
 import androidx.compose.ui.*
@@ -75,71 +80,50 @@ import java.time.*
     }
     SideEffect { if(guide!=null && active) guide.save={ save() } }
     LaunchedEffect(guide?.remindersExpanded) { if(guide!=null) showReminder=guide.remindersExpanded }
-    FullPage(if(item==null) tr("新建待办") else tr("编辑待办"),{ close() },navigation=PageNavigation.Cancel,action={ GlassButton(AppIcons.Ok,tr("保存"),{ save() },modifier=Modifier.featureGuideAnchor("save"),enabled=!saving && draft.title.isNotBlank()) }) {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal=20.dp).navigationBarsPadding()
-            .then(if(guide!=null) Modifier.padding(bottom=with(androidx.compose.ui.platform.LocalDensity.current) { guide.panelHeight.toDp()+32.dp }) else Modifier),verticalArrangement=Arrangement.spacedBy(16.dp)) {
-            Spacer(Modifier.height(pageTopSpace()))
-            Section(tr("内容"))
-            FormCard(Modifier.featureGuideAnchor("title")) {
-                ContentInput(draft.title,{ draft=draft.copy(title=it) },tr("标题"),tr("输入待办标题"),3)
-                FormDivider()
-                ContentInput(draft.note,{ draft=draft.copy(note=it) },"备注",tr("补充说明…"))
+    FullPage(if(item==null) tr("新建待办") else tr("编辑待办"),{ close() },navigation=PageNavigation.Cancel,
+        compactHeader=true,headerBottom={
+            TaskModes(draft.kind) { kind ->
+                val due = draft.date ?: LocalDate.now().toString()
+                val start = if(kind==TimeKind.RANGE && draft.startDate==null)
+                    LocalDateTime.of(LocalDate.parse(due),LocalTime.parse(draft.time)).minusHours(1)
+                else null
+                draft=draft.copy(
+                    kind=kind,
+                    date=due.takeUnless { kind==TimeKind.NONE },
+                    startDate=if(kind==TimeKind.RANGE) draft.startDate ?: start?.toLocalDate()?.toString() else null,
+                    startTime=start?.toLocalTime()?.toString() ?: draft.startTime,
+                    repeat=if(kind==TimeKind.NONE) RepeatRule() else draft.repeat
+                )
             }
-            Section(tr("时间"))
-            FormCard(Modifier.featureGuideAnchor("time")) {
-                FormChoice(tr("时间类型"),listOf(tr("日期时间"),"全天","起止时间","无截止时间"),when(draft.kind) { TimeKind.TIMED->tr("日期时间");TimeKind.ALL_DAY->"全天";TimeKind.RANGE->"起止时间";TimeKind.NONE->"无截止时间" }) {
-                    val kind=when(it) { "全天"->TimeKind.ALL_DAY;"起止时间"->TimeKind.RANGE;"无截止时间"->TimeKind.NONE;else->TimeKind.TIMED }
-                    draft=draft.copy(kind=kind,date=if(kind==TimeKind.NONE) null else draft.date?:LocalDate.now().toString(),startDate=if(kind==TimeKind.RANGE) draft.startDate?:draft.date?:LocalDate.now().toString() else null,repeat=if(kind==TimeKind.NONE) RepeatRule() else draft.repeat)
-                }
-                if(draft.kind!=TimeKind.NONE) {
-                    FormDivider()
+        },action={ GlassButton(AppIcons.Ok,tr("保存"),{ save() },modifier=Modifier.featureGuideAnchor("save"),enabled=!saving && draft.title.isNotBlank()) }) {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal=12.dp).navigationBarsPadding()
+            .then(if(guide!=null) Modifier.padding(bottom=with(androidx.compose.ui.platform.LocalDensity.current) { guide.panelHeight.toDp()+32.dp }) else Modifier),verticalArrangement=Arrangement.spacedBy(12.dp)) {
+            Spacer(Modifier.height((pageTopSpace()-12.dp).coerceAtLeast(0.dp)))
+            TaskCardGroup(Modifier.featureGuideAnchor("title")) {
+                TaskInput(draft.title,{ draft=draft.copy(title=it) },tr("输入待办标题"),heading=true)
+            }
+            if(draft.kind!=TimeKind.NONE) {
+                TaskCardGroup(Modifier.featureGuideAnchor("time")) {
                     if(draft.kind==TimeKind.RANGE) DateTimeField(tr("开始时间"),draft.startDate?:draft.date!!,draft.startTime) { date,time -> draft=draft.copy(startDate=date,startTime=time?:draft.startTime) }
                     DateTimeField(if(draft.kind==TimeKind.ALL_DAY) tr("待办日期") else "截止时间",draft.date!!,if(draft.kind==TimeKind.ALL_DAY) null else draft.time) { date,time -> draft=draft.copy(date=date,time=time?:draft.time) }
                     if(draft.kind==TimeKind.ALL_DAY) TimeField(tr("全天提醒时间"),draft.allDayReminder) { draft=draft.copy(allDayReminder=it) }
                 }
-            }
-            if(draft.kind!=TimeKind.NONE) {
-                Section(tr("提醒与重复"))
-                FormCard {
-                    FormChoice(tr("提醒方式"),listOf("普通通知","强提醒"),if(draft.mode==ReminderMode.ALARM) "强提醒" else "普通通知") {
-                        draft=draft.copy(mode=if(it=="强提醒") ReminderMode.ALARM else ReminderMode.NOTIFICATION)
-                        if(draft.mode==ReminderMode.ALARM && draft.mode.name !in settings.permissionGuidesSeen) {
-                            saveAfterGuide=false;permissionGuide=true
-                        }
-                    }
-                    if(guide==null) ReminderReadinessNote(draft)
-                    FormDivider()
-                    Box(Modifier.featureGuideAnchor("reminders")) { FormAction(tr("提醒时间"),tr("{0} 个提醒点" ,draft.reminders.size)) { showReminder=!showReminder } }
-                    MotionDisclosure(showReminder) {
-                    Text(tr("可设置多个提醒点；提前时间以分钟填写"),style=AppType.caption,color=LocalExtra.current.secondary)
-                    draft.reminders.forEachIndexed { index,point -> Row(verticalAlignment=Alignment.CenterVertically) {
-                        Text(cn.local.todo.reminder.reminderLabel(point,draft.zone),Modifier.weight(1f),style=AppType.body)
-                        AppIconButton({ draft=draft.copy(reminders=draft.reminders.filterIndexed { i,_->i!=index }) }) { GlassGlyph(AppIcons.Close1,tr("删除此提醒点")) }
-                    } }
-                    FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
-                        if(draft.kind==TimeKind.RANGE) Choice(tr("基准"),listOf(tr("到期"),"开始"),if(anchor=="START") "开始" else tr("到期")) { anchor=if(it=="开始") "START" else "DUE" }
-                        AppTextField(lead,{ lead=it.filter(Char::isDigit).take(6) },label={ Text(tr("提前分钟")) },modifier=Modifier.widthIn(min=120.dp,max=200.dp),singleLine=true)
-                        AppTextButton({ lead.toLongOrNull()?.let { draft=draft.copy(reminders=(draft.reminders+ReminderPoint(anchor,it)).distinct()) } }) { Text(tr("添加")) }
-                    }
-                    DateTimeField(tr("独立提醒时间"),absoluteDate,absoluteTime) { date,time -> absoluteDate=date;absoluteTime=time?:absoluteTime }
-                    AppTextButton({ val at=LocalDateTime.of(LocalDate.parse(absoluteDate),LocalTime.parse(absoluteTime)).atZone(ZoneId.of(draft.zone)).toInstant().toEpochMilli();draft=draft.copy(reminders=(draft.reminders+ReminderPoint(absoluteAt=at)).distinct()) }) { Text(tr("添加独立提醒")) }
-                    }
-                    FormDivider()
-                    FormAction(tr("重复规则"),repeatLabel(draft.repeat.kind)) { showRepeat=!showRepeat }
-                    MotionDisclosure(showRepeat) {
-                    Choice(tr("重复"),listOf(tr("不重复"),"每天","每周","每月","每年","法定工作日"),repeatLabel(draft.repeat.kind)) { draft=draft.copy(repeat=draft.repeat.copy(kind=when(it) { "每天"->RepeatKind.DAILY;"每周"->RepeatKind.WEEKLY;"每月"->RepeatKind.MONTHLY;"每年"->RepeatKind.YEARLY;"法定工作日"->RepeatKind.WORKDAY;else->RepeatKind.NONE })) }
+                TaskCardGroup {
+                    TaskDisclosure(tr("重复规则"),tr(repeatLabel(draft.repeat.kind))) { showRepeat=!showRepeat }
+                    TaskExpansion(showRepeat) {
+                    TaskChoice(tr("重复"),listOf(tr("不重复"),"每天","每周","每月","每年","法定工作日"),repeatLabel(draft.repeat.kind)) { draft=draft.copy(repeat=draft.repeat.copy(kind=when(it) { "每天"->RepeatKind.DAILY;"每周"->RepeatKind.WEEKLY;"每月"->RepeatKind.MONTHLY;"每年"->RepeatKind.YEARLY;"法定工作日"->RepeatKind.WORKDAY;else->RepeatKind.NONE })) }
                     if(draft.repeat.kind!=RepeatKind.NONE) {
                         if(draft.repeat.kind!=RepeatKind.WORKDAY) NumberField(tr("间隔（{0}）" ,when(draft.repeat.kind) { RepeatKind.WEEKLY->tr("周");RepeatKind.MONTHLY->tr("月");RepeatKind.YEARLY->tr("年");else->tr("天") }),draft.repeat.interval) { draft=draft.copy(repeat=draft.repeat.copy(interval=it)) }
-                        if(draft.repeat.kind==RepeatKind.WEEKLY) Row(Modifier.horizontalScroll(rememberScrollState())) {
-                            (1..7).forEach { day -> FilterChip(day in draft.repeat.weekdays,{ val days=if(day in draft.repeat.weekdays) draft.repeat.weekdays-day else draft.repeat.weekdays+day;draft=draft.copy(repeat=draft.repeat.copy(weekdays=days)) },{ Text(cn.local.todo.i18n.weekdayLabel(java.time.DayOfWeek.of(day))) },modifier=Modifier.padding(end=4.dp)) }
+                        if(draft.repeat.kind==RepeatKind.WEEKLY) Column {
+                            (1..7).forEach { day -> CheckboxPreference(cn.local.todo.i18n.weekdayLabel(java.time.DayOfWeek.of(day)),day in draft.repeat.weekdays,{ val days=if(day in draft.repeat.weekdays) draft.repeat.weekdays-day else draft.repeat.weekdays+day;draft=draft.copy(repeat=draft.repeat.copy(weekdays=days)) }) }
                         }
                         if(draft.repeat.kind==RepeatKind.MONTHLY) {
-                            Choice(tr("月份规则"),listOf(tr("对应日期（月底截断）"),"每月最后一天","第几个星期"),when { draft.repeat.monthlyLast->"每月最后一天";draft.repeat.monthlyWeek!=null->"第几个星期";else->tr("对应日期（月底截断）") }) {
+                            TaskChoice(tr("月份规则"),listOf(tr("对应日期（月底截断）"),"每月最后一天","第几个星期"),when { draft.repeat.monthlyLast->"每月最后一天";draft.repeat.monthlyWeek!=null->"第几个星期";else->tr("对应日期（月底截断）") }) {
                                 draft=draft.copy(repeat=draft.repeat.copy(monthlyLast=it=="每月最后一天",monthlyWeek=if(it=="第几个星期") 1 else null,monthlyWeekday=if(it=="第几个星期") 1 else null))
                             }
                             if(draft.repeat.monthlyWeek!=null) FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
-                                Choice(tr("顺序"),listOf("第1个","第2个","第3个","第4个","最后一个"),if(draft.repeat.monthlyWeek==-1) "最后一个" else "第${draft.repeat.monthlyWeek}个") { choice -> val index=listOf("第1个","第2个","第3个","第4个","最后一个").indexOf(choice);if(index>=0) draft=draft.copy(repeat=draft.repeat.copy(monthlyWeek=if(index==4) -1 else index+1)) }
-                                Choice(tr("星期"),listOf(tr("周一"),tr("周二"),tr("周三"),tr("周四"),tr("周五"),tr("周六"),tr("周日")),listOf(tr("周一"),tr("周二"),tr("周三"),tr("周四"),tr("周五"),tr("周六"),tr("周日"))[(draft.repeat.monthlyWeekday?:1)-1]) { draft=draft.copy(repeat=draft.repeat.copy(monthlyWeekday=listOf(tr("周一"),tr("周二"),tr("周三"),tr("周四"),tr("周五"),tr("周六"),tr("周日")).indexOf(it)+1)) }
+                                TaskChoice(tr("顺序"),listOf("第1个","第2个","第3个","第4个","最后一个"),if(draft.repeat.monthlyWeek==-1) "最后一个" else "第${draft.repeat.monthlyWeek}个") { choice -> val index=listOf("第1个","第2个","第3个","第4个","最后一个").indexOf(choice);if(index>=0) draft=draft.copy(repeat=draft.repeat.copy(monthlyWeek=if(index==4) -1 else index+1)) }
+                                TaskChoice(tr("星期"),listOf(tr("周一"),tr("周二"),tr("周三"),tr("周四"),tr("周五"),tr("周六"),tr("周日")),listOf(tr("周一"),tr("周二"),tr("周三"),tr("周四"),tr("周五"),tr("周六"),tr("周日"))[(draft.repeat.monthlyWeekday?:1)-1]) { draft=draft.copy(repeat=draft.repeat.copy(monthlyWeekday=listOf(tr("周一"),tr("周二"),tr("周三"),tr("周四"),tr("周五"),tr("周六"),tr("周日")).indexOf(it)+1)) }
                             }
                         }
                         NumberField(tr("总发生次数（0 为不限）"),draft.repeat.count?:0) { draft=draft.copy(repeat=draft.repeat.copy(count=it.takeIf { n->n>0 })) }
@@ -152,34 +136,58 @@ import java.time.*
                     }
                     }
                 }
+                TaskCardGroup {
+                    TaskChoice(tr("提醒方式"),listOf("普通通知","强提醒"),if(draft.mode==ReminderMode.ALARM) "强提醒" else "普通通知") {
+                        draft=draft.copy(mode=if(it=="强提醒") ReminderMode.ALARM else ReminderMode.NOTIFICATION)
+                        if(draft.mode==ReminderMode.ALARM && draft.mode.name !in settings.permissionGuidesSeen) {
+                            saveAfterGuide=false;permissionGuide=true
+                        }
+                    }
+                    if(guide==null) Column(Modifier.padding(horizontal=16.dp)) { ReminderReadinessNote(draft) }
+                    Box(Modifier.featureGuideAnchor("reminders")) { TaskDisclosure(tr("提醒时间"),draft.reminders.singleOrNull()?.let { cn.local.todo.reminder.reminderLabel(it,draft.zone) } ?: tr("{0} 个提醒点",draft.reminders.size)) { showReminder=!showReminder } }
+                    TaskExpansion(showReminder) {
+                    Text(tr("可设置多个提醒点；提前时间以分钟填写"),style=AppType.caption,color=LocalExtra.current.secondary)
+                    draft.reminders.forEachIndexed { index,point -> Row(verticalAlignment=Alignment.CenterVertically) {
+                        Text(cn.local.todo.reminder.reminderLabel(point,draft.zone),Modifier.weight(1f),style=AppType.body)
+                        AppIconButton({ draft=draft.copy(reminders=draft.reminders.filterIndexed { i,_->i!=index }) }) { GlassGlyph(AppIcons.Close1,tr("删除此提醒点")) }
+                    } }
+                    FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
+                        if(draft.kind==TimeKind.RANGE) TaskChoice(tr("基准"),listOf(tr("到期"),"开始"),if(anchor=="START") "开始" else tr("到期")) { anchor=if(it=="开始") "START" else "DUE" }
+                        MiuixField(lead,{ lead=it.filter(Char::isDigit).take(6) },label=tr("提前分钟"),modifier=Modifier.widthIn(min=120.dp,max=200.dp),singleLine=true)
+                        AppTextButton({ lead.toLongOrNull()?.let { draft=draft.copy(reminders=(draft.reminders+ReminderPoint(anchor,it)).distinct()) } }) { Text(tr("添加")) }
+                    }
+                    DateTimeField(tr("独立提醒时间"),absoluteDate,absoluteTime) { date,time -> absoluteDate=date;absoluteTime=time?:absoluteTime }
+                    AppTextButton({ val at=LocalDateTime.of(LocalDate.parse(absoluteDate),LocalTime.parse(absoluteTime)).atZone(ZoneId.of(draft.zone)).toInstant().toEpochMilli();draft=draft.copy(reminders=(draft.reminders+ReminderPoint(absoluteAt=at)).distinct()) }) { Text(tr("添加独立提醒")) }
+                    }
+                }
             }
-            Section(tr("整理"))
-            FormCard {
-                FormChoice("优先级",listOf("未设置","低","中","高"),listOf("未设置","低","中","高")[draft.priority.coerceIn(0,3)]) { draft=draft.copy(priority=listOf("未设置","低","中","高").indexOf(it)) }
-                FormDivider()
-                FormChoice("分类",listOf("无分类")+settings.categories,draft.category.ifBlank { "无分类" },displayValue={if(it=="无分类") tr(it) else it}) { draft=draft.copy(category=if(it=="无分类") "" else it) }
-                FormDivider()
-                AppTextField(draft.tags.joinToString("，"),{ draft=draft.copy(tags=it.split(',', '，').map(String::trim).filter(String::isNotBlank).distinct()) },label={ Text(tr("标签（逗号分隔）")) },modifier=Modifier.fillMaxWidth())
+            TaskCardGroup {
+                TaskInput(draft.note,{ draft=draft.copy(note=it) },tr("补充说明…"))
             }
-            FormCard {
-                FormAction(if(moreOptions) tr("收起更多选项") else tr("更多选项"),tr("子任务、附件、逾期处理")) { moreOptions=!moreOptions }
-                MotionDisclosure(moreOptions) {
-                Section(tr("子任务"))
+            TaskCardGroup {
+                TaskChoice("优先级",listOf("未设置","低","中","高"),listOf("未设置","低","中","高")[draft.priority.coerceIn(0,3)]) { draft=draft.copy(priority=listOf("未设置","低","中","高").indexOf(it)) }
+                TaskChoice("分类",listOf("无分类")+settings.categories,draft.category.ifBlank { "无分类" },displayValue={if(it=="无分类") tr(it) else it}) { draft=draft.copy(category=if(it=="无分类") "" else it) }
+                var tagText by rememberSaveable { mutableStateOf(draft.tags.joinToString("，")) }
+                TaskInput(tagText,{ tagText=it;draft=draft.copy(tags=it.split(',', '，').map(String::trim).filter(String::isNotBlank).distinct()) },tr("标签（逗号分隔）"))
+            }
+            TaskCardGroup {
+                TaskDisclosure(if(moreOptions) tr("收起更多选项") else tr("更多选项"),tr("子任务、附件、逾期处理")) { moreOptions=!moreOptions }
+                TaskExpansion(moreOptions) {
+                TaskSectionTitle(tr("子任务"))
                 draft.checklist.forEach { child -> Row(verticalAlignment=Alignment.CenterVertically) {
-                    Checkbox(child.done,{ value -> draft=draft.copy(checklist=draft.checklist.map { if(it.id==child.id) it.copy(done=value) else it }) })
-                    Text(child.text,Modifier.weight(1f),style=AppType.body)
+                    CheckboxPreference(child.text,child.done,{ value -> draft=draft.copy(checklist=draft.checklist.map { if(it.id==child.id) it.copy(done=value) else it }) },modifier=Modifier.weight(1f),insideMargin=PaddingValues(0.dp))
                     AppIconButton({ draft=draft.copy(checklist=draft.checklist.filter { it.id!=child.id }) }) { GlassGlyph(AppIcons.Close1,tr("移除子任务")) }
                 } }
                 Row(verticalAlignment=Alignment.CenterVertically) {
-                    AppTextField(checkText,{ checkText=it },label={ Text(tr("新子任务")) },modifier=Modifier.weight(1f),singleLine=true)
+                    MiuixField(checkText,{ checkText=it },label=tr("新子任务"),modifier=Modifier.weight(1f),singleLine=true)
                     AppTextButton({ if(checkText.isNotBlank()) { draft=draft.copy(checklist=draft.checklist+CheckItem(text=checkText.trim()));checkText="" } }) { Text(tr("添加")) }
                 }
-                Section(tr("附件"))
+                TaskSectionTitle(tr("附件"))
                 draft.attachments.forEach { a -> Row(verticalAlignment=Alignment.CenterVertically) { Text("${a.name} · ${a.size/1024} KB",Modifier.weight(1f),style=AppType.body);AppIconButton({ draft=draft.copy(attachments=draft.attachments.filter { it.id!=a.id }) }) { GlassGlyph(AppIcons.Close1,tr("移除附件")) } } }
                 AppOutlinedButton({ picker.launch(arrayOf("*/*")) },enabled=!saving) { Icon(AppIcons.File,null);Text(tr("添加图片或文件")) }
                 if(item?.task()?.repeat?.kind!=RepeatKind.NONE && item!=null) {
-                    Section(tr("修改范围"))
-                    Row(verticalAlignment=Alignment.CenterVertically) { AppSwitch(future,{ future=it });Text(if(future) tr("本期及以后") else tr("仅本期"),style=AppType.body) }
+                    TaskSectionTitle(tr("修改范围"))
+                    SwitchPreference(title=if(future) tr("本期及以后") else tr("仅本期"),checked=future,onCheckedChange={ future=it })
                     if(future) Text(tr("重复次数从本期重新计数，之前的历史保持原样"),style=AppType.caption,color=LocalExtra.current.secondary)
                 }
                     if(draft.kind!=TimeKind.NONE) {
@@ -212,18 +220,24 @@ import java.time.*
 @Composable fun Section(title: String) { SectionHeading(title) }
 @Composable fun NumberField(label: String,value: Int,onChange: (Int)->Unit) {
     var text by remember(value) { mutableStateOf(value.toString()) }
-    AppTextField(text,{ text=it.filter(Char::isDigit).take(6);text.toIntOrNull()?.let(onChange) },label={ Text(tr(label)) },singleLine=true,modifier=Modifier.fillMaxWidth(),keyboardOptions=androidx.compose.foundation.text.KeyboardOptions(keyboardType=androidx.compose.ui.text.input.KeyboardType.Number))
+    MiuixField(text,{ text=it.filter(Char::isDigit).take(6);text.toIntOrNull()?.let(onChange) },label=tr(label),singleLine=true,modifier=Modifier.fillMaxWidth(),keyboardOptions=androidx.compose.foundation.text.KeyboardOptions(keyboardType=androidx.compose.ui.text.input.KeyboardType.Number))
 }
 @Composable fun DateTimeField(label: String,date: String,time: String?,onChange: (String,String?)->Unit) {
     val c=pickerContext()
-    Column(verticalArrangement=Arrangement.spacedBy(6.dp)) { Text(tr(label),style=AppType.caption,color=LocalExtra.current.secondary)
-        FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
-            AppFilledTonalButton({ pickDate(c,date) { onChange(it,time) } },shape=AppShape.control,colors=ButtonDefaults.filledTonalButtonColors(containerColor=MaterialTheme.colorScheme.surfaceContainerHigh,contentColor=MaterialTheme.colorScheme.onSurface)) { Icon(AppIcons.OnThisDay,null,Modifier.size(18.dp),tint=MaterialTheme.colorScheme.primary);Spacer(Modifier.width(8.dp));Text(date,style=AppType.buttonLabel) }
-            if(time!=null) AppFilledTonalButton({ pickTime(c,time) { onChange(date,it) } },shape=AppShape.control,colors=ButtonDefaults.filledTonalButtonColors(containerColor=MaterialTheme.colorScheme.surfaceContainerHigh,contentColor=MaterialTheme.colorScheme.onSurface)) { Icon(AppIcons.Schedule,null,Modifier.size(18.dp),tint=MaterialTheme.colorScheme.primary);Spacer(Modifier.width(8.dp));Text(time,style=AppType.buttonLabel) }
+    FlowRow(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=12.dp),
+        horizontalArrangement=Arrangement.SpaceBetween,verticalArrangement=Arrangement.spacedBy(6.dp)) {
+        Text(tr(label),Modifier.align(Alignment.CenterVertically).padding(end=8.dp),
+            style=top.yukonga.miuix.kmp.theme.MiuixTheme.textStyles.main)
+        FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
+            TaskTimeChip(date.replace('-', '/')) { pickDate(c,date) { onChange(it,time) } }
+            if(time!=null) TaskTimeChip(time) { pickTime(c,time) { onChange(date,it) } }
         }
     }
 }
-@Composable fun TimeField(label: String,time: String,onChange: (String)->Unit) { val c=pickerContext();AppOutlinedButton({ pickTime(c,time,onChange) }) { Text("$label：$time") } }
+@Composable fun TimeField(label: String,time: String,onChange: (String)->Unit) {
+    val c=pickerContext()
+    TaskDisclosure(label,time) { pickTime(c,time,onChange) }
+}
 @Composable private fun pickerContext(): android.content.Context {
     val context=LocalContext.current;val dark=LocalExtra.current.dark
     return remember(context,dark) { android.view.ContextThemeWrapper(context,if(dark) cn.local.todo.R.style.TodoPickerDark else cn.local.todo.R.style.TodoPickerLight) }

@@ -12,4 +12,6 @@
     <string name="beta3_1">Corrected misaligned blur and harsh edges in the top bar</string>
     <string name="beta3_2">Removed</string>
     <string name="beta3_3">First-launch tutorial animation</string>
+    <string name="beta4_editor">Redesigned New Task and Task Details with official MiuiX components</string>
+    <string name="beta4_update">Moved app updates to the ToDo-MiuiX repository</string>
 </resources>

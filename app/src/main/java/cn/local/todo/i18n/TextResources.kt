@@ -5,6 +5,8 @@ import cn.local.todo.R
 /** Generated from tools/locales; keys are authored copy, never user data. */
 internal object TextResources {
     val ids: Map<String,Int> = mapOf(
+        "使用 MiuiX 官方组件重新设计“新建待办”和“待办详情”页面" to R.string.beta4_editor,
+        "将应用更新源迁移至 ToDo-MiuiX 仓库" to R.string.beta4_update,
         "搜索栏布局，随页面内容滚动" to R.string.beta3_0,
         "顶栏渐进模糊错位及边界明显的问题" to R.string.beta3_1,
         "移除" to R.string.beta3_2,

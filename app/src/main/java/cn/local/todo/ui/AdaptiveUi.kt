@@ -70,12 +70,12 @@ enum class PageNavigation { Back, Cancel }
 /** A page in either the single window or the independently scrolling detail pane. */
 // chromeModifier targets the floating header, rather than the page root.
 @SuppressLint("ModifierParameter")
-@Composable fun FullPage(title: String,onClose: ()->Unit,closeLabel: String?=null,action: (@Composable ()->Unit)?=null,chromeModifier: Modifier=Modifier,paintBackground: Boolean=true,navigation: PageNavigation=PageNavigation.Back,translateTitle: Boolean=true,content: @Composable ColumnScope.()->Unit) {
+@Composable fun FullPage(title: String,onClose: ()->Unit,closeLabel: String?=null,action: (@Composable ()->Unit)?=null,chromeModifier: Modifier=Modifier,paintBackground: Boolean=true,navigation: PageNavigation=PageNavigation.Back,translateTitle: Boolean=true,compactHeader:Boolean=false,headerBottom:@Composable ()->Unit={},content: @Composable ColumnScope.()->Unit) {
     val pane=LocalPaneLayout.current;val haze=rememberGlassState()
     val density=LocalDensity.current
     var headerHeight by remember { mutableStateOf(0.dp) }
     val scroll=top.yukonga.miuix.kmp.basic.MiuixScrollBehavior()
-    val expand=!pane.wide && !pane.compact
+    val expand=!compactHeader && !pane.wide && !pane.compact
     val reserved=if(headerHeight>0.dp) headerHeight+8.dp else WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+if(expand) 116.dp else 64.dp
     BackHandler(enabled=LocalBackNavigationEnabled.current,onBack=onClose)
     CompositionLocalProvider(LocalGlassState provides haze,LocalMeasuredPageTop provides reserved) {
@@ -100,7 +100,7 @@ enum class PageNavigation { Back, Cancel }
             top.yukonga.miuix.kmp.glass.GlassTopAppBar(
                 buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
                 title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
-                navigationIcon=back,actions=actions,scrollBehavior=scroll)
+                navigationIcon=back,actions=actions,scrollBehavior=scroll,bottomContent=headerBottom)
 
         }
     }

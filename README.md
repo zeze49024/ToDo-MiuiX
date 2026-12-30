@@ -2,7 +2,9 @@
 
 「待办」Android 重制版。基于 Kotlin、Jetpack Compose 和 [MiuiX](https://github.com/compose-miuix-ui/miuix) 0.9.5-rc07。
 
-## V3.0.0-beta3 开发分支
+## V3.0.0-beta4 预发布版
+
+- 新建与详情使用 MiuiX 表单和偏好组件。预发布更新通过本仓库 main 分支的 `updates.json` 与 GitHub Releases 分发。
 
 - 默认 HyperOS 4，通过设置中的「界面风格」切换 HyperOS 3，背景模糊与平滑圆角独立控制。
 - 手机使用四项底部导航，待办页右上角提供新建入口，待办、日历和分组页的搜索栏随内容滚动，宽屏使用侧栏，待办和详情可同时显示。

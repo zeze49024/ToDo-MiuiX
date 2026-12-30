@@ -15,8 +15,8 @@ android {
         applicationId = "cn.local.todo"
         minSdk = 29
         targetSdk = 37
-        versionCode = 60
-        versionName = "3.0.0-beta3"
+        versionCode = 61
+        versionName = "3.0.0-beta4"
         testInstrumentationRunner = "cn.local.todo.TodoTestRunner"
     }
     buildFeatures { compose = true; buildConfig = true }

@@ -12,4 +12,6 @@
     <string name="beta3_1">上部バーのぼかしのずれと境界線を修正</string>
     <string name="beta3_2">削除</string>
     <string name="beta3_3">初回起動時のガイドアニメーション</string>
+    <string name="beta4_editor">MiuiX 公式コンポーネントでタスク作成と詳細画面を刷新</string>
+    <string name="beta4_update">アプリの更新元を ToDo-MiuiX リポジトリに変更</string>
 </resources>

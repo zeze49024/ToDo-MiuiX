@@ -44,11 +44,12 @@ class UpdatePolicyTest {
         rejected { UpdatePolicy.parse(UpdatePolicy.json.encodeToString(UpdateIndex(stable = release(channel = "beta")))) }
     }
     @Test fun rejectsUntrustedUrlsAndOtherPackages() {
-        for(url in listOf("http://github.com/zeze49024/todo-releases/releases/download/v/a.apk",
-            "https://github.com.evil.test/zeze49024/todo-releases/releases/download/v/a.apk",
-            "https://github.com/other/todo-releases/releases/download/v/a.apk",
-            "https://github.com/zeze49024/todo-releases/releases/download/../a.apk",
-            "https://github.com/zeze49024/todo-releases/releases/download/%2e%2e/a.apk")) {
+        for(url in listOf("https://github.com/zeze49024/todo-releases/releases/download/v/a.apk",
+            "http://github.com/zeze49024/ToDo-MiuiX/releases/download/v/a.apk",
+            "https://github.com.evil.test/zeze49024/ToDo-MiuiX/releases/download/v/a.apk",
+            "https://github.com/other/ToDo-MiuiX/releases/download/v/a.apk",
+            "https://github.com/zeze49024/ToDo-MiuiX/releases/download/../a.apk",
+            "https://github.com/zeze49024/ToDo-MiuiX/releases/download/%2e%2e/a.apk")) {
             rejected { UpdatePolicy.validate(release().copy(apkUrl = url)) }
         }
         rejected { UpdatePolicy.validate(release().copy(packageName = "evil.app")) }

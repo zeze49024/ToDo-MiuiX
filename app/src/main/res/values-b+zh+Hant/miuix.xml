@@ -12,4 +12,6 @@
     <string name="beta3_1">頂欄漸進模糊錯位及邊界明顯的問題</string>
     <string name="beta3_2">移除</string>
     <string name="beta3_3">首次啟動引導動畫</string>
+    <string name="beta4_editor">使用 MiuiX 官方元件重新設計「新增待辦」和「待辦詳情」頁面</string>
+    <string name="beta4_update">將應用程式更新來源移至 ToDo-MiuiX 儲存庫</string>
 </resources>

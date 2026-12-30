@@ -12,4 +12,6 @@
     <string name="beta3_1">顶栏渐进模糊错位及边界明显的问题</string>
     <string name="beta3_2">移除</string>
     <string name="beta3_3">首次启动引导动画</string>
+    <string name="beta4_editor">使用 MiuiX 官方组件重新设计“新建待办”和“待办详情”页面</string>
+    <string name="beta4_update">将应用更新源迁移至 ToDo-MiuiX 仓库</string>
 </resources>
