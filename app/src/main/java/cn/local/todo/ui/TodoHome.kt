@@ -287,7 +287,7 @@ import java.time.format.DateTimeFormatter
                         top.yukonga.miuix.kmp.basic.MiuixScrollBehavior()
                     }
                     val scrolled by remember(barScroll) { derivedStateOf { barScroll.state.contentOffset < -1f } }
-                    var headerHeight by remember(tab,showSearch,selecting,wide) { mutableStateOf(0) }
+                    var headerHeight by remember(tab,showSearch,selecting,wide,compact,density,this@BoxWithConstraints.maxWidth) { mutableStateOf(0) }
                     val top=if(headerHeight>0) with(density){headerHeight.toDp()}+8.dp
                         else WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+if(showSearch) 132.dp else 72.dp
                     val bottom=WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()+112.dp+headerExtra()+companionSpace+if(selecting && largeText()) 112.dp else 0.dp
@@ -304,7 +304,7 @@ import java.time.format.DateTimeFormatter
                                 }
                             },multiSelect=selecting,checkedIds=selection.ids,locked=batchBusy,
                                 onOpen={ trashDetail=it },onSelect={ vm.toggleSelection(it) },onLongPress={ id->shownTrash.firstOrNull { it.occurrenceId==id }?.let { beginSelection(it.before()) } },onRestore={ vm.trashAction(setOf(it),true) })
-                            visibleTab==2->FocusPage(vm,if(compact) top else top-24.dp,bottom) {settingsInitial="提醒能力检查";settingSection="提醒能力检查";showSettings=true}
+                            visibleTab==2->FocusPage(vm,top,bottom) {settingsInitial="提醒能力检查";settingSection="提醒能力检查";showSettings=true}
                             visibleTab==1 && !search->CalendarPage(filtered,settings.calendarMonth,{ vm.setting { s->s.copy(calendarMonth=it) } },{ openTask(it) },{ complete(it) },LocalDate.parse(calendarDate),{ calendarDate=it.toString() },!wide,top,bottom,margin,{ startAdd() })
                             visibleTab==3 && !search->GroupsGrid(filtered,settings,grouping,{ grouping=it;group=null;closeDetail() },group,{ closeDetail();group=it },{ newGroup=true },top,bottom,margin,enabled=!adding && editor==null)
                             else->TasksGrid(filtered,now,{ openTask(it) },{ complete(it) },{ startAdd() },top,bottom,margin,grouped=!search && !history && state=="未完成" && sort=="截止时间",header={
@@ -330,8 +330,8 @@ import java.time.format.DateTimeFormatter
                         history -> tr("完成历史")
                         else -> listOf(tr("待办"),tr("日历"),tr("专注"),tr("分组"))[tab]
                     }
-                    Column(Modifier.fillMaxWidth().onSizeChanged { headerHeight=it.height }
-                        .background(MaterialTheme.colorScheme.background)) {
+                    // Leave content visible under MiuiX's fading band, including the search row.
+                    Box(Modifier.fillMaxWidth().onSizeChanged { headerHeight=maxOf(headerHeight,it.height) }) {
                         if(selecting) {
                             BatchHeader(scrolled,selection.ids.size,matchingIds.isNotEmpty() && selection.ids.containsAll(matchingIds),!batchBusy,selectionReady,
                                 { vm.selectAll(matchingIds) },{ vm.exitSelection();batchDeleteItems=null;trashDeleteItems=null })
@@ -356,12 +356,14 @@ import java.time.format.DateTimeFormatter
                                     focusManager.clearFocus();menu=true
                                 },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled),enabled=enabled)
                             }
-                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
+                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
                                 title=caption,isContentScrolled=scrolled,scrollBehavior=barScroll,expandable=!compact && !wide,
-                                backdrop=glassBackdrop(haze),actions=actions)
-                            if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
-                                vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
-                            },Modifier.padding(horizontal=margin).padding(bottom=6.dp))
+                                backdrop=glassBackdrop(haze),actions=actions,
+                                bottomContent={
+                                    if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
+                                        vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
+                                    },Modifier.padding(horizontal=margin).padding(bottom=6.dp))
+                                })
                         }
                     }
                     MoreActionsMenu(menu,{menu=false},haze,history,!recycleMode && tab!=2,anchor=anchor,

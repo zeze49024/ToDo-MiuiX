@@ -97,7 +97,7 @@ enum class PageNavigation { Back, Cancel }
             }.then(chromeModifier)
             val actions:@Composable RowScope.()->Unit={if(action!=null) Box(Modifier.widthIn(max=144.dp)) {action()}}
             top.yukonga.miuix.kmp.glass.GlassTopAppBar(
-                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
+                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
                 title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)
 
