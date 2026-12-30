@@ -297,8 +297,8 @@ import java.time.format.DateTimeFormatter
                             vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
                         },Modifier)
                     }
-                    GlassSource(haze,Modifier.fillMaxSize().cardBackdrop().nestedScroll(barScroll.nestedScrollConnection)) {
-                        MotionContent(tab,Modifier.fillMaxSize(),direction={ from,to -> if(to>from) 1 else -1 }) { visibleTab ->
+                    GlassSource(haze,Modifier.fillMaxSize()) {
+                        MotionContent(tab,Modifier.fillMaxSize().cardBackdrop().nestedScroll(barScroll.nestedScrollConnection),direction={ from,to -> if(to>from) 1 else -1 }) { visibleTab ->
                         CompositionLocalProvider(LocalCardSource provides "master:$visibleTab:$calendarDate") {
                         val results = if(search && visibleTab in listOf(1,3)) HomeMatches(
                             filtered, matchingTotal, now, detail?.id, { openTask(it) }, { complete(it) },
@@ -334,7 +334,6 @@ import java.time.format.DateTimeFormatter
                     }
                     }
                     }
-                    HeaderBlur(haze,scrolled)
                     val anchor=rememberGlassPopupAnchor()
                     val caption=when {
                         showSettings -> tr("设置")
@@ -367,7 +366,7 @@ import java.time.format.DateTimeFormatter
                                     focusManager.clearFocus();menu=true
                                 },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled),enabled=enabled)
                             }
-                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,bandOverhang=24.dp,
+                            GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
                                 title=caption,isContentScrolled=scrolled,scrollBehavior=barScroll,expandable=!compact && !wide,
                                 backdrop=glassBackdrop(haze),actions=actions)
                         }

@@ -1,6 +1,6 @@
 # ToDo-MiuiX
 
-「待办」Android 重制版。基于 Kotlin、Jetpack Compose 和 [MiuiX](https://github.com/compose-miuix-ui/miuix) 0.9.5-rc06。
+「待办」Android 重制版。基于 Kotlin、Jetpack Compose 和 [MiuiX](https://github.com/compose-miuix-ui/miuix) 0.9.5-rc07。
 
 ## V3.0.0-beta3 开发分支
 

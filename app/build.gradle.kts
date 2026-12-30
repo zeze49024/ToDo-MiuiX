@@ -39,7 +39,7 @@ android {
 kotlin { jvmToolchain(21); compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 dependencies {
-    listOf("ui","preference","glass","blur","icons-symbol").forEach { implementation("top.yukonga.miuix.kmp:miuix-$it-android:0.9.5-rc06") }
+    listOf("ui","preference","glass","blur","icons-symbol").forEach { implementation("top.yukonga.miuix.kmp:miuix-$it-android:0.9.5-rc07") }
     implementation(platform("androidx.compose:compose-bom:2026.09.00"))
     implementation("androidx.core:core-ktx:1.17.0")
     implementation("androidx.activity:activity-compose:1.13.0")

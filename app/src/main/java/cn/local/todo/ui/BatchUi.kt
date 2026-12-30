@@ -47,7 +47,7 @@ import cn.local.todo.ui.GlassState
         subtitle=if(ready) tr("长按多选 · 点击切换选择") else tr("正在加载完整筛选结果…"),
         modifier=Modifier.semantics { liveRegion=LiveRegionMode.Polite },
         expandable=false,isContentScrolled=scrolled,backdrop=glassBackdrop(LocalGlassState.current),
-        buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,bandOverhang=24.dp,
+        buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
         navigationIcon={ GlassButton(AppIcons.Close1,tr("退出多选"),onCancel,enabled=enabled) },
         actions={
             AppTextButton(onAll,enabled=enabled && ready,

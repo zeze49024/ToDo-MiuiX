@@ -21,7 +21,6 @@ import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -39,7 +38,7 @@ private val LocalMeasuredPageTop=compositionLocalOf<Dp?> { null }
 
 // Resolve the radius against the measured diameter, including density rounding.
 internal val RoundGlassShape = androidx.compose.foundation.shape.CornerSize(50).let { half ->
-    top.yukonga.miuix.kmp.material.GlassShape(half, half, half, half, smoothing = 0f)
+    top.yukonga.miuix.kmp.material.GlassShape(half, half, half, half, extension = 0f)
 }
 internal val HeaderButtonSize = top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaults.ButtonSize
 
@@ -82,11 +81,12 @@ enum class PageNavigation { Back, Cancel }
     CompositionLocalProvider(LocalGlassState provides haze,LocalMeasuredPageTop provides reserved) {
         Box(Modifier.fillMaxSize().then(if(paintBackground) Modifier.background(MaterialTheme.colorScheme.background) else Modifier).imePadding()) {
             CompositionLocalProvider(LocalOverscrollFactory provides null) {
-                GlassSource(haze,Modifier.fillMaxSize().padding(bottom=pane.bottom)
-                    .overScrollVertical(onOffsetChanged={scroll.state.overscrollOffset=it})
-                    .nestedScroll(scroll.nestedScrollConnection)) { Column(Modifier.fillMaxSize(),content=content) }
+                GlassSource(haze,Modifier.fillMaxSize()) {
+                    Column(Modifier.fillMaxSize().padding(bottom=pane.bottom)
+                        .overScrollVertical(onOffsetChanged={scroll.state.overscrollOffset=it})
+                        .nestedScroll(scroll.nestedScrollConnection),content=content)
+                }
             }
-            HeaderBlur(haze,scroll.state.contentOffset < -1f)
             val back:@Composable ()->Unit={
                 GlassButton(if(navigation==PageNavigation.Back) AppIcons.ChevronBackward else AppIcons.Close1,
                     closeLabel?:if(navigation==PageNavigation.Back) tr("返回上一页") else tr("取消编辑"),onClose,
@@ -98,7 +98,7 @@ enum class PageNavigation { Back, Cancel }
             }.then(chromeModifier)
             val actions:@Composable RowScope.()->Unit={if(action!=null) Box(Modifier.widthIn(max=144.dp)) {action()}}
             top.yukonga.miuix.kmp.glass.GlassTopAppBar(
-                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,bandOverhang=24.dp,
+                buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
                 title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)
 
@@ -107,9 +107,7 @@ enum class PageNavigation { Back, Cancel }
 }
 
 @Composable fun pageTopSpace(): Dp = LocalMeasuredPageTop.current?: (WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + (if(LocalPaneLayout.current.compact) 72.dp else 112.dp)+headerExtra())
-@Composable fun PageTopGradient() {
-    Box(Modifier.fillMaxWidth().height(pageTopSpace()).background(Brush.verticalGradient(0f to MaterialTheme.colorScheme.background,.70f to MaterialTheme.colorScheme.background.copy(alpha=.97f),1f to Color.Transparent)))
-}
+
 @Composable fun FormCard(modifier: Modifier=Modifier,content: @Composable ColumnScope.()->Unit) {
     top.yukonga.miuix.kmp.basic.Card(modifier.fillMaxWidth().animateContentSize(AppMotion.page()),insideMargin=PaddingValues(0.dp)) { Column(Modifier.fillMaxWidth().padding(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp),content=content) }
 }
