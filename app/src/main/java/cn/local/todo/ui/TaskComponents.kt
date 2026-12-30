@@ -73,18 +73,15 @@ internal fun TaskExpansion(visible: Boolean, content: @Composable ColumnScope.()
 }
 
 @Composable
-internal fun TaskDetailSection(title: String, icon: ImageVector, summary: String? = null,
+internal fun TaskDetailSection(title: String, summary: String? = null,
     modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
-    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Row(Modifier.padding(horizontal = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Icon(icon, null, Modifier.size(17.dp), tint = MiuixTheme.colorScheme.primary)
-            SmallTitle(title, Modifier.weight(1f), insideMargin = PaddingValues(start = 6.dp))
+    TaskCardGroup(modifier) {
+        Row(Modifier.padding(start=16.dp,end=16.dp,top=16.dp,bottom=4.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(title, Modifier.weight(1f), style=AppType.cardTitle)
             if (summary != null) Text(summary, style = AppType.caption, color = LocalExtra.current.secondary)
         }
-        TaskCardGroup {
-            Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(6.dp), content = content)
-        }
+        Column(Modifier.fillMaxWidth().padding(horizontal=16.dp).padding(top=6.dp,bottom=14.dp),
+            verticalArrangement=Arrangement.spacedBy(6.dp),content=content)
     }
 }
 
@@ -120,7 +117,14 @@ internal fun TaskModes(kind: TimeKind, onChange: (TimeKind) -> Unit) {
 }
 
 @Composable
-internal fun TaskTimeChip(value: String, onClick: () -> Unit) {
+internal fun TaskTimeChip(value: String, onClick: (() -> Unit)? = null) {
+    if (onClick == null) {
+        Card(cornerRadius=18.dp, colors=CardDefaults.defaultColors(color=MiuixTheme.colorScheme.secondaryVariant),
+            insideMargin=PaddingValues(horizontal=10.dp, vertical=4.dp)) {
+            Text(value, style=AppType.body.copy(fontSize=15.sp))
+        }
+        return
+    }
     Button(onClick = onClick, minWidth = 0.dp, minHeight = 32.dp, cornerRadius = 18.dp,
         insideMargin = PaddingValues(horizontal = 10.dp, vertical = 4.dp)) {
         Text(value, style = AppType.body.copy(fontSize = 15.sp))
@@ -129,9 +133,9 @@ internal fun TaskTimeChip(value: String, onClick: () -> Unit) {
 
 @Composable
 internal fun TaskValueRow(label: String, value: String) {
-    FlowRow(Modifier.fillMaxWidth().padding(vertical = 9.dp),
+    FlowRow(Modifier.fillMaxWidth().padding(vertical = 14.dp),
         horizontalArrangement = Arrangement.SpaceBetween, verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text(label, Modifier.padding(end = 12.dp), style = MiuixTheme.textStyles.main)
-        Text(value, style = AppType.inputText, color = MiuixTheme.colorScheme.onSurface.copy(alpha = 0.60f))
+        Text(value, style = MiuixTheme.textStyles.body2, color = MiuixTheme.colorScheme.onSurface.copy(alpha = 0.60f))
     }
 }

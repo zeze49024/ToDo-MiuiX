@@ -196,10 +196,14 @@ import java.time.format.DateTimeFormatter
                 Row(Modifier.padding(top=10.dp),horizontalArrangement=Arrangement.spacedBy(6.dp),verticalAlignment=Alignment.Top) {
                     val timeColor=if(overdue) MaterialTheme.colorScheme.error else if(task.kind==TimeKind.NONE) LocalExtra.current.secondary else MaterialTheme.colorScheme.primary
                     val timeText=if(overdue) overdueText(now-item.due) else compactTime(task)
-                    Icon(if(overdue) AppIcons.Schedule else AppIcons.OnThisDay,null,Modifier.padding(top=3.dp).size(16.dp),tint=timeColor)
+                    val timeStyle=AppType.cardTime
+                    val lineBox=with(androidx.compose.ui.platform.LocalDensity.current) { timeStyle.lineHeight.toDp() }
+                    Box(Modifier.height(lineBox),contentAlignment=Alignment.Center) {
+                        Icon(if(overdue) AppIcons.Schedule else AppIcons.OnThisDay,null,Modifier.size(lineBox*0.8f),tint=timeColor)
+                    }
                     // Prefer wrapping a range between its endpoints on narrow,
                     // enlarged-text cards; expose the original time to readers.
-                    Text(timeText.replace("–","–\u200B"),modifier=Modifier.weight(1f).clearAndSetSemantics { text=AnnotatedString(timeText) },style=if(task.kind==TimeKind.NONE) AppType.cardTime else AppType.cardTime.copy(fontSize=15.sp,lineHeight=22.sp,fontWeight=FontWeight.SemiBold),color=timeColor)
+                    Text(timeText.replace("–","–\u200B"),modifier=Modifier.weight(1f).clearAndSetSemantics { text=AnnotatedString(timeText) },style=timeStyle,color=timeColor)
                 }
                 if(task.note.isNotBlank()) Text(task.note,modifier=Modifier.padding(top=8.dp),style=AppType.taskMeta,color=LocalExtra.current.secondary,maxLines=2,overflow=TextOverflow.Ellipsis)
                 if(task.mode==ReminderMode.ALARM || item.paused || item.state=="SKIPPED" || item.state=="COMPLETED") {

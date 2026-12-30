@@ -84,7 +84,7 @@ enum class PageNavigation { Back, Cancel }
                 GlassSource(haze,Modifier.fillMaxSize()) {
                     Column(Modifier.fillMaxSize().padding(bottom=pane.bottom)
                         .overScrollVertical(onOffsetChanged={scroll.state.overscrollOffset=it})
-                        .nestedScroll(scroll.nestedScrollConnection),content=content)
+                        .nestedScroll(scroll.contentScrollConnection()),content=content)
                 }
             }
             val back:@Composable ()->Unit={

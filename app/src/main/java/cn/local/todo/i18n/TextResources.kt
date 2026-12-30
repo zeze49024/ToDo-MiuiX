@@ -5,6 +5,10 @@ import cn.local.todo.R
 /** Generated from tools/locales; keys are authored copy, never user data. */
 internal object TextResources {
     val ids: Map<String,Int> = mapOf(
+        "下调底部悬浮导航栏位置" to R.string.m3_beta5_0,
+        "统一待办详情与新建待办的页面布局" to R.string.m3_beta5_1,
+        "顶栏标题过早收起的问题" to R.string.m3_beta5_2,
+        "更多菜单收起时图标瞬移的问题" to R.string.m3_beta5_3,
         "使用 MiuiX 官方组件重新设计“新建待办”和“待办详情”页面" to R.string.beta4_editor,
         "将应用更新源迁移至 ToDo-MiuiX 仓库" to R.string.beta4_update,
         "搜索栏布局，随页面内容滚动" to R.string.beta3_0,

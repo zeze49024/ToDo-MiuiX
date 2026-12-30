@@ -14,4 +14,8 @@
     <string name="beta3_3">初回起動時のガイドアニメーション</string>
     <string name="beta4_editor">MiuiX 公式コンポーネントでタスク作成と詳細画面を刷新</string>
     <string name="beta4_update">アプリの更新元を ToDo-MiuiX リポジトリに変更</string>
+    <string name="m3_beta5_0">下部のフローティングナビゲーションを下に移動</string>
+    <string name="m3_beta5_1">タスク詳細と新規作成のレイアウトを統一</string>
+    <string name="m3_beta5_2">ヘッダーのタイトルが早く縮小する問題</string>
+    <string name="m3_beta5_3">メニューを閉じるときにその他アイコンがずれる問題</string>
 </resources>

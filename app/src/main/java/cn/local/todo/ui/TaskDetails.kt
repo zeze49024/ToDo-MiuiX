@@ -4,22 +4,16 @@ package cn.local.todo.ui
 import cn.local.todo.i18n.tr
 
 import androidx.compose.foundation.*
-import androidx.compose.foundation.selection.toggleable
-import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.basic.Icon
-import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.preference.CheckboxPreference
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
 import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.text.style.TextDecoration
 import cn.local.todo.data.*
 import cn.local.todo.domain.*
 import cn.local.todo.reminder.*
@@ -36,27 +30,35 @@ import kotlinx.coroutines.*
                 Spacer(Modifier.height((pageTopSpace()-8.dp).coerceAtLeast(0.dp)))
                 TaskCardGroup(Modifier.featureGuideAnchor("detail-title")) {
                     Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement=Arrangement.spacedBy(8.dp)) {
-                    Text(when(item.state) { "COMPLETED"->tr("已完成");"SKIPPED"->tr("已跳过");else->if(item.paused) tr("待完成 · 后续提醒已暂停") else tr("待完成") },modifier=Modifier,style=AppType.sectionLabel,color=MaterialTheme.colorScheme.primary)
-                    Text(task.title,Modifier,style=AppType.detailTitle)
-                    if(task.note.isNotBlank()) SelectionContainerCompat(task.note)
-                    if(task.priority>0 || task.category.isNotBlank() || task.repeat.kind!=RepeatKind.NONE)
-                    FlowRow(horizontalArrangement=Arrangement.spacedBy(6.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
-                        if(task.priority>0) Box(Modifier) { PriorityBadge(task.priority) }
-                        if(task.category.isNotBlank()) Box(Modifier) { MetaPill(task.category,AppIcons.Folder) }
-                        if(task.repeat.kind!=RepeatKind.NONE) MetaPill(tr(repeatLabel(task.repeat.kind)),AppIcons.Cycle)
-                    }
-                    if(task.tags.isNotEmpty()) FlowRow(horizontalArrangement=Arrangement.spacedBy(10.dp),verticalArrangement=Arrangement.spacedBy(4.dp)) {
-                        task.tags.forEach { Text("#$it",modifier=Modifier,style=AppType.caption,color=LocalExtra.current.secondary) }
-                    }
+                        Text(task.title,style=AppType.sheetTitle)
+                        Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween) {
+                            Text(when(item.state) {
+                                "COMPLETED" -> tr("已完成")
+                                "SKIPPED" -> tr("已跳过")
+                                else -> if(item.paused) tr("待完成 · 后续提醒已暂停") else tr("待完成")
+                            },Modifier.weight(1f),style=AppType.taskMeta,color=MaterialTheme.colorScheme.primary)
+                            Text(tr(when(task.kind) {
+                                TimeKind.TIMED -> "日期时间"
+                                TimeKind.ALL_DAY -> "全天"
+                                TimeKind.RANGE -> "起止时间"
+                                TimeKind.NONE -> "无截止时间"
+                            }),style=AppType.taskMeta,color=LocalExtra.current.secondary)
+                        }
                     if(item.ended!=null) ContentHint(tr("{0}于 {1}" ,if(item.state=="SKIPPED") tr("跳过") else tr("完成"),java.time.Instant.ofEpochMilli(item.ended).atZone(java.time.ZoneId.systemDefault()).format(cn.local.todo.i18n.appDateFormatter("yyyy年M月d日 HH:mm"))))
                 }
                 }
-                TaskCardGroup(Modifier.featureGuideAnchor("detail-time")) {
-                    Column(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=6.dp)) {
-                        if(task.kind==TimeKind.RANGE) TaskValueRow(tr("开始时间"),"${task.startDate} ${task.startTime}")
-                        TaskValueRow(if(task.kind==TimeKind.ALL_DAY) tr("待办日期") else tr("截止时间"),
-                            if(task.kind==TimeKind.RANGE) "${task.date} ${task.time}" else taskTime(task))
-                        if(task.kind!=TimeKind.NONE) TaskValueRow(tr("重复规则"),tr(repeatLabel(task.repeat.kind)))
+                if(task.kind!=TimeKind.NONE) {
+                    TaskCardGroup(Modifier.featureGuideAnchor("detail-time")) {
+                        if(task.kind==TimeKind.RANGE) TaskDateRow(tr("开始时间"),task.startDate,task.startTime)
+                        if(task.kind==TimeKind.ALL_DAY) {
+                            TaskDateRow(tr("待办日期"),task.date,null)
+                            TaskDateRow(tr("全天提醒时间"),null,task.allDayReminder)
+                        } else TaskDateRow(tr("截止时间"),task.date,task.time)
+                    }
+                    TaskCardGroup {
+                        Box(Modifier.padding(horizontal=16.dp)) {
+                            TaskValueRow(tr("重复规则"),tr(repeatLabel(task.repeat.kind)))
+                        }
                     }
                 }
                 if(task.kind!=TimeKind.NONE || task.reminders.any { it.absoluteAt!=null }) TaskCardGroup {
@@ -69,19 +71,29 @@ import kotlinx.coroutines.*
                         if(item.paused) ContentHint(tr("本期后续提醒已停止，可在下方恢复。"))
                     }
                 }
+                if(task.note.isNotBlank()) TaskCardGroup {
+                    Box(Modifier.padding(16.dp)) { SelectionContainerCompat(task.note) }
+                }
+                if(task.priority>0 || task.category.isNotBlank() || task.tags.isNotEmpty()) TaskCardGroup {
+                    Column(Modifier.padding(horizontal=16.dp)) {
+                        if(task.priority>0) TaskValueRow(tr("优先级"),tr(listOf("未设置","低","中","高")[task.priority.coerceIn(0,3)]))
+                        if(task.category.isNotBlank()) TaskValueRow(tr("分类"),task.category)
+                        if(task.tags.isNotEmpty()) TaskValueRow(tr("标签"),task.tags.joinToString("  ") { "#$it" })
+                    }
+                }
                 TaskFocusSection(vm,item)
-                if(task.checklist.isNotEmpty()) TaskDetailSection(tr("子任务"),AppIcons.Tasks,tr("{0} / {1} 已完成" ,task.checklist.count { it.done },task.checklist.size),modifier=Modifier) {
+                if(task.checklist.isNotEmpty()) TaskDetailSection(tr("子任务"),tr("{0} / {1} 已完成" ,task.checklist.count { it.done },task.checklist.size),modifier=Modifier) {
                     task.checklist.forEachIndexed { index,child ->
                         if(index>0) FormDivider()
                         CheckboxPreference(child.text,child.done,{ vm.run { vm.repo.checklist(item.id,child.id) } },
                             insideMargin=PaddingValues(vertical=8.dp))
                     }
                 }
-                if(task.attachments.isNotEmpty()) TaskDetailSection(tr("附件"),AppIcons.File,tr("{0} 个文件" ,task.attachments.size),modifier=Modifier) {
+                if(task.attachments.isNotEmpty()) TaskDetailSection(tr("附件"),tr("{0} 个文件" ,task.attachments.size),modifier=Modifier) {
                     task.attachments.forEach { a -> AttachmentCard(a) { vm.run { withContext(Dispatchers.Main) { AttachmentStore(c).open(a) } } } }
                 }
                 if(item.state=="OPEN") {
-                    TaskDetailSection(tr("提醒操作"),AppIcons.Notifications,modifier=Modifier) {
+                    TaskDetailSection(tr("提醒操作"),modifier=Modifier) {
                         Column {
                             TaskAction(tr("稍后提醒"),tr("延后本次提醒"),AppIcons.AlarmMuted,onClick={ snooze=true })
                             FormDivider()
@@ -111,6 +123,17 @@ import kotlinx.coroutines.*
         }
     }
     if(snooze) SnoozeDialog({ snooze=false }) { minutes,at -> vm.run { vm.repo.snooze(item.id,minutes,at) };snooze=false;onClose() }
+}
+@Composable private fun TaskDateRow(label:String,date:String?,time:String?) {
+    FlowRow(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=12.dp),
+        horizontalArrangement=Arrangement.SpaceBetween,verticalArrangement=Arrangement.spacedBy(6.dp)) {
+        Text(label,Modifier.align(Alignment.CenterVertically).padding(end=8.dp),
+            style=top.yukonga.miuix.kmp.theme.MiuixTheme.textStyles.main)
+        FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
+            date?.let { TaskTimeChip(it.replace('-', '/')) }
+            time?.let { TaskTimeChip(it) }
+        }
+    }
 }
 @Composable private fun SelectionContainerCompat(text: String) { androidx.compose.foundation.text.selection.SelectionContainer { Text(text,style=AppType.body) } }
 @Composable fun AttachmentCard(a: Attachment,onOpen: ()->Unit) {

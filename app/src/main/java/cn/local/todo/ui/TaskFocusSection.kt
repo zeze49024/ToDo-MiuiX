@@ -35,7 +35,7 @@ import java.time.format.DateTimeFormatter
     val activeRoot by produceState<String?>(null,state?.taskId,state?.seriesId) {
         value=state?.seriesId?:state?.taskId?.let {vm.repo.dao.occurrence(it)}?.let {vm.repo.dao.definition(it.definitionId)?.focusSeriesId?:it.definitionId}
     }
-    TaskDetailSection(tr("待办专注统计"),AppIcons.Timer,modifier=Modifier.testTag("task-focus-stats")) {
+    TaskDetailSection(tr("待办专注统计"),modifier=Modifier.testTag("task-focus-stats")) {
         if(item.task().repeat.kind!=RepeatKind.NONE) FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
             FilterChip(!series,{series=false},label={Text(tr("当前期次"))},modifier=Modifier.testTag("task-focus-current"))
             FilterChip(series,{series=true},label={Text(tr("整个系列"))},modifier=Modifier.testTag("task-focus-series"))

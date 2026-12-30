@@ -32,7 +32,8 @@ import androidx.compose.ui.platform.LocalFocusManager
 ) {
     Box {
         GlassTransformPopup(show=expanded,onDismissRequest=onDismiss,anchor=anchor,backdrop=glassBackdrop(source),
-            anchorContent={GlassGlyph(AppIcons.More,null)},
+            // The glyph stays in the header, independent of the moving panel and rebound layer.
+            anchorContent={},
             modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("more-glass-menu")) {
             GlassPopupItem(tr("我的"),onMy,Modifier.testTag("more-my"),AppIcons.Profile,summary=tr("统计与常用功能"))
             if(showFilter) GlassPopupItem(tr("筛选与排序"),onFilter,Modifier.testTag("more-filter"),AppIcons.Filter)

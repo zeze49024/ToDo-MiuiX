@@ -14,4 +14,8 @@
     <string name="beta3_3">首次启动引导动画</string>
     <string name="beta4_editor">使用 MiuiX 官方组件重新设计“新建待办”和“待办详情”页面</string>
     <string name="beta4_update">将应用更新源迁移至 ToDo-MiuiX 仓库</string>
+    <string name="m3_beta5_0">下调底部悬浮导航栏位置</string>
+    <string name="m3_beta5_1">统一待办详情与新建待办的页面布局</string>
+    <string name="m3_beta5_2">顶栏标题过早收起的问题</string>
+    <string name="m3_beta5_3">更多菜单收起时图标瞬移的问题</string>
 </resources>

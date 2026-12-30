@@ -2,17 +2,19 @@
   "schemaVersion": 1,
   "stable": null,
   "beta": {
-    "versionCode": 61,
-    "versionName": "3.0.0-beta4",
+    "versionCode": 62,
+    "versionName": "3.0.0-beta5",
     "channel": "beta",
-    "publishedAt": "2026-12-30T03:07:25Z",
+    "publishedAt": "2026-12-30T07:11:19Z",
     "notes": [
-      "1、重制 使用 MiuiX 官方组件重新设计“新建待办”和“待办详情”页面；",
-      "2、优化 将应用更新源迁移至 ToDo-MiuiX 仓库。"
+      "1、优化 下调底部悬浮导航栏位置；",
+      "2、优化 统一待办详情与新建待办的页面布局；",
+      "3、修复 顶栏标题过早收起的问题；",
+      "4、修复 更多菜单收起时图标瞬移的问题。"
     ],
-    "apkUrl": "https://github.com/zeze49024/ToDo-MiuiX/releases/download/v3.0.0-beta4/todo-3.0.0-beta4.apk",
-    "sizeBytes": 65486925,
-    "sha256": "07a871dd5fe9d8d55fd30c558eb06dc6dffcb96ae4cc96f1075a58cd79b22e33",
+    "apkUrl": "https://github.com/zeze49024/ToDo-MiuiX/releases/download/v3.0.0-beta5/todo-3.0.0-beta5.apk",
+    "sizeBytes": 65505953,
+    "sha256": "7920f62545637e9ad883f3a72cfc39769591ce650a2db4ed56f9dda9d8452130",
     "minSdk": 29,
     "packageName": "cn.local.todo"
   }

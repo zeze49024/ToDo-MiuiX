@@ -3,6 +3,7 @@ package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
 import top.yukonga.miuix.kmp.glass.*
+import top.yukonga.miuix.kmp.theme.MiuixTheme
 
 import cn.local.todo.app
 
@@ -298,7 +299,7 @@ import java.time.format.DateTimeFormatter
                         },Modifier)
                     }
                     GlassSource(haze,Modifier.fillMaxSize()) {
-                        MotionContent(tab,Modifier.fillMaxSize().cardBackdrop().nestedScroll(barScroll.nestedScrollConnection),direction={ from,to -> if(to>from) 1 else -1 }) { visibleTab ->
+                        MotionContent(tab,Modifier.fillMaxSize().cardBackdrop().nestedScroll(barScroll.contentScrollConnection()),direction={ from,to -> if(to>from) 1 else -1 }) { visibleTab ->
                         CompositionLocalProvider(LocalCardSource provides "master:$visibleTab:$calendarDate") {
                         val results = if(search && visibleTab in listOf(1,3)) HomeMatches(
                             filtered, matchingTotal, now, detail?.id, { openTask(it) }, { complete(it) },
@@ -362,9 +363,27 @@ import java.time.format.DateTimeFormatter
                                     },modifier=Modifier.semantics {testTagsAsResourceId=true}.testTag("focus-history-button"),enabled=enabled)
                                     Spacer(Modifier.width(8.dp))
                                 }
-                                GlassButton(AppIcons.More,tr("更多"),{
-                                    focusManager.clearFocus();menu=true
-                                },modifier=Modifier.motionAnchor("menu",motion).glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled),enabled=enabled)
+                                Box(Modifier.size(HeaderButtonSize).motionAnchor("menu",motion),
+                                    contentAlignment=Alignment.Center) {
+                                    val opacity by animateFloatAsState(
+                                        targetValue=if(menu) 0f else 1f,
+                                        animationSpec=tween(durationMillis=80,delayMillis=if(menu) 0 else 100),
+                                        label="menu-glyph"
+                                    )
+                                    GlassIconButton(
+                                        onClick={ if(enabled) { focusManager.clearFocus();menu=true } },
+                                        modifier=Modifier.size(HeaderButtonSize)
+                                            .glassPopupAnchor(anchor,HeaderButtonSize/2,floating=scrolled)
+                                            .semantics {
+                                                contentDescription=tr("更多")
+                                                if(!enabled) disabled()
+                                            },
+                                        size=HeaderButtonSize,shape=RoundGlassShape,backdrop=glassBackdrop(haze)
+                                    ) {}
+                                    Box(Modifier.graphicsLayer { alpha=opacity }) {
+                                        GlassGlyph(AppIcons.More,null,MiuixTheme.colorScheme.onSurface)
+                                    }
+                                }
                             }
                             GlassTopAppBar(buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
                                 title=caption,isContentScrolled=scrolled,scrollBehavior=barScroll,expandable=!compact && !wide,
@@ -393,11 +412,11 @@ import java.time.format.DateTimeFormatter
             // Older accessibility caches can otherwise retain its hidden nodes.
             key(motion.addButtonOwned) {
             AnimatedVisibility(showCompanion,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180)),exit=fadeOut(tween(120))) {
-                Box(Modifier.navigationBarsPadding().padding(start=20.dp,end=20.dp,bottom=82.dp).widthIn(max=560.dp).fillMaxWidth()) {
+                Box(Modifier.navigationBarsPadding().padding(start=20.dp,end=20.dp,bottom=74.dp).widthIn(max=560.dp).fillMaxWidth()) {
                     activeFocus?.takeIf {it.active()}?.let {focus->FocusCompanion(context.app.focus,focus,Modifier.fillMaxWidth().onSizeChanged {companionHeight=with(density) {it.height.toDp()}}) {message->scope.launch {snack.showSnackbar(message)}}}
                 }
             }
-            AnimatedVisibility(!rail && !selecting && (!overlay || motion.addButtonOwned) && !keyboard,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180))+slideInVertically(tween(180)) { it/8 },exit=fadeOut(tween(120))) { Row(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(horizontal=20.dp,vertical=14.dp).widthIn(max=560.dp).fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp,Alignment.End),verticalAlignment=Alignment.CenterVertically) {
+            AnimatedVisibility(!rail && !selecting && (!overlay || motion.addButtonOwned) && !keyboard,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180))+slideInVertically(tween(180)) { it/8 },exit=fadeOut(tween(120))) { Row(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(start=20.dp,end=20.dp,top=14.dp,bottom=6.dp).widthIn(max=560.dp).fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp,Alignment.End),verticalAlignment=Alignment.CenterVertically) {
                 FloatingNavigation(haze,tab,switchPage,Modifier.weight(1f).graphicsLayer { alpha=navigationAlpha }.then(if(!wide && motion.addButtonOwned) Modifier.clearAndSetSemantics { } else Modifier),enabled=!adding && editor==null && !motion.addButtonOwned)
             }
             }

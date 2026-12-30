@@ -14,4 +14,8 @@
     <string name="beta3_3">首次啟動引導動畫</string>
     <string name="beta4_editor">使用 MiuiX 官方元件重新設計「新增待辦」和「待辦詳情」頁面</string>
     <string name="beta4_update">將應用程式更新來源移至 ToDo-MiuiX 儲存庫</string>
+    <string name="m3_beta5_0">下調底部懸浮導覽列位置</string>
+    <string name="m3_beta5_1">統一待辦詳情與新增待辦的頁面配置</string>
+    <string name="m3_beta5_2">頂部標題過早收合的問題</string>
+    <string name="m3_beta5_3">更多選單收合時圖示瞬移的問題</string>
 </resources>

@@ -23,6 +23,11 @@ import cn.local.todo.app
 
 internal data class AboutChange(val kind: String,val text: String,val issue: String="")
 internal val currentAboutChanges get()=listOf(
+    AboutChange("优化",tr("下调底部悬浮导航栏位置")),
+    AboutChange("优化",tr("统一待办详情与新建待办的页面布局")),
+    AboutChange("修复",tr("顶栏标题过早收起的问题")),
+    AboutChange("修复",tr("更多菜单收起时图标瞬移的问题")))
+private val miuixBeta4Changes get()=listOf(
     AboutChange("重制",tr("使用 MiuiX 官方组件重新设计“新建待办”和“待办详情”页面")),
     AboutChange("优化",tr("将应用更新源迁移至 ToDo-MiuiX 仓库")))
 private val miuixBeta3Changes get()=listOf(
@@ -44,6 +49,7 @@ private val stable202Changes get()=listOf(
 internal data class AboutRelease(val version: String,val tag: String,val changes: List<AboutChange>)
 /** The current version is separate; keep only the five most recent historical versions. */
 internal val historicalAboutReleases get()=listOf(
+    AboutRelease("3.0.0-beta4","about-300-beta4",miuixBeta4Changes),
     AboutRelease("3.0.0-beta3","about-300-beta3",miuixBeta3Changes),
     AboutRelease("3.0.0-beta2","about-300-beta2",miuixBeta2Changes),
     AboutRelease("3.0.0-beta1","about-300-beta1",firstMiuixChanges),
