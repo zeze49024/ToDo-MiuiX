@@ -4,8 +4,6 @@ import cn.local.todo.i18n.tr
 
 import android.content.Intent
 import androidx.compose.foundation.layout.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -37,7 +35,7 @@ import java.time.format.DateTimeFormatter
     val activeRoot by produceState<String?>(null,state?.taskId,state?.seriesId) {
         value=state?.seriesId?:state?.taskId?.let {vm.repo.dao.occurrence(it)}?.let {vm.repo.dao.definition(it.definitionId)?.focusSeriesId?:it.definitionId}
     }
-    ContentSection(tr("待办专注统计"),Icons.Outlined.Timer,modifier=Modifier.testTag("task-focus-stats")) {
+    ContentSection(tr("待办专注统计"),AppIcons.Timer,modifier=Modifier.testTag("task-focus-stats")) {
         if(item.task().repeat.kind!=RepeatKind.NONE) FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
             FilterChip(!series,{series=false},label={Text(tr("当前期次"))},modifier=Modifier.testTag("task-focus-current"))
             FilterChip(series,{series=true},label={Text(tr("整个系列"))},modifier=Modifier.testTag("task-focus-series"))

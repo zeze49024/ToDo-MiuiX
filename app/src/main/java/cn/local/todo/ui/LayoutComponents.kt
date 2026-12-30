@@ -7,8 +7,6 @@ import android.annotation.SuppressLint
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.*
@@ -66,7 +64,7 @@ import androidx.compose.ui.semantics.*
             if(description!=null) Text(description,style=AppType.caption,color=LocalExtra.current.secondary)
             if(value!=null && value.isNotBlank()) Text(value,style=AppType.caption,color=valueColor)
         }
-        Icon(Icons.Outlined.ChevronRight,null,Modifier.size(18.dp),tint=LocalExtra.current.tertiary)
+        Icon(AppIcons.ChevronForward,null,Modifier.size(18.dp),tint=LocalExtra.current.tertiary)
     }
 }
 

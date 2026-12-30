@@ -8,9 +8,6 @@ import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.ArrowBack
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -68,7 +65,7 @@ internal fun transferTitle(ui: LanUi)=when(ui.stage) {
                     val wide=maxWidth>=840.dp && !largeText()
                     Column(Modifier.fillMaxSize().padding(horizontal=if(wide) 36.dp else 24.dp)) {
                         Row(Modifier.fillMaxWidth().heightIn(min=72.dp).padding(vertical=12.dp).testTag("sync-transfer-header"),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-                            if(terminal) GlassButton(Icons.AutoMirrored.Outlined.ArrowBack,tr("返回设备列表"),onDone)
+                            if(terminal) GlassButton(AppIcons.ChevronBackward,tr("返回设备列表"),onDone)
                             Text(tr("局域网同步"),Modifier.weight(1f),style=AppType.sheetTitle)
                             Text(if(ui.stage==SyncStage.DONE) tr("双方已完成") else if(ui.stage==SyncStage.ERROR) tr("需核对") else if(ui.stage==SyncStage.CANCELLED) tr("已结束") else tr("前台同步"),style=AppType.caption,color=if(ui.stage==SyncStage.DONE) LocalExtra.current.low else LocalExtra.current.secondary)
                         }
@@ -135,10 +132,10 @@ internal fun transferTitle(ui: LanUi)=when(ui.stage) {
         }
         Glass(haze,if(success) CircleShape else AppShape.card,Modifier.size(if(running) 112.dp else 104.dp,if(running) 132.dp else 104.dp).graphicsLayer { rotationZ=if(running) -5f else 0f;scaleX=settled.value;scaleY=settled.value },light=if(running) .12f else .04f) {
             if(running) Column(Modifier.fillMaxSize().padding(20.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
-                Icon(Icons.Outlined.Notes,null,Modifier.size(28.dp),tint=blue)
+                Icon(AppIcons.Notes,null,Modifier.size(28.dp),tint=blue)
                 Box(Modifier.width(66.dp).height(3.dp).background(blue.copy(alpha=.4f),CircleShape))
                 Box(Modifier.width(40.dp).height(3.dp).background(blue.copy(alpha=.25f),CircleShape))
-            } else Box(Modifier.fillMaxSize(),contentAlignment=Alignment.Center) { Icon(when {success->Icons.Outlined.Check;ui.stage==SyncStage.ERROR->Icons.Outlined.WifiOff;ui.stage==SyncStage.CANCELLED->Icons.Outlined.Close;ui.transfer?.phase==TransferPhase.SAVE->Icons.Outlined.Save;else->Icons.Outlined.FactCheck},null,Modifier.size(42.dp),tint=tint) }
+            } else Box(Modifier.fillMaxSize(),contentAlignment=Alignment.Center) { Icon(when {success->AppIcons.Ok;ui.stage==SyncStage.ERROR->AppIcons.NoNetwork1;ui.stage==SyncStage.CANCELLED->AppIcons.Close1;ui.transfer?.phase==TransferPhase.SAVE->AppIcons.Save;else->AppIcons.MarkAllAsRead},null,Modifier.size(42.dp),tint=tint) }
         }
         if(running) repeat(3) { index ->
             Glass(null,AppShape.card,Modifier.size(72.dp,88.dp).graphicsLayer {

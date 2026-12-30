@@ -14,16 +14,10 @@ import androidx.compose.foundation.interaction.*
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
-import top.yukonga.miuix.kmp.icon.MiuixIcons
-import top.yukonga.miuix.kmp.icon.symbol.*
-import top.yukonga.miuix.kmp.symbol.toImageVector
 import androidx.compose.ui.draw.rotate
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.semantics.testTagsAsResourceId
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -51,25 +45,9 @@ internal val HeaderButtonSize = top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaul
 
 @Composable
 internal fun GlassGlyph(icon: ImageVector, label: String?, tint: Color = MaterialTheme.colorScheme.onSurface) {
-    val symbol = remember(icon) {
-        when (icon) {
-            Icons.Outlined.Add -> MiuixIcons.Symbol.Add
-            Icons.Outlined.MoreHoriz -> MiuixIcons.Symbol.More
-            Icons.Outlined.Close -> MiuixIcons.Symbol.Close1
-            Icons.Outlined.Check -> MiuixIcons.Symbol.Ok
-            Icons.Outlined.Edit -> MiuixIcons.Symbol.Edit
-            Icons.Outlined.DeleteOutline -> MiuixIcons.Symbol.Delete
-            Icons.Outlined.PlayArrow -> MiuixIcons.Symbol.Play
-            Icons.Outlined.Pause -> MiuixIcons.Symbol.Pause
-            Icons.AutoMirrored.Outlined.ArrowBack, Icons.Outlined.ChevronLeft -> MiuixIcons.Symbol.ChevronBackward
-            Icons.Outlined.ChevronRight -> MiuixIcons.Symbol.ChevronForward
-            else -> null
-        }?.toImageVector()
-    }
-    if (symbol == null) Icon(icon, label, Modifier.size(24.dp), tint = tint)
-    else top.yukonga.miuix.kmp.basic.Icon(
-        imageVector = symbol, contentDescription = label, tint = tint,
-        modifier = if (icon == Icons.Outlined.MoreHoriz) Modifier.rotate(90f) else Modifier
+    top.yukonga.miuix.kmp.basic.Icon(
+        imageVector = icon, contentDescription = label, tint = tint,
+        modifier = if (icon == AppIcons.More) Modifier.rotate(90f) else Modifier
     )
 }
 
@@ -109,7 +87,7 @@ enum class PageNavigation { Back, Cancel }
                     .nestedScroll(scroll.nestedScrollConnection)) { Column(Modifier.fillMaxSize(),content=content) }
             }
             val back:@Composable ()->Unit={
-                GlassButton(if(navigation==PageNavigation.Back) Icons.AutoMirrored.Outlined.ArrowBack else Icons.Outlined.Close,
+                GlassButton(if(navigation==PageNavigation.Back) AppIcons.ChevronBackward else AppIcons.Close1,
                     closeLabel?:if(navigation==PageNavigation.Back) tr("返回上一页") else tr("取消编辑"),onClose,
                     modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag(if(navigation==PageNavigation.Back) "page-back" else "page-cancel").featureGuideAnchor("detail-close",title=="待办详情"))
             }
@@ -120,7 +98,7 @@ enum class PageNavigation { Back, Cancel }
             val actions:@Composable RowScope.()->Unit={if(action!=null) Box(Modifier.widthIn(max=144.dp)) {action()}}
             top.yukonga.miuix.kmp.glass.GlassTopAppBar(
                 buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
-                isContentScrolled=true,title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
+                title=caption,modifier=bar,expandable=expand,backdrop=glassBackdrop(haze),
                 navigationIcon=back,actions=actions,scrollBehavior=scroll)
 
         }
@@ -144,12 +122,12 @@ enum class PageNavigation { Back, Cancel }
                 Text(shownLabel,Modifier.testTag("form-choice-label"),style=AppType.body)
                 Text(shownValue,Modifier.testTag("form-choice-value"),style=AppType.taskMeta,color=LocalExtra.current.secondary)
             }
-            Icon(Icons.Outlined.ChevronRight,null,Modifier.size(20.dp).testTag("form-choice-chevron"),tint=LocalExtra.current.secondary)
+            Icon(AppIcons.ChevronForward,null,Modifier.size(20.dp).testTag("form-choice-chevron"),tint=LocalExtra.current.secondary)
         } else
         Row(Modifier.fillMaxWidth().heightIn(min=52.dp).clickable { expanded=true }.padding(vertical=8.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
             Text(shownLabel,Modifier.weight(1f).testTag("form-choice-label"),style=AppType.body)
             Text(shownValue,Modifier.weight(1f,fill=false).testTag("form-choice-value"),style=AppType.taskMeta,color=LocalExtra.current.secondary)
-            Icon(Icons.Outlined.ChevronRight,null,Modifier.size(20.dp).testTag("form-choice-chevron"),tint=LocalExtra.current.secondary)
+            Icon(AppIcons.ChevronForward,null,Modifier.size(20.dp).testTag("form-choice-chevron"),tint=LocalExtra.current.secondary)
         }
         AppDropdownMenu(expanded,{ expanded=false }) { values.distinct().forEach { value -> DropdownMenuItem({ Text(displayValue(value)) },{ onChoose(value);expanded=false }) } }
     }
@@ -165,13 +143,13 @@ enum class PageNavigation { Back, Cancel }
                 Text(label,Modifier.weight(1f),style=AppType.body)
                 if(value.isNotBlank()) Text(value,Modifier.weight(1f,fill=false),style=AppType.taskMeta,color=LocalExtra.current.secondary)
             }
-            Icon(Icons.Outlined.ChevronRight,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)
+            Icon(AppIcons.ChevronForward,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)
         }
     }
 }
 
 @Composable fun FormDivider() { HorizontalDivider(color=LocalExtra.current.divider.copy(alpha=.75f)) }
-@Composable fun EmptyState(title: String,description: String,icon: ImageVector=Icons.Outlined.TaskAlt,action: String?=null,onAction: ()->Unit={}) {
+@Composable fun EmptyState(title: String,description: String,icon: ImageVector=AppIcons.Log1,action: String?=null,onAction: ()->Unit={}) {
     Column(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=64.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(16.dp)) {
         Icon(icon,null,Modifier.size(52.dp),tint=LocalExtra.current.tertiary)
         Text(title,style=AppType.sheetTitle)

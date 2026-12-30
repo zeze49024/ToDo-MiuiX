@@ -10,9 +10,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Close
-import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -131,8 +128,8 @@ import androidx.compose.ui.unit.*
                     enabled=enabled,interactionSource=interaction,
                     colors=IconButtonDefaults.iconButtonColors(containerColor=Color.Transparent)) {
                     Box(Modifier.size(24.dp)) {
-                        Icon(Icons.Outlined.Search,null,Modifier.fillMaxSize().graphicsLayer { alpha=1f-p },tint=LocalExtra.current.glassSecondary)
-                        Icon(Icons.Outlined.Close,null,Modifier.fillMaxSize().graphicsLayer { alpha=p },tint=LocalExtra.current.glassSecondary)
+                        Icon(AppIcons.Search,null,Modifier.fillMaxSize().graphicsLayer { alpha=1f-p },tint=LocalExtra.current.glassSecondary)
+                        Icon(AppIcons.Close1,null,Modifier.fillMaxSize().graphicsLayer { alpha=p },tint=LocalExtra.current.glassSecondary)
                     }
                 }
                 }

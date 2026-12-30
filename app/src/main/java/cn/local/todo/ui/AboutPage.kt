@@ -7,8 +7,6 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -109,13 +107,13 @@ private val stable200Changes get()=listOf(
                     }
                     AppFilledTonalButton({context.app.updates.check(true)},Modifier.heightIn(min=48.dp).testTag("about-check-update"),
                         colors=ButtonDefaults.filledTonalButtonColors(containerColor=MaterialTheme.colorScheme.primaryContainer,contentColor=MaterialTheme.colorScheme.primary)) {
-                        Icon(Icons.Outlined.SystemUpdate,null,Modifier.size(18.dp));Spacer(Modifier.width(8.dp));Text(tr("检查更新"))
+                        Icon(AppIcons.SystemUpdate,null,Modifier.size(18.dp));Spacer(Modifier.width(8.dp));Text(tr("检查更新"))
                     }
                 }
             }
             @Composable fun contents() {
                 FormCard(Modifier.testTag("about-release-notes")) {
-                    Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween) {Text(tr("更新日志"),Modifier.weight(1f).semantics {heading()},style=AppType.sectionTitle);Icon(Icons.Outlined.History,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)}
+                    Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween) {Text(tr("更新日志"),Modifier.weight(1f).semantics {heading()},style=AppType.sectionTitle);Icon(AppIcons.Recent,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)}
                     AboutDisclosure("V${BuildConfig.VERSION_NAME}","about-current-release",true) {
                         currentAboutChanges.forEach {change ->
                             Row(horizontalArrangement=Arrangement.spacedBy(10.dp),verticalAlignment=Alignment.Top) {
@@ -136,7 +134,7 @@ private val stable200Changes get()=listOf(
                 FormCard {AboutDisclosure(tr("致谢与开源许可"),"about-credits",true) {
                     Text(tr("特别感谢"),style=AppType.caption,color=LocalExtra.current.secondary)
                     Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-                        IconTile(Icons.Outlined.PersonOutline)
+                        IconTile(AppIcons.Profile)
                         Text(tr("用户 Rihang737"),style=AppType.settingsLabel,modifier=Modifier.testTag("about-thanks-rihang"))
                     }
                     FormDivider()
@@ -145,9 +143,9 @@ private val stable200Changes get()=listOf(
                         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp)) {Text(project,Modifier.weight(1f),style=AppType.taskMeta,color=MaterialTheme.colorScheme.primary);Text(author,Modifier.weight(.65f),style=AppType.caption,color=LocalExtra.current.secondary)}
                     }
                     FormDivider()
-                    ActionRow(tr("开源组件与许可"),icon=Icons.Outlined.Code,onClick={licenses=true})
+                    ActionRow(tr("开源组件与许可"),icon=AppIcons.HtmlViewer,onClick={licenses=true})
                 }}
-                FormCard {ActionRow(tr("重新观看功能引导"),icon=Icons.Outlined.TouchApp,onClick=replayGuide)}
+                FormCard {ActionRow(tr("重新观看功能引导"),icon=AppIcons.Start,onClick=replayGuide)}
             }
             @Composable fun footer() {Column(Modifier.fillMaxWidth().padding(vertical=20.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(5.dp)) {
                 Text(tr("待办 · 用清晰的待办与提醒，安排每一天"),style=AppType.caption,color=LocalExtra.current.secondary)
@@ -176,7 +174,7 @@ private val stable200Changes get()=listOf(
         Row(Modifier.fillMaxWidth().heightIn(min=48.dp).clickable {open=!open}.testTag(tag)
             .semantics {stateDescription=if(open) tr("已展开") else tr("已折叠")},verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
             Text(title,Modifier.weight(1f),style=AppType.settingsLabel)
-            Icon(Icons.Outlined.ChevronRight,null,Modifier.size(20.dp).graphicsLayer {rotationZ=angle},tint=LocalExtra.current.secondary)
+            Icon(AppIcons.ChevronForward,null,Modifier.size(20.dp).graphicsLayer {rotationZ=angle},tint=LocalExtra.current.secondary)
         }
         if(open) content()
     }

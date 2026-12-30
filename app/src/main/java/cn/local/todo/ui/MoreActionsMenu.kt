@@ -3,8 +3,6 @@ package cn.local.todo.ui
 import cn.local.todo.i18n.tr
 
 import androidx.compose.foundation.layout.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.*
@@ -34,14 +32,14 @@ import androidx.compose.ui.platform.LocalFocusManager
 ) {
     Box {
         GlassTransformPopup(show=expanded,onDismissRequest=onDismiss,anchor=anchor,backdrop=glassBackdrop(source),
-            anchorContent={GlassGlyph(Icons.Outlined.MoreHoriz,null)},
+            anchorContent={GlassGlyph(AppIcons.More,null)},
             modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("more-glass-menu")) {
-            GlassPopupItem(tr("我的"),onMy,Modifier.testTag("more-my"),Icons.Outlined.PersonOutline,summary=tr("统计与常用功能"))
-            if(showFilter) GlassPopupItem(tr("筛选与排序"),onFilter,Modifier.testTag("more-filter"),Icons.Outlined.FilterList)
-            GlassPopupItem(if(history) tr("返回待办") else tr("完成历史"),onHistory,Modifier.testTag("more-history"),Icons.Outlined.History)
+            GlassPopupItem(tr("我的"),onMy,Modifier.testTag("more-my"),AppIcons.Profile,summary=tr("统计与常用功能"))
+            if(showFilter) GlassPopupItem(tr("筛选与排序"),onFilter,Modifier.testTag("more-filter"),AppIcons.Filter)
+            GlassPopupItem(if(history) tr("返回待办") else tr("完成历史"),onHistory,Modifier.testTag("more-history"),AppIcons.Recent)
             HorizontalDivider(Modifier.padding(horizontal=16.dp,vertical=4.dp))
-            GlassPopupItem(tr("管理分类与标签"),onGroups,Modifier.testTag("more-groups"),Icons.Outlined.FolderOpen)
-            GlassPopupItem(tr("设置"),onSettings,Modifier.testTag("more-settings"),Icons.Outlined.Settings)
+            GlassPopupItem(tr("管理分类与标签"),onGroups,Modifier.testTag("more-groups"),AppIcons.Folder)
+            GlassPopupItem(tr("设置"),onSettings,Modifier.testTag("more-settings"),AppIcons.Settings)
         }
     }
 }

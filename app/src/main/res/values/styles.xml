@@ -1,16 +1,18 @@
 <resources>
     <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:fontFamily">sans</item>
+        <item name="android:fontFamily">@font/misans_vf</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowActionModeOverlay">true</item>
         <item name="android:windowBackground">@color/window_surface</item>
         <item name="android:colorAccent">#2865DE</item>
     </style>
     <style name="TodoPickerLight" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:fontFamily">@font/misans_vf</item>
         <item name="android:colorAccent">#2865DE</item>
         <item name="android:colorBackground">#FFFFFF</item>
     </style>
     <style name="TodoPickerDark" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:fontFamily">@font/misans_vf</item>
         <item name="android:colorAccent">#A5C7FF</item>
         <item name="android:colorBackground">#182A3C</item>
     </style>

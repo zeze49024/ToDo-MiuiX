@@ -6,8 +6,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -37,7 +35,7 @@ import kotlinx.coroutines.*
             val showMark=maxWidth/LocalDensity.current.fontScale>=300.dp
             Row(Modifier.fillMaxWidth().heightIn(min=56.dp).padding(start=12.dp,end=4.dp,top=4.dp,bottom=4.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                 if(showMark) Box(Modifier.size(28.dp).background(accent.copy(alpha=.10f),CircleShape),contentAlignment=Alignment.Center) {
-                    Icon(if(state.phase==FocusPhase.WORK) Icons.Outlined.Timer else Icons.Outlined.Coffee,null,Modifier.size(17.dp),tint=accent)
+                    Icon(if(state.phase==FocusPhase.WORK) AppIcons.Timer else AppIcons.Sleep,null,Modifier.size(17.dp),tint=accent)
                 }
                 Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(2.dp)) {
                     Text(state.title(),Modifier.testTag("focus-companion-title"),style=AppType.groupLabel.copy(fontSize=14.sp,lineHeight=18.sp,fontWeight=FontWeight.Medium),maxLines=1,overflow=TextOverflow.Ellipsis)
@@ -51,7 +49,7 @@ import kotlinx.coroutines.*
                     if(!busy) {busy=true;scope.launch {try {if(paused)manager.resume(state.token) else manager.pause(state.token)}
                         catch(e: CancellationException) {throw e} catch(e: Exception) {onError(e.message?:tr("操作失败，请重试"))} finally {busy=false}}}
                 },Modifier.size(HeaderButtonSize).testTag("focus-companion-pause"),enabled=!busy) {
-                    GlassGlyph(if(paused) Icons.Outlined.PlayArrow else Icons.Outlined.Pause,if(paused) tr("继续") else tr("暂停"),tint=accent)
+                    GlassGlyph(if(paused) AppIcons.Play else AppIcons.Pause,if(paused) tr("继续") else tr("暂停"),tint=accent)
                 }
             }
         }

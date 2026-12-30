@@ -13,7 +13,10 @@
 
 使用 JDK 21 和 Android SDK Platform 37.2，最低支持 Android 10。通过 Android Studio 配置 SDK，或设置 ANDROID_HOME。
 
+首次构建前请阅读并接受[小米 MiSans 许可协议](https://hyperos.mi.com/font/zh/download/)，运行下方第一条命令从小米下载并校验 MiSans VF。字体仅嵌入应用，遵循小米的单独许可，不纳入本仓库的 GPL 授权。
+
 ```powershell
+.\prepare-misans.ps1
 .\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
 ```
 

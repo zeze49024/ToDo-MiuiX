@@ -8,8 +8,6 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -43,14 +41,14 @@ import cn.local.todo.ui.GlassState
     return angle.asState()
 }
 
-@Composable fun BatchHeader(count: Int, allSelected: Boolean, enabled: Boolean, ready: Boolean, onAll: () -> Unit, onCancel: () -> Unit) {
+@Composable fun BatchHeader(scrolled: Boolean, count: Int, allSelected: Boolean, enabled: Boolean, ready: Boolean, onAll: () -> Unit, onCancel: () -> Unit) {
     top.yukonga.miuix.kmp.glass.GlassTopAppBar(
         title=tr("已选 {0} 项",count),
         subtitle=if(ready) tr("长按多选 · 点击切换选择") else tr("正在加载完整筛选结果…"),
         modifier=Modifier.semantics { liveRegion=LiveRegionMode.Polite },
-        expandable=false,isContentScrolled=true,backdrop=glassBackdrop(LocalGlassState.current),
+        expandable=false,isContentScrolled=scrolled,backdrop=glassBackdrop(LocalGlassState.current),
         buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,
-        navigationIcon={ GlassButton(Icons.Outlined.Close,tr("退出多选"),onCancel,enabled=enabled) },
+        navigationIcon={ GlassButton(AppIcons.Close1,tr("退出多选"),onCancel,enabled=enabled) },
         actions={
             AppTextButton(onAll,enabled=enabled && ready,
                 modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("batch-all")) {
@@ -67,14 +65,14 @@ object BatchWiggleProbe { val angles = java.util.concurrent.ConcurrentHashMap<St
     Glass(glass, if(largeText()) AppShape.card else CircleShape, Modifier.widthIn(max = 560.dp).fillMaxWidth().semantics { testTagsAsResourceId=true }.testTag("batch-actions")) {
         FlowRow(Modifier.fillMaxWidth().padding(horizontal = 10.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp),maxItemsInEachRow=if(largeText()) 1 else 3) {
             AppTextButton({ feedback();onPin() },Modifier.weight(1f).heightIn(min=48.dp).testTag("batch-pin"),enabled=enabled && selected>0) {
-                Column(horizontalAlignment=Alignment.CenterHorizontally) { Icon(Icons.Outlined.PushPin,null,Modifier.size(18.dp));Text(if(allPinned) tr("取消置顶") else tr("置顶"),style=AppType.caption) }
+                Column(horizontalAlignment=Alignment.CenterHorizontally) { Icon(AppIcons.Pin,null,Modifier.size(18.dp));Text(if(allPinned) tr("取消置顶") else tr("置顶"),style=AppType.caption) }
             }
             AppTextButton({ feedback();onComplete() }, Modifier.weight(1f).heightIn(min = 48.dp).testTag("batch-complete"), enabled = enabled && open > 0) {
-                Column(horizontalAlignment=Alignment.CenterHorizontally) { Icon(Icons.Outlined.CheckCircle,null,Modifier.size(18.dp));Text(tr("标记完成"),style=AppType.caption) }
+                Column(horizontalAlignment=Alignment.CenterHorizontally) { Icon(AppIcons.MarkAsRead,null,Modifier.size(18.dp));Text(tr("标记完成"),style=AppType.caption) }
             }
             AppTextButton({ feedback();onDelete() }, Modifier.weight(1f).heightIn(min = 48.dp).testTag("batch-delete"), enabled = enabled && selected > 0,
                 colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) {
-                Column(horizontalAlignment=Alignment.CenterHorizontally) { Icon(Icons.Outlined.DeleteOutline,null,Modifier.size(18.dp));Text(tr("删除"),style=AppType.caption) }
+                Column(horizontalAlignment=Alignment.CenterHorizontally) { Icon(AppIcons.Delete,null,Modifier.size(18.dp));Text(tr("删除"),style=AppType.caption) }
             }
         }
     }
@@ -90,7 +88,7 @@ object BatchWiggleProbe { val angles = java.util.concurrent.ConcurrentHashMap<St
             .pointerInput(Unit) { detectTapGestures {} }) {
             Column(Modifier.fillMaxWidth().background(if(usesSolidGlassBackground()) solidGlassColor() else LocalExtra.current.glass.copy(alpha = .12f))
                 .verticalScroll(rememberScrollState()).padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                IconTile(Icons.Outlined.DeleteOutline, tint = MaterialTheme.colorScheme.error)
+                IconTile(AppIcons.Delete, tint = MaterialTheme.colorScheme.error)
                 Text(tr("删除 {0} 项待办？" ,items.size), style = AppType.sheetTitle)
                 items.take(4).forEach { Text("• ${it.task().title}", style = AppType.body, maxLines = 2, overflow = TextOverflow.Ellipsis) }
                 if(items.size > 4) Text(tr("以及另外 {0} 项" ,items.size - 4), style = AppType.caption, color = LocalExtra.current.secondary)

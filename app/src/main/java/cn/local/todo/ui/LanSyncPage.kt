@@ -20,8 +20,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -81,11 +79,11 @@ import com.journeyapps.barcodescanner.ScanOptions
     if(fullscreen) LanTransferScreen(presented,{ controller.cancelSession() },{ controller.reset() },finishing=ui.stage!=SyncStage.TRANSFER && presented.stage==SyncStage.TRANSFER)
     if(history) SyncHistoryDialog(vm) {history=false}
     if(ui.stage in listOf(SyncStage.IDLE,SyncStage.DONE,SyncStage.ERROR,SyncStage.CANCELLED)) FormCard {
-        ActionRow(tr("同步历史"),tr("最近 90 天的本机同步结果"),Icons.Outlined.History,onClick={history=true})
+        ActionRow(tr("同步历史"),tr("最近 90 天的本机同步结果"),AppIcons.Recent,onClick={history=true})
     }
     error?.let { value -> AppAlertDialog(onDismissRequest={ error=null },title={ Text(tr("局域网同步")) },text={ Text(value) },confirmButton={ AppTextButton({ error=null }) { Text(tr("知道了")) } }) }
     if(!permission) {
-        ContentSection(tr("局域网访问"),Icons.Outlined.Devices) {
+        ContentSection(tr("局域网访问"),AppIcons.MultiScreen) {
             Text(tr("仅在此页面发现并连接你选择的设备，数据不会上传到云端。"),style=AppType.body)
             AppButton({ networkRequest.launch("android.permission.ACCESS_LOCAL_NETWORK") },Modifier.fillMaxWidth().testTag("sync-permission")) { Text(tr("允许局域网访问")) }
             AppTextButton({ context.startActivity(Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS,Uri.parse("package:${context.packageName}"))) }) { Text(tr("打开系统权限设置")) }
@@ -94,11 +92,11 @@ import com.journeyapps.barcodescanner.ScanOptions
     }
     when(ui.stage) {
         SyncStage.IDLE -> {
-            ContentSection(tr("同步方式"),Icons.Outlined.Sync) {
+            ContentSection(tr("同步方式"),AppIcons.Refresh) {
                 FormChoice(tr("本次操作"),listOf("双向同步",tr("仅发送")),if(mode==SyncMode.BOTH) "双向同步" else tr("仅发送")) { mode=if(it=="双向同步") SyncMode.BOTH else SyncMode.SEND }
                 Text(ui.message,style=AppType.caption,color=LocalExtra.current.secondary)
             }
-            ContentSection(tr("扫码连接"),Icons.Outlined.QrCodeScanner) {
+            ContentSection(tr("扫码连接"),AppIcons.Scan) {
                 AppButton({ if(ContextCompat.checkSelfPermission(context,Manifest.permission.CAMERA)==PackageManager.PERMISSION_GRANTED) scanNow() else camera.launch(Manifest.permission.CAMERA) },Modifier.fillMaxWidth().testTag("sync-scan")) { Text(tr("扫描对方二维码")) }
                 ui.invitation?.let { invite ->
                     val image=remember(invite.text()) { val m=QRCodeWriter().encode(invite.text(),BarcodeFormat.QR_CODE,480,480);Bitmap.createBitmap(480,480,Bitmap.Config.ARGB_8888).apply { for(y in 0 until 480) for(x in 0 until 480) setPixel(x,y,if(m[x,y]) android.graphics.Color.BLACK else android.graphics.Color.WHITE) }.asImageBitmap() }
@@ -113,7 +111,7 @@ import com.journeyapps.barcodescanner.ScanOptions
         SyncStage.CONFLICTS -> SyncConflicts(ui,controller)
         SyncStage.PREVIEW -> {
             var visible by remember(ui.plan?.operation) { mutableIntStateOf(100) }
-            ContentSection(tr("同步预览"),Icons.Outlined.FactCheck) {
+            ContentSection(tr("同步预览"),AppIcons.MarkAllAsRead) {
                 Text(ui.message,style=AppType.body)
                 val plan=ui.plan!!
                 val mine=if(ui.initiator) plan.local else plan.remote
@@ -133,13 +131,13 @@ import com.journeyapps.barcodescanner.ScanOptions
                 AppTextButton({ controller.decide(false) }) { Text(tr("取消")) }
             }
         }
-        SyncStage.CONNECTING,SyncStage.WAIT,SyncStage.TRANSFER -> ContentSection("${if(ui.stage==SyncStage.TRANSFER) tr("正在同步") else tr("连接与确认")}",Icons.Outlined.Sync) {
+        SyncStage.CONNECTING,SyncStage.WAIT,SyncStage.TRANSFER -> ContentSection("${if(ui.stage==SyncStage.TRANSFER) tr("正在同步") else tr("连接与确认")}",AppIcons.Refresh) {
             LinearProgressIndicator(Modifier.fillMaxWidth())
             Text(ui.message,style=AppType.body)
             if(ui.stage==SyncStage.TRANSFER) Text(tr("已传输 {0} KB" ,ui.transferred/1024),style=AppType.caption)
             AppTextButton({ exit=true }) { Text(tr("取消本次同步")) }
         }
-        SyncStage.DONE,SyncStage.ERROR,SyncStage.CANCELLED -> ContentSection(if(ui.stage==SyncStage.DONE) tr("同步完成") else tr("同步未完成"),if(ui.stage==SyncStage.DONE) Icons.Outlined.CheckCircle else Icons.Outlined.ErrorOutline) {
+        SyncStage.DONE,SyncStage.ERROR,SyncStage.CANCELLED -> ContentSection(if(ui.stage==SyncStage.DONE) tr("同步完成") else tr("同步未完成"),if(ui.stage==SyncStage.DONE) AppIcons.MarkAsRead else AppIcons.Error1) {
             Text(ui.message,style=AppType.body,color=if(ui.stage==SyncStage.ERROR) MaterialTheme.colorScheme.error else LocalExtra.current.secondary)
             AppButton({ controller.reset() },Modifier.fillMaxWidth()) { Text(tr("返回设备列表")) }
         }
@@ -147,7 +145,7 @@ import com.journeyapps.barcodescanner.ScanOptions
 }
 private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");SyncKind.GROUP->if(r.group?.tag==true) tr("标签") else tr("分类");SyncKind.RULE->tr("重复与提醒规则");SyncKind.CALENDAR->tr("工作日日历") }
 @Composable internal fun SyncPairConfirmation(ui: LanUi,onConfirm: ()->Unit,onCancel: ()->Unit) {
-    ContentSection(tr("确认配对码"),Icons.Outlined.VerifiedUser) {
+    ContentSection(tr("确认配对码"),AppIcons.PrivacySecurity) {
         Text(ui.peer?.name.orEmpty(),style=AppType.settingsLabel)
         Text(if(largeText()) ui.code.chunked(3).joinToString("\n") else ui.code,Modifier.fillMaxWidth().wrapContentWidth().semantics { contentDescription=tr("配对码：")+ui.code.toCharArray().joinToString(" ") }.testTag("sync-pair-code"),style=MaterialTheme.typography.displayMedium,color=MaterialTheme.colorScheme.primary)
         Text(tr("请核对两台设备上的配对码一致。双方都点击确认后才能继续。"),style=AppType.caption,color=LocalExtra.current.secondary)
@@ -161,7 +159,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
 }
 @Composable private fun PairStatus(label: String,confirmed: Boolean,tag: String) {
     Row(Modifier.fillMaxWidth().testTag(tag),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(10.dp)) {
-        Icon(if(confirmed) Icons.Outlined.CheckCircle else Icons.Outlined.Schedule,null,Modifier.size(20.dp),tint=if(confirmed) LocalExtra.current.low else LocalExtra.current.secondary)
+        Icon(if(confirmed) AppIcons.MarkAsRead else AppIcons.Schedule,null,Modifier.size(20.dp),tint=if(confirmed) LocalExtra.current.low else LocalExtra.current.secondary)
         Text(label,Modifier.weight(1f),style=AppType.body)
         Text(if(confirmed) tr("已确认") else tr("等待确认"),style=AppType.caption,color=if(confirmed) LocalExtra.current.low else LocalExtra.current.secondary)
     }
@@ -171,7 +169,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
     removing?.let { peer -> AppAlertDialog(onDismissRequest={ removing=null },title={ Text(tr("移除已配对设备？")) },text={ Text(tr("将移除与 {0} 的配对。待办和分组不会被删除，再次连接时需要重新确认配对。" ,peer.name)) },
         confirmButton={ AppTextButton({ onForget(peer.id);removing=null },Modifier.testTag("sync-forget-confirm"),colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) { Text(tr("移除设备")) } },
         dismissButton={ AppTextButton({ removing=null },Modifier.testTag("sync-forget-cancel")) { Text(tr("取消")) } }) }
-    ContentSection(tr("已配对设备"),Icons.Outlined.Devices) {
+    ContentSection(tr("已配对设备"),AppIcons.MultiScreen) {
         if(ui.peers.isEmpty()) ContentHint(tr("尚无已配对设备。扫码并在双方确认配对码后，会自动记住设备。"))
         ui.peers.forEachIndexed { index,peer ->
             if(index>0) FormDivider()
@@ -179,7 +177,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
             Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                 Column(Modifier.weight(1f)) { Text(peer.name,style=AppType.settingsLabel);Text(if(nearby==null) tr("未发现 · 请让对方打开同步页面") else tr("可连接"),style=AppType.caption,color=LocalExtra.current.secondary) }
                 if(nearby!=null) AppTextButton({ onConnect(nearby.invitation) }) { Text(tr("连接")) }
-                AppIconButton({ removing=peer },Modifier.testTag("sync-forget-${peer.id}")) { GlassGlyph(Icons.Outlined.DeleteOutline,tr("删除设备 {0}" ,peer.name),tint=MaterialTheme.colorScheme.error) }
+                AppIconButton({ removing=peer },Modifier.testTag("sync-forget-${peer.id}")) { GlassGlyph(AppIcons.Delete,tr("删除设备 {0}" ,peer.name),tint=MaterialTheme.colorScheme.error) }
             }
         }
     }
@@ -203,7 +201,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
         // Unchecking a task also unchecks group selections that would implicitly include it.
         if(!checked && record.kind==SyncKind.TASK && !record.deleted) chosen=chosen-groups.filter { record.key in members(it) }.map { it.key }.toSet()
     }
-    ContentSection(tr("选择同步内容"),Icons.Outlined.Checklist) {
+    ContentSection(tr("选择同步内容"),AppIcons.Tasks) {
         Text(ui.peer?.name?.let { tr("发送给 {0}" ,it) }?:tr("选择本机要发送的内容"),style=AppType.caption,color=LocalExtra.current.secondary)
         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp)) {
             SelectionCount(tr("待办"),chosen.count { k -> tasks.any { it.key==k } },Modifier.weight(1f))
@@ -218,7 +216,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
     sections.forEach { (title,records) ->
         if(records.isNotEmpty()) {
             val matching=records.filter { search.isBlank() || it.title().contains(search,true) }
-            if(matching.isNotEmpty()) ContentSection("${tr(title)} · ${matching.size}",when(title) { "待办事项"->Icons.Outlined.Assignment;"删除记录"->Icons.Outlined.DeleteOutline;"标签"->Icons.Outlined.Label;else->Icons.Outlined.FolderOpen }) {
+            if(matching.isNotEmpty()) ContentSection("${tr(title)} · ${matching.size}",when(title) { "待办事项"->AppIcons.Tasks;"删除记录"->AppIcons.Delete;"标签"->AppIcons.Tags;else->AppIcons.Folder }) {
                 if(title=="删除记录") Text(tr("仅同步已勾选的删除操作；对方待办会移入回收站。"),style=AppType.caption,color=MaterialTheme.colorScheme.error)
                 matching.take(visible).forEach { record ->
                     val meta=record.task?.let { "${it.task.date?:tr("无日期")}${if(it.task.date!=null && it.task.kind!=TimeKind.ALL_DAY) " ${it.task.time}" else ""} · ${when(it.state) { "OPEN"->tr("未完成");"COMPLETED"->tr("已完成");else->tr("已跳过") }}" }?:record.group?.let { tr("{0} 项待办 · 同时选择组内内容" ,members(record).size) }?:tr("删除操作 · 需单独确认")
@@ -252,7 +250,7 @@ private fun kindLabel(r: SyncRecord)=when(r.kind) { SyncKind.TASK->tr("待办");
 @Composable private fun SyncConflicts(ui: LanUi,controller: LanSyncController) {
     var choices by remember(ui.conflicts) { mutableStateOf(emptyMap<String,Resolution>()) }
     var visible by remember { mutableIntStateOf(20) }
-    ContentSection(tr("处理冲突"),Icons.Outlined.CompareArrows) {
+    ContentSection(tr("处理冲突"),AppIcons.AccountsSync) {
         Text(tr("{0} 项冲突 · 已处理 {1} 项" ,ui.conflicts.size,choices.size),style=AppType.settingsLabel)
         ui.conflicts.take(visible).forEach { c ->
             FormDivider();Text("${kindLabel(c.local)} · ${c.local.title()}",style=AppType.sectionLabel)

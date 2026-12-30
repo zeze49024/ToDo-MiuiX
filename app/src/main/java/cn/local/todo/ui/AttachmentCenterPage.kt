@@ -11,8 +11,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -87,7 +85,7 @@ import java.time.format.DateTimeFormatter
                     }
                     ContentHint(tr("同一文件合并展示，空间按实际文件去重统计。"))
                 } }
-                item { OutlinedTextField(query,{query=it},Modifier.fillMaxWidth().testTag("attachment-search"),label={Text(tr("搜索文件、待办或来源"))},leadingIcon={Icon(Icons.Outlined.Search,null)},singleLine=true,shape=AppShape.control) }
+                item { OutlinedTextField(query,{query=it},Modifier.fillMaxWidth().testTag("attachment-search"),label={Text(tr("搜索文件、待办或来源"))},leadingIcon={Icon(AppIcons.Search,null)},singleLine=true,shape=AppShape.control) }
                 item { Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                     listOf("全部附件","使用中","待办回收站","附件回收站").forEach { label-> AttachmentFilter(label,mode==label) { mode=label;completed() } }
                 } }
@@ -109,8 +107,8 @@ import java.time.format.DateTimeFormatter
             if(selecting && focused==null) Glass(LocalGlassState.current,AppShape.control,Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(16.dp).widthIn(max=620.dp).fillMaxWidth()) {
                 FlowRow(Modifier.padding(8.dp),horizontalArrangement=Arrangement.Center) {
                     val chosen=files.filter { it.key in selected }
-                    if(mode=="附件回收站") AppTextButton({restoring=chosen},enabled=!busy && chosen.isNotEmpty()) { Icon(Icons.Outlined.Restore,null);Text(tr("恢复")) }
-                    AppTextButton({if(mode=="附件回收站") erasing=chosen else deleting=chosen},enabled=!busy && chosen.isNotEmpty(),colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) { Icon(Icons.Outlined.DeleteOutline,null);Text(if(mode=="附件回收站") tr("永久删除") else tr("删除")) }
+                    if(mode=="附件回收站") AppTextButton({restoring=chosen},enabled=!busy && chosen.isNotEmpty()) { Icon(AppIcons.Undo,null);Text(tr("恢复")) }
+                    AppTextButton({if(mode=="附件回收站") erasing=chosen else deleting=chosen},enabled=!busy && chosen.isNotEmpty(),colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) { Icon(AppIcons.Delete,null);Text(if(mode=="附件回收站") tr("永久删除") else tr("删除")) }
                     AppTextButton({completed()},enabled=!busy) {Text(tr("取消"))}
                 }
             }
@@ -159,7 +157,7 @@ import java.time.format.DateTimeFormatter
         BitmapFactory.decodeFile(file.path,BitmapFactory.Options().apply { inSampleSize=(maxOf(bounds.outWidth,bounds.outHeight)/180).coerceAtLeast(1) })?.asImageBitmap()
     }.getOrNull() } }
     Box(Modifier.size(52.dp).clip(RoundedCornerShape(14.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh),contentAlignment=Alignment.Center) {
-        bitmap?.let { Image(it,null,Modifier.fillMaxSize(),contentScale=androidx.compose.ui.layout.ContentScale.Crop) }?:Icon(when {a.mime.startsWith("image/")->Icons.Outlined.Image;a.mime.startsWith("video/")->Icons.Outlined.Videocam;a.mime.startsWith("audio/")->Icons.Outlined.MusicNote;else->Icons.Outlined.Description},null,tint=MaterialTheme.colorScheme.primary)
+        bitmap?.let { Image(it,null,Modifier.fillMaxSize(),contentScale=androidx.compose.ui.layout.ContentScale.Crop) }?:Icon(when {a.mime.startsWith("image/")->AppIcons.Image;a.mime.startsWith("video/")->AppIcons.Video;a.mime.startsWith("audio/")->AppIcons.Music1;else->AppIcons.Document},null,tint=MaterialTheme.colorScheme.primary)
     }
 }
 @Composable private fun AttachmentFileRow(file: ManagedAttachment,selecting: Boolean,checked: Boolean,enabled: Boolean,bin: Boolean,onClick: ()->Unit,onLong: ()->Unit) {
@@ -176,7 +174,7 @@ import java.time.format.DateTimeFormatter
                 else { Text(file.links.firstOrNull()?.let { "${it.title} · ${it.category.ifBlank { "未分类" }}" }.orEmpty(),style=AppType.caption,color=LocalExtra.current.secondary,maxLines=2,overflow=TextOverflow.Ellipsis)
                     Text(tr("{0} 处关联" ,file.links.size)+if(file.links.any { it.deleted }) tr(" · 含待办回收站") else "",style=AppType.chipLabel,color=MaterialTheme.colorScheme.primary) }
             }
-            if(selecting) Icon(if(checked) Icons.Outlined.CheckCircle else Icons.Outlined.RadioButtonUnchecked,if(checked) tr("已选中") else tr("未选中"),tint=MaterialTheme.colorScheme.primary,modifier=Modifier.padding(top=4.dp).size(24.dp))
+            if(selecting) Icon(if(checked) AppIcons.MarkAsRead else AppIcons.NoCardSelected,if(checked) tr("已选中") else tr("未选中"),tint=MaterialTheme.colorScheme.primary,modifier=Modifier.padding(top=4.dp).size(24.dp))
         }
     }
 }
@@ -184,26 +182,26 @@ import java.time.format.DateTimeFormatter
     LazyColumn(Modifier.widthIn(max=840.dp).fillMaxSize().testTag("attachment-detail"),contentPadding=PaddingValues(start=20.dp,end=20.dp,top=pageTopSpace(),bottom=40.dp),verticalArrangement=Arrangement.spacedBy(16.dp)) {
         item { FormCard { AttachmentThumbnail(file.attachment);Text(file.attachment.name,style=AppType.detailTitle);DetailValue(tr("文件信息"),"${fileSize(file.attachment.size)} · ${file.attachment.mime}");DetailValue(tr("获取方式"),file.sources.joinToString(" / "));if(!file.exists) Text(tr("文件已缺失"),color=MaterialTheme.colorScheme.error) } }
         item { FormCard {
-            ActionRow(tr("预览／打开"),icon=Icons.Outlined.OpenInNew,onClick={if(file.exists && !busy) onOpen()})
-            FormDivider();ActionRow(tr("分享附件"),icon=Icons.Outlined.Share,onClick={if(file.exists && !busy) onShare()})
-            FormDivider();ActionRow(tr("导出到设备"),icon=Icons.Outlined.FileDownload,onClick={if(file.exists && !busy) onExport()})
+            ActionRow(tr("预览／打开"),icon=AppIcons.OpenWithOtherApp,onClick={if(file.exists && !busy) onOpen()})
+            FormDivider();ActionRow(tr("分享附件"),icon=AppIcons.Share,onClick={if(file.exists && !busy) onShare()})
+            FormDivider();ActionRow(tr("导出到设备"),icon=AppIcons.Download,onClick={if(file.exists && !busy) onExport()})
         } }
         if(file.links.isNotEmpty()) {
             item { Text(tr("当前关联 · {0} 处" ,file.links.size),style=AppType.sectionTitle) }
             items(file.links,key={it.key}) { link -> FormCard {
-                ActionRow(link.title,"${link.category.ifBlank { "未分类" }} · ${if(link.deleted) "待办回收站" else if(link.template) tr("重复规则") else "使用中"}",Icons.Outlined.Assignment,onClick={link.taskId?.let(onTask)})
+                ActionRow(link.title,"${link.category.ifBlank { "未分类" }} · ${if(link.deleted) "待办回收站" else if(link.template) tr("重复规则") else "使用中"}",AppIcons.Tasks,onClick={link.taskId?.let(onTask)})
                 if(link.template && link.taskId==null) ContentHint(tr("当前没有可定位的待办期次；可在删除关联时单独管理此规则的附件。"))
             } }
         }
         if(bin) {
-            items(file.bin,key={it.id}) { entry-> ContentSection(tr("已移除的关联"),Icons.Outlined.DeleteOutline) {
+            items(file.bin,key={it.id}) { entry-> ContentSection(tr("已移除的关联"),AppIcons.Delete) {
                 ContentHint(tr("删除于 {0} · {1} 到期" ,attachmentDate(entry.deletedAt),attachmentDate(entry.expiresAt)))
                 entry.references().take(8).forEach { Text("${it.title} · ${it.category.ifBlank { "未分类" }}",style=AppType.body) }
                 if(entry.references().size>8) ContentHint(tr("另有 {0} 处关联，恢复时一并处理。" ,entry.references().size-8))
             } }
             item { AppButton(onRestore,Modifier.fillMaxWidth().heightIn(min=48.dp),enabled=!busy && file.exists) {Text(tr("恢复附件关联"))}
                 AppTextButton(onErase,Modifier.fillMaxWidth(),enabled=!busy,colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) {Text(tr("永久删除回收记录"))} }
-        } else item { FormCard { ActionRow(tr("删除附件关联"),icon=Icons.Outlined.DeleteOutline,danger=true,onClick={if(!busy) onDelete()}) } }
+        } else item { FormCard { ActionRow(tr("删除附件关联"),icon=AppIcons.Delete,danger=true,onClick={if(!busy) onDelete()}) } }
     }
 }
 @Composable private fun AttachmentDialog(title: String,busy: Boolean,onClose: ()->Unit,content: @Composable ColumnScope.()->Unit) {

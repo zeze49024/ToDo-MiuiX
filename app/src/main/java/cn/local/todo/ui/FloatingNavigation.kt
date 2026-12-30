@@ -1,12 +1,7 @@
 package cn.local.todo.ui
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
-import top.yukonga.miuix.kmp.icon.MiuixIcons
-import top.yukonga.miuix.kmp.icon.symbol.Log1
-import top.yukonga.miuix.kmp.symbol.toImageVector
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.shape.CircleShape
@@ -32,12 +27,12 @@ import top.yukonga.miuix.kmp.theme.MiuixTheme
     modifier:Modifier=Modifier,enabled:Boolean=true,rail:Boolean=false,expanded:Boolean=false,
     logo:AppLogo=AppLogo.C,onToggleRail:(()->Unit)?=null,
 ) {
-    val tasksIcon = if (rail) Icons.Filled.TaskAlt else remember { MiuixIcons.Symbol.Log1.toImageVector() }
+    val tasksIcon = AppIcons.Log1
     val items=listOf(
         GlassNavigationItem(tasksIcon,tr("待办")),
-        GlassNavigationItem(Icons.Filled.CalendarMonth,tr("日历")),
-        GlassNavigationItem(Icons.Filled.Timer,tr("专注")),
-        GlassNavigationItem(Icons.Filled.Folder,tr("分组")),
+        GlassNavigationItem(AppIcons.Date,tr("日历")),
+        GlassNavigationItem(AppIcons.Timer,tr("专注")),
+        GlassNavigationItem(AppIcons.FolderFill,tr("分组")),
     )
     val feedback=rememberClickFeedback()
     val choose:(Int)->Unit={ if(enabled) { feedback();onSelected(it) } }
@@ -70,7 +65,7 @@ import top.yukonga.miuix.kmp.theme.MiuixTheme
 
 @Composable private fun RailToggleButton(expanded:Boolean,onClick:()->Unit) {
     AppIconButton(onClick=onClick,modifier=Modifier.size(HeaderButtonSize)) {
-        Icon(if(expanded) Icons.Filled.MenuOpen else Icons.Filled.Menu,
+        Icon(if(expanded) AppIcons.SidebarCollapse else AppIcons.SidebarExpand,
             stringResource(if(expanded) R.string.collapse_rail else R.string.expand_rail),
             modifier=Modifier.size(24.dp),tint=MiuixTheme.colorScheme.onSurface)
     }

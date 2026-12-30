@@ -3,8 +3,6 @@ package cn.local.todo.ui
 import cn.local.todo.i18n.tr
 
 import androidx.compose.foundation.layout.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -19,18 +17,18 @@ import kotlinx.coroutines.*
     var error by remember { mutableStateOf("") };var busy by remember { mutableStateOf(false) }
     for(tags in listOf(false,true)) {
         val names=if(tags) (settings.tags+taskTags).distinct() else (settings.categories+categories).distinct()
-        ContentSection(if(tags) tr("标签") else tr("分类"),if(tags) Icons.Outlined.Tag else Icons.Outlined.FolderOpen,tr("{0} 个{1}" ,names.size,if(tags) tr("标签") else tr("分类"))) {
+        ContentSection(if(tags) tr("标签") else tr("分类"),if(tags) AppIcons.Tags else AppIcons.Folder,tr("{0} 个{1}" ,names.size,if(tags) tr("标签") else tr("分类"))) {
             Column {
                 names.forEachIndexed { index,value ->
                     if(index>0) FormDivider()
                     Row(Modifier.fillMaxWidth().heightIn(min=56.dp),verticalAlignment=Alignment.CenterVertically) {
                         Text(value,Modifier.weight(1f),style=AppType.settingsLabel)
-                        AppIconButton({ tag=tags;old=value;name=value;error="";edit=true }) { GlassGlyph(Icons.Outlined.Edit,tr("编辑 {0}" ,value),tint=LocalExtra.current.secondary) }
-                        AppIconButton({ tag=tags;old=value;error="";remove=true }) { GlassGlyph(Icons.Outlined.DeleteOutline,tr("删除分组 {0}" ,value),tint=MaterialTheme.colorScheme.error) }
+                        AppIconButton({ tag=tags;old=value;name=value;error="";edit=true }) { GlassGlyph(AppIcons.Edit,tr("编辑 {0}" ,value),tint=LocalExtra.current.secondary) }
+                        AppIconButton({ tag=tags;old=value;error="";remove=true }) { GlassGlyph(AppIcons.Delete,tr("删除分组 {0}" ,value),tint=MaterialTheme.colorScheme.error) }
                     }
                 }
                 if(names.isEmpty()) ContentHint(if(tags) tr("为待办添加标签，方便查找。") else tr("建立分类，整理不同场景的安排。"))
-                ActionRow(if(tags) tr("新建标签") else tr("新建分组"),icon=Icons.Outlined.Add,onClick={ tag=tags;old=null;name="";error="";edit=true })
+                ActionRow(if(tags) tr("新建标签") else tr("新建分组"),icon=AppIcons.Add,onClick={ tag=tags;old=null;name="";error="";edit=true })
             }
         }
     }

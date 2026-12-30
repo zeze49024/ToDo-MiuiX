@@ -11,8 +11,6 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -139,7 +137,7 @@ import kotlinx.coroutines.*
             }
             if(error.isNotBlank()) Text(error,style=AppType.caption,color=MaterialTheme.colorScheme.error)
             AppButton({if(pending) enter() else start()},Modifier.fillMaxWidth().heightIn(min=54.dp).testTag(if(pending) "focus-return" else "focus-start"),enabled=!busy && state!=null) {
-                Icon(if(pending) Icons.Outlined.OpenInFull else Icons.Outlined.PlayArrow,null,Modifier.size(20.dp));Spacer(Modifier.width(7.dp))
+                Icon(if(pending) AppIcons.FullScreen else AppIcons.Play,null,Modifier.size(20.dp));Spacer(Modifier.width(7.dp))
                 Text(if(pending) {if(state!!.active()) tr("返回计时") else tr("查看结果")} else if(busy) tr("正在开始…") else tr("开始 {0} 分钟专注",work),textAlign=TextAlign.Center)
             }
             Text(if(pending) {if(state!!.active()) tr("离开全屏后继续计时，阶段结束会自动衔接。") else tr("查看结果并点击完成后，即可配置新一组专注。")}
@@ -198,8 +196,8 @@ import kotlinx.coroutines.*
     Box(Modifier.fillMaxSize().semantics {testTagsAsResourceId=true}.testTag("focus-fullscreen")) {
         FullPage(if(state?.status==FocusStatus.FINISHED) tr("本组结果") else if(state?.phase==FocusPhase.SHORT || state?.phase==FocusPhase.LONG) tr("休息片刻") else tr("专注空间"),
             onExit,closeLabel=tr("返回专注页"),chromeModifier=Modifier.testTag("focus-header"),action={
-                if(state?.active()==true && state.plan!=null) GlassButton(Icons.Outlined.Tune,tr("调整重复轮数"),{showRounds=true},Modifier.testTag("focus-edit-rounds"))
-                else if(state?.status==FocusStatus.FINISHED) GlassButton(Icons.Outlined.History,tr("专注记录"),{context.startActivity(Intent(context,FocusHistoryActivity::class.java))})
+                if(state?.active()==true && state.plan!=null) GlassButton(AppIcons.Tune,tr("调整重复轮数"),{showRounds=true},Modifier.testTag("focus-edit-rounds"))
+                else if(state?.status==FocusStatus.FINISHED) GlassButton(AppIcons.Recent,tr("专注记录"),{context.startActivity(Intent(context,FocusHistoryActivity::class.java))})
                 else Spacer(Modifier.size(48.dp))
             }) {
             if(state==null) Box(Modifier.fillMaxSize(),contentAlignment=Alignment.Center) {CircularProgressIndicator()}
@@ -218,7 +216,7 @@ import kotlinx.coroutines.*
                     FocusRoundIndicator(state);FocusNextStage(state)
                     AppButton({action {if(state.status==FocusStatus.RUNNING)manager.pause() else manager.resume()}},Modifier.fillMaxWidth().heightIn(min=54.dp).testTag("focus-pause-resume"),enabled=!busy,
                         colors=ButtonDefaults.buttonColors(containerColor=accent,contentColor=focusOnAccent(state))) {
-                        Icon(if(state.status==FocusStatus.RUNNING) Icons.Outlined.Pause else Icons.Outlined.PlayArrow,null);Spacer(Modifier.width(7.dp));Text(if(state.status==FocusStatus.RUNNING) tr("暂停") else tr("继续"))
+                        Icon(if(state.status==FocusStatus.RUNNING) AppIcons.Pause else AppIcons.Play,null);Spacer(Modifier.width(7.dp));Text(if(state.status==FocusStatus.RUNNING) tr("暂停") else tr("继续"))
                     }
                     TextButton({showStop=true},Modifier.testTag("focus-stop"),enabled=!busy) {Text(tr("结束本组"),color=LocalExtra.current.secondary,style=AppType.taskMeta)}
                     Text(tr("返回后仍继续计时"),style=AppType.caption,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
@@ -252,7 +250,7 @@ import kotlinx.coroutines.*
 @Composable private fun FocusPhaseBadge(state: FocusState) {
     val accent=focusAccent(state)
     Row(Modifier.background(accent.copy(alpha=.12f),CircleShape).padding(horizontal=13.dp,vertical=6.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(6.dp)) {
-        Icon(if(state.status==FocusStatus.PAUSED) Icons.Outlined.Pause else if(state.phase==FocusPhase.WORK) Icons.Outlined.Timer else Icons.Outlined.Coffee,null,Modifier.size(15.dp),tint=accent)
+        Icon(if(state.status==FocusStatus.PAUSED) AppIcons.Pause else if(state.phase==FocusPhase.WORK) AppIcons.Timer else AppIcons.Sleep,null,Modifier.size(15.dp),tint=accent)
         Text(if(state.status==FocusStatus.PAUSED) tr("{0}已暂停",state.phase.title()) else tr("{0}进行中",state.phase.title()),style=AppType.chipLabel,color=accent)
     }
 }
@@ -260,7 +258,7 @@ import kotlinx.coroutines.*
 @Composable private fun FocusResult(vm: TodoViewModel,state: FocusState,top: Dp,busy: Boolean,onDone: ()->Unit,error: String) {
     Box(Modifier.fillMaxSize(),contentAlignment=Alignment.TopCenter) {
         Column(Modifier.widthIn(max=580.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(top=top+20.dp,bottom=24.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(20.dp)) {
-            Box(Modifier.size(60.dp).background(MaterialTheme.colorScheme.surface,RoundedCornerShape(21.dp)),contentAlignment=Alignment.Center) {Icon(Icons.Outlined.Check, null,Modifier.size(28.dp),tint=focusGreen())}
+            Box(Modifier.size(60.dp).background(MaterialTheme.colorScheme.surface,RoundedCornerShape(21.dp)),contentAlignment=Alignment.Center) {Icon(AppIcons.Ok, null,Modifier.size(28.dp),tint=focusGreen())}
             Text(if(state.earlyEnd) tr("本组已提前结束") else tr("这一段专注，完成了。"),Modifier.testTag("focus-result-heading"),style=AppType.detailTitle.copy(fontSize=24.sp,lineHeight=34.sp),textAlign=TextAlign.Center)
             Text(state.title(),style=AppType.taskMeta,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
             Column(horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(4.dp)) {

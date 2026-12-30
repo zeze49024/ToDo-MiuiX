@@ -9,8 +9,6 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -50,7 +48,7 @@ import cn.local.todo.reminder.*
 }
 
 @Composable private fun PermissionItem(title: String,granted: Boolean,description: String,compact: Boolean,open: ()->Unit) {
-    ActionRow(title,if(compact) null else description,if(granted) Icons.Outlined.CheckCircle else Icons.Outlined.Info,
+    ActionRow(title,if(compact) null else description,if(granted) AppIcons.MarkAsRead else AppIcons.Info,
         value=if(granted) tr("已就绪") else tr("需检查"),onClick=open,valueColor=permissionStatusColor(granted))
 }
 
@@ -59,7 +57,7 @@ import cn.local.todo.reminder.*
     val settings by vm.settings.collectAsState()
     val vendor=currentVendor()
     val confirmed=settings.vendorConfirmed && settings.vendorConfirmationDevice==vendorDeviceKey()
-    ContentSection(tr("{0} · 后台设置" ,vendor.label),Icons.Outlined.PhoneAndroid,"${vendor.system} · Android ${Build.VERSION.RELEASE}") {
+    ContentSection(tr("{0} · 后台设置" ,vendor.label),AppIcons.PhoneIcon,"${vendor.system} · Android ${Build.VERSION.RELEASE}") {
         vendor.steps.forEachIndexed { index,(title,body) ->
             if(index>0) FormDivider()
             DetailValue("0${index+1} · $title",body)
@@ -69,7 +67,7 @@ import cn.local.todo.reminder.*
         AppOutlinedButton({ openSettings(context,"battery-menu") },Modifier.fillMaxWidth()) { Text(tr("打开电池设置")) }
         AppTextButton({ openSettings(context,"system") },Modifier.fillMaxWidth()) { Text(tr("打开系统设置搜索")) }
     }
-    ContentSection(tr("本机人工确认"),Icons.Outlined.CheckCircle) {
+    ContentSection(tr("本机人工确认"),AppIcons.MarkAsRead) {
         Row(verticalAlignment=androidx.compose.ui.Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(tr("我已检查本机后台设置"),style=AppType.settingsLabel)

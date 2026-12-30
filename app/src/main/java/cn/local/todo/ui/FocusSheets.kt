@@ -9,8 +9,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -66,8 +64,8 @@ import kotlinx.coroutines.launch
                             }
                             Row(Modifier.fillMaxWidth().padding(bottom=14.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                                 Text(title,Modifier.weight(1f).semantics {heading()},style=AppType.sheetTitle)
-                                if(onSave!=null) GlassButton(Icons.Outlined.Check,tr("保存设置"),onSave,Modifier.testTag("focus-settings-save"),tone=GlassTone.Blue)
-                                else AppIconButton(onClose,Modifier.testTag("focus-sheet-close")) {GlassGlyph(Icons.Outlined.Close,tr("关闭"))}
+                                if(onSave!=null) GlassButton(AppIcons.Ok,tr("保存设置"),onSave,Modifier.testTag("focus-settings-save"),tone=GlassTone.Blue)
+                                else AppIconButton(onClose,Modifier.testTag("focus-sheet-close")) {GlassGlyph(AppIcons.Close1,tr("关闭"))}
                             }
                             Column(Modifier.fillMaxWidth().weight(1f,fill=false).verticalScroll(rememberScrollState()).padding(bottom=24.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
                                 content()
@@ -119,12 +117,12 @@ import kotlinx.coroutines.launch
             placeholder={Text(tr("留空使用关联待办标题"))},shape=RoundedCornerShape(16.dp),maxLines=3,
             colors=OutlinedTextFieldDefaults.colors(unfocusedBorderColor=LocalExtra.current.divider))
         Row(Modifier.fillMaxWidth().heightIn(min=56.dp).clip(RoundedCornerShape(14.dp)).clickable {tasks=true}.testTag("focus-task-picker").padding(10.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(10.dp)) {
-            Icon(Icons.Outlined.Link,null,Modifier.size(20.dp),tint=MaterialTheme.colorScheme.primary)
+            Icon(AppIcons.Link,null,Modifier.size(20.dp),tint=MaterialTheme.colorScheme.primary)
             Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(3.dp)) {
                 Text(tr("关联待办（选填）"),style=AppType.caption,color=LocalExtra.current.secondary)
                 Text(taskTitle.ifBlank {tr("不关联，独立专注")},style=AppType.body)
             }
-            Icon(Icons.Outlined.ChevronRight,null,Modifier.size(18.dp))
+            Icon(AppIcons.ChevronForward,null,Modifier.size(18.dp))
         }
         if(taskId!=null) AppTextButton({taskId=null;taskTitle=""},Modifier.testTag("focus-task-unlink")) {Text(tr("取消关联待办"))}
         AppButton({onSave(title.trim(),taskId,taskTitle)},Modifier.fillMaxWidth().heightIn(min=52.dp).testTag("focus-arrangement-save")) {Text(tr("保存安排"))}
@@ -142,7 +140,7 @@ import kotlinx.coroutines.launch
         LazyColumn(Modifier.fillMaxWidth().heightIn(max=340.dp)) {
             items(tasks,key={it.id}) {item->
                 Row(Modifier.fillMaxWidth().heightIn(min=56.dp).clickable(role=Role.Button) {onPick(item)}.testTag("focus-pick-${item.id}").padding(vertical=12.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(10.dp)) {
-                    Icon(Icons.Outlined.RadioButtonUnchecked,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)
+                    Icon(AppIcons.NoCardSelected,null,Modifier.size(20.dp),tint=LocalExtra.current.secondary)
                     Text(item.task().title,Modifier.weight(1f),style=AppType.body)
                 }
                 FormDivider()

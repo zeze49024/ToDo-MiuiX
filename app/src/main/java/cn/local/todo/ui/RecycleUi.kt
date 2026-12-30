@@ -9,8 +9,6 @@ import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.staggeredgrid.*
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -38,7 +36,7 @@ import java.time.format.DateTimeFormatter
             item(span=StaggeredGridItemSpan.FullLine) { Column(verticalArrangement=Arrangement.spacedBy(8.dp)) { header() } }
             if(entries.isEmpty()) item(span=StaggeredGridItemSpan.FullLine) {
                 Box(Modifier.fillMaxWidth().heightIn(min=240.dp),contentAlignment=Alignment.Center) {
-                    EmptyState(tr("回收站为空"),tr("从本版本起删除的待办将在这里保留 7 天"),Icons.Outlined.DeleteOutline)
+                    EmptyState(tr("回收站为空"),tr("从本版本起删除的待办将在这里保留 7 天"),AppIcons.Delete)
                 }
             }
             items(entries,key={ it.occurrenceId }) { entry ->
@@ -53,7 +51,7 @@ import java.time.format.DateTimeFormatter
                     Column(Modifier.padding(14.dp),verticalArrangement=Arrangement.spacedBy(9.dp)) {
                         Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(6.dp)) {
                             Text(when(before.state) { "COMPLETED"->tr("已完成");"SKIPPED"->tr("已跳过");else->tr("未完成") },style=AppType.sectionLabel,color=LocalExtra.current.secondary,modifier=Modifier.weight(1f))
-                            if(before.pinned) Icon(Icons.Outlined.PushPin,tr("原待办已置顶"),Modifier.size(15.dp),tint=MaterialTheme.colorScheme.primary)
+                            if(before.pinned) Icon(AppIcons.Pin,tr("原待办已置顶"),Modifier.size(15.dp),tint=MaterialTheme.colorScheme.primary)
                             if(multiSelect) Checkbox(entry.occurrenceId in checkedIds,{ onSelect(entry.occurrenceId) },enabled=!locked,modifier=Modifier.size(48.dp).semantics { contentDescription=tr("选择：{0}" ,task.title) })
                         }
                         Text(task.title,style=AppType.cardTitle,maxLines=4,overflow=TextOverflow.Ellipsis)
@@ -63,7 +61,7 @@ import java.time.format.DateTimeFormatter
                         Text(tr("删除于 ")+trashTime(entry.deletedAt),style=AppType.caption,color=LocalExtra.current.secondary,maxLines=2)
                         Text(TrashPolicy.remaining(entry,now),style=AppType.sectionLabel,color=MaterialTheme.colorScheme.error)
                         if(!multiSelect) AppTextButton({ onRestore(entry.occurrenceId) },Modifier.fillMaxWidth().heightIn(min=44.dp).testTag("trash-restore-${entry.occurrenceId}"),enabled=!locked) {
-                            Icon(Icons.Outlined.Restore,null,Modifier.size(17.dp));Spacer(Modifier.width(6.dp));Text(tr("恢复待办"),style=AppType.chipLabel)
+                            Icon(AppIcons.Undo,null,Modifier.size(17.dp));Spacer(Modifier.width(6.dp));Text(tr("恢复待办"),style=AppType.chipLabel)
                         }
                     }
                 }
@@ -76,8 +74,8 @@ fun trashTime(at: Long)=Instant.ofEpochMilli(at).atZone(ZoneId.systemDefault()).
     val feedback=rememberClickFeedback()
     Glass(haze,if(largeText()) AppShape.card else CircleShape,Modifier.widthIn(max=560.dp).fillMaxWidth().semantics { testTagsAsResourceId=true }.testTag("trash-actions")) {
         FlowRow(Modifier.padding(horizontal=12.dp,vertical=6.dp),maxItemsInEachRow=if(largeText()) 1 else 2) {
-            AppTextButton({ feedback();onRestore() },Modifier.weight(1f).heightIn(min=48.dp).testTag("trash-batch-restore"),enabled=enabled && count>0) { Icon(Icons.Outlined.Restore,null);Spacer(Modifier.width(6.dp));Text(tr("恢复")) }
-            AppTextButton({ feedback();onDelete() },Modifier.weight(1f).heightIn(min=48.dp).testTag("trash-batch-erase"),enabled=enabled && count>0,colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) { Icon(Icons.Outlined.DeleteForever,null);Spacer(Modifier.width(6.dp));Text(tr("永久删除")) }
+            AppTextButton({ feedback();onRestore() },Modifier.weight(1f).heightIn(min=48.dp).testTag("trash-batch-restore"),enabled=enabled && count>0) { Icon(AppIcons.Undo,null);Spacer(Modifier.width(6.dp));Text(tr("恢复")) }
+            AppTextButton({ feedback();onDelete() },Modifier.weight(1f).heightIn(min=48.dp).testTag("trash-batch-erase"),enabled=enabled && count>0,colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) { Icon(AppIcons.Delete,null);Spacer(Modifier.width(6.dp));Text(tr("永久删除")) }
         }
     }
 }
@@ -87,21 +85,21 @@ fun trashTime(at: Long)=Instant.ofEpochMilli(at).atZone(ZoneId.systemDefault()).
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(horizontal=20.dp),verticalArrangement=Arrangement.spacedBy(16.dp)) {
             Spacer(Modifier.height(pageTopSpace()))
             Text(task.title,style=AppType.detailTitle)
-            ContentSection(tr("删除信息"),Icons.Outlined.DeleteOutline) {
+            ContentSection(tr("删除信息"),AppIcons.Delete) {
                 DetailValue(tr("删除时间"),trashTime(entry.deletedAt));DetailValue(tr("自动清理时间"),Instant.ofEpochMilli(entry.expiresAt).atZone(ZoneId.systemDefault()).format(cn.local.todo.i18n.appDateFormatter("yyyy/M/d HH:mm")))
                 ContentHint(tr("恢复保留原状态、分组和置顶信息；过去的提醒不会补发。"))
             }
-            if(task.note.isNotBlank()) ContentSection(tr("备注"),Icons.Outlined.Notes) { Text(task.note,style=AppType.body) }
-            ContentSection(tr("原安排"),Icons.Outlined.Schedule) {
+            if(task.note.isNotBlank()) ContentSection(tr("备注"),AppIcons.Notes) { Text(task.note,style=AppType.body) }
+            ContentSection(tr("原安排"),AppIcons.Schedule) {
                 DetailValue(tr("状态"),when(before.state) { "COMPLETED"->tr("已完成");"SKIPPED"->tr("已跳过");else->tr("未完成") })
                 DetailValue(tr("分组"),task.category.ifBlank { tr("未分类") });DetailValue(tr("时间"),when(task.kind) { TimeKind.NONE->tr("未安排");TimeKind.ALL_DAY->tr("{0} · 全天" ,task.date);TimeKind.RANGE->tr("{0} {1} 至 {2} {3}" ,task.startDate,task.startTime,task.date,task.time);else->"${task.date} ${task.time}" })
                 if(task.tags.isNotEmpty()) DetailValue(tr("标签"),task.tags.joinToString(" · "))
             }
-            if(task.checklist.isNotEmpty()) ContentSection(tr("清单"),Icons.Outlined.Checklist) {
+            if(task.checklist.isNotEmpty()) ContentSection(tr("清单"),AppIcons.Tasks) {
                 task.checklist.forEach { Text((if(it.done) "✓ " else "○ ")+it.text,style=AppType.body) }
             }
-            if(task.attachments.isNotEmpty()) ContentSection(tr("附件"),Icons.Outlined.AttachFile) {
-                task.attachments.forEach { file -> ActionRow(file.name,tr("点击查看"),Icons.Outlined.AttachFile,onClick={ if(TrashPolicy.restorable(entry,System.currentTimeMillis())) vm.run { AttachmentStore(vm.repo.context).open(file) } }) }
+            if(task.attachments.isNotEmpty()) ContentSection(tr("附件"),AppIcons.File) {
+                task.attachments.forEach { file -> ActionRow(file.name,tr("点击查看"),AppIcons.File,onClick={ if(TrashPolicy.restorable(entry,System.currentTimeMillis())) vm.run { AttachmentStore(vm.repo.context).open(file) } }) }
             }
             AppButton({ vm.trashAction(setOf(entry.occurrenceId),true);onClose() },Modifier.fillMaxWidth().heightIn(min=48.dp)) { Text(tr("恢复待办")) }
             AppTextButton(onErase,Modifier.fillMaxWidth(),colors=ButtonDefaults.textButtonColors(contentColor=MaterialTheme.colorScheme.error)) { Text(tr("永久删除")) }
@@ -117,7 +115,7 @@ fun trashTime(at: Long)=Instant.ofEpochMilli(at).atZone(ZoneId.systemDefault()).
             .semantics { dialog();paneTitle=tr("确认永久删除") }.pointerInput(Unit) { detectTapGestures {} }) {
             Column(Modifier.background(if(usesSolidGlassBackground()) solidGlassColor() else LocalExtra.current.glass.copy(alpha=.12f))
                 .verticalScroll(rememberScrollState()).padding(22.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
-                IconTile(Icons.Outlined.DeleteForever,tint=MaterialTheme.colorScheme.error)
+                IconTile(AppIcons.Delete,tint=MaterialTheme.colorScheme.error)
                 Text(tr("永久删除 {0} 项待办？" ,entries.size),style=AppType.sheetTitle)
                 entries.take(4).forEach { Text("• "+it.before().task().title,style=AppType.body,maxLines=2,overflow=TextOverflow.Ellipsis) }
                 if(entries.size>4) ContentHint(tr("以及另外 {0} 项" ,entries.size-4))

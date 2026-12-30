@@ -15,9 +15,6 @@ import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Close
-import androidx.compose.material.icons.outlined.TouchApp
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -317,7 +314,7 @@ private fun GuideOverlay(guide: FeatureGuideSession, glass: GlassState, saving: 
             val finger = if (guide.swiping) Offset(visible.left + visible.width * (.1f + guide.swipeProgress), visible.center.y) else visible.center
             Box(Modifier.offset { IntOffset((finger.x - 20.dp.toPx()).toInt(), (finger.y - 20.dp.toPx()).toInt()) }
                 .size(40.dp).background(blue.copy(alpha = .16f), CircleShape).clearAndSetSemantics { }, contentAlignment = Alignment.Center) {
-                Icon(Icons.Outlined.TouchApp, null, Modifier.size(28.dp), tint = blue)
+                Icon(AppIcons.Start, null, Modifier.size(28.dp), tint = blue)
             }
         }
         Glass(glass, AppShape.card, Modifier.offset { IntOffset(panelX.toInt(), panelY.toInt()) }
@@ -328,7 +325,7 @@ private fun GuideOverlay(guide: FeatureGuideSession, glass: GlassState, saving: 
                 .verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(tr("功能引导 · {0} / {1}" ,step + 1,FEATURE_GUIDE_STEPS), Modifier.weight(1f), style = AppType.caption, color = blue)
-                    AppIconButton(onExit, enabled = !saving, modifier = Modifier.size(HeaderButtonSize)) { GlassGlyph(Icons.Outlined.Close, tr("暂时退出引导")) }
+                    AppIconButton(onExit, enabled = !saving, modifier = Modifier.size(HeaderButtonSize)) { GlassGlyph(AppIcons.Close1, tr("暂时退出引导")) }
                 }
                 Text(guideTitles[step], style = AppType.sheetTitle)
                 Text(guide.caption.ifBlank { tr("正在准备演示…") }, style = AppType.body)

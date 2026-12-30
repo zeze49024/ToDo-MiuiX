@@ -5,8 +5,6 @@ import cn.local.todo.i18n.tr
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -47,7 +45,7 @@ import java.time.format.DateTimeFormatter
                 Statistic("逾期",data.counts.overdue,MaterialTheme.colorScheme.error,"overdue",Modifier.weight(1f))
             }
             ContentHint(tr("统计覆盖全部待办，不包含回收站；累计完成为当前保留的已完成事项。"))
-            ContentSection(tr("完成热力图"),Icons.Outlined.CalendarMonth,tr("最近 12 个月 · 按实际完成日期统计"),Modifier.testTag("completion-heatmap-section")) {
+            ContentSection(tr("完成热力图"),AppIcons.Date,tr("最近 12 个月 · 按实际完成日期统计"),Modifier.testTag("completion-heatmap-section")) {
                 val heatmap=data.heatmap
                 if(heatmap==null) Text(tr("正在加载完成记录…"),style=AppType.caption)
                 else {
@@ -66,29 +64,29 @@ import java.time.format.DateTimeFormatter
                             val task=remember(item.content) {item.task()}
                             Row(Modifier.fillMaxWidth().testTag("heatmap-task-${item.id}").clickable {onOpen(item)}.heightIn(min=56.dp).padding(vertical=8.dp),
                                 horizontalArrangement=Arrangement.spacedBy(10.dp),verticalAlignment=Alignment.CenterVertically) {
-                                Icon(Icons.Outlined.CheckCircle,null,Modifier.size(20.dp),tint=green)
+                                Icon(AppIcons.MarkAsRead,null,Modifier.size(20.dp),tint=green)
                                 Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(4.dp)) {
                                     Text(task.title,style=AppType.body)
                                     Text(listOfNotNull(item.ended?.let {Instant.ofEpochMilli(it).atZone(ZoneId.systemDefault()).format(cn.local.todo.i18n.appDateFormatter("HH:mm"))},
                                         item.category.takeIf(String::isNotBlank)).joinToString(" · "),style=AppType.caption,color=LocalExtra.current.secondary)
                                 }
-                                Icon(Icons.Outlined.ChevronRight,null,Modifier.size(18.dp),tint=LocalExtra.current.tertiary)
+                                Icon(AppIcons.ChevronForward,null,Modifier.size(18.dp),tint=LocalExtra.current.tertiary)
                             }
                         }
                     }
                     if(rows.size<heatmap.count(date) && rows.isNotEmpty()) AppTextButton({limit+=30},Modifier.fillMaxWidth().testTag("heatmap-load-more")) {Text(tr("查看更多（已显示 {0} 项）" ,rows.size))}
                 }
             }
-            ContentSection(tr("常用功能"),Icons.Outlined.Dashboard) {
-                Box(Modifier.testTag("my-backup")) { ActionRow(tr("备份／恢复"),tr("保存或恢复完整本地数据"),Icons.Outlined.Backup,onClick={ onSettings("备份与恢复") }) }
+            ContentSection(tr("常用功能"),AppIcons.GridView) {
+                Box(Modifier.testTag("my-backup")) { ActionRow(tr("备份／恢复"),tr("保存或恢复完整本地数据"),AppIcons.Backup,onClick={ onSettings("备份与恢复") }) }
                 FormDivider()
-                Box(Modifier.testTag("my-trash")) { ActionRow(tr("回收站"),tr("恢复删除的事项 · 保留 7 天"),Icons.Outlined.DeleteOutline,onClick=onTrash) }
+                Box(Modifier.testTag("my-trash")) { ActionRow(tr("回收站"),tr("恢复删除的事项 · 保留 7 天"),AppIcons.Delete,onClick=onTrash) }
                 FormDivider()
-                Box(Modifier.testTag("my-reminders")) { ActionRow(tr("提醒能力检查"),tr("检查权限并测试提醒"),Icons.Outlined.NotificationsActive,onClick={ onSettings("提醒能力检查") }) }
+                Box(Modifier.testTag("my-reminders")) { ActionRow(tr("提醒能力检查"),tr("检查权限并测试提醒"),AppIcons.NotificationReminders,onClick={ onSettings("提醒能力检查") }) }
                 FormDivider()
-                Box(Modifier.testTag("my-settings")) { ActionRow(tr("设置"),tr("外观、提醒与数据管理"),Icons.Outlined.Settings,onClick={ onSettings(null) }) }
+                Box(Modifier.testTag("my-settings")) { ActionRow(tr("设置"),tr("外观、提醒与数据管理"),AppIcons.Settings,onClick={ onSettings(null) }) }
             }
-            ContentSection(tr("提醒与备份状态"),Icons.Outlined.VerifiedUser) {
+            ContentSection(tr("提醒与备份状态"),AppIcons.PrivacySecurity) {
                 Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween) {
                     Text(tr("普通提醒"),style=AppType.settingsLabel)
                     Text(if(caps.ordinaryReady) tr("已就绪") else tr("需检查"),style=AppType.sectionLabel,color=permissionStatusColor(caps.ordinaryReady))

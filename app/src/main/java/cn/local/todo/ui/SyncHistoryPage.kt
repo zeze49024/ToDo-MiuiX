@@ -6,8 +6,6 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -95,7 +93,7 @@ import java.time.format.DateTimeFormatter
     val receivedFlow=remember(history.id) {vm.repo.dao.observeSyncHistoryCount(history.id,"RECEIVE")}
     val sent by sentFlow.collectAsStateWithLifecycle(initialValue=0)
     val received by receivedFlow.collectAsStateWithLifecycle(initialValue=0)
-    ContentSection(tr("变更明细"),Icons.Outlined.CompareArrows,modifier=Modifier.testTag("sync-history-changes")) {
+    ContentSection(tr("变更明细"),AppIcons.AccountsSync,modifier=Modifier.testTag("sync-history-changes")) {
         Text(tr("发送 {0} {1} 项 · 接收 {2} {3} 项" ,history.progress("SEND"),sent,history.progress("RECEIVE"),received),style=AppType.body)
         if(changes.isEmpty()) ContentHint(tr("尚未生成可写入的变更计划，或本次没有待办与分组变更。"))
         if(history.outcome!=HistoryOutcome.SUCCESS) ContentHint(tr("以下是计划中的有效变更，逐项状态以双方写入确认结果为准。"))

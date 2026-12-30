@@ -8,8 +8,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Apps
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -34,7 +32,7 @@ val AppLogo.launcherResource: Int get() = when(this) {
 }
 
 @Composable internal fun LogoPicker(selected: AppLogo,enabled: Boolean,onSelect: (AppLogo)->Unit) {
-    ContentSection(tr("应用图标"),Icons.Outlined.Apps,tr("当前使用 {0} · {1}" ,selected.name,selected.title)) {
+    ContentSection(tr("应用图标"),AppIcons.GridView,tr("当前使用 {0} · {1}" ,selected.name,selected.title)) {
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val columns = adaptiveCardColumns(maxWidth+40.dp)
             Column(Modifier.fillMaxWidth().selectableGroup(),verticalArrangement=Arrangement.spacedBy(10.dp)) {

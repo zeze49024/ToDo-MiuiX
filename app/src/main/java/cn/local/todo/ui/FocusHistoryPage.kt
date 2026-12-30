@@ -5,8 +5,6 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -42,7 +40,7 @@ import java.time.*
                     }
                 }}
                 if(records.isEmpty()) item(key="empty") {Column(Modifier.fillMaxWidth().padding(vertical=44.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(10.dp)) {
-                    Icon(Icons.Outlined.SelfImprovement,null,Modifier.size(32.dp),tint=MaterialTheme.colorScheme.primary)
+                    Icon(AppIcons.Stopwatch,null,Modifier.size(32.dp),tint=MaterialTheme.colorScheme.primary)
                     Text(tr("从第一段专注开始"),style=AppType.cardTitle)
                     Text(tr("每一次投入，都值得被记录"),style=AppType.caption,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
                 }}

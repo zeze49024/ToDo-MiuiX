@@ -8,8 +8,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -78,7 +76,7 @@ import java.util.Locale
         else top.yukonga.miuix.kmp.basic.TabRow(labels,selected,choose,modeModifier)
         @Composable fun todayAction() {
             AppTextButton(onToday,Modifier.heightIn(min=48.dp).semantics { testTagsAsResourceId=true }.testTag("calendar-today"),contentPadding=PaddingValues(horizontal=16.dp,vertical=10.dp)) {
-                Icon(Icons.Outlined.Today,null,Modifier.size(17.dp));Spacer(Modifier.width(6.dp));Text(tr("今天"),style=AppType.groupLabel)
+                Icon(AppIcons.Date,null,Modifier.size(17.dp));Spacer(Modifier.width(6.dp));Text(tr("今天"),style=AppType.groupLabel)
             }
         }
         if(liquidGlassEnabled()) todayAction() else Glass(LocalGlassState.current,AppShape.control) {todayAction()}
@@ -91,8 +89,8 @@ import java.util.Locale
             Text(tr("{0} 年" ,selected.year),style=AppType.taskMeta,color=LocalExtra.current.secondary)
             Text(cn.local.todo.i18n.monthLabel(selected.month),style=AppType.calendarMonthTitle)
         }
-        GlassButton(Icons.Outlined.ChevronLeft,tr("上一{0}" ,if(month) tr("月") else tr("周")),{ onSelected(if(month) selected.minusMonths(1) else selected.minusWeeks(1)) })
-        GlassButton(Icons.Outlined.ChevronRight,tr("下一{0}" ,if(month) tr("月") else tr("周")),{ onSelected(if(month) selected.plusMonths(1) else selected.plusWeeks(1)) })
+        GlassButton(AppIcons.ChevronBackward,tr("上一{0}" ,if(month) tr("月") else tr("周")),{ onSelected(if(month) selected.minusMonths(1) else selected.minusWeeks(1)) })
+        GlassButton(AppIcons.ChevronForward,tr("下一{0}" ,if(month) tr("月") else tr("周")),{ onSelected(if(month) selected.plusMonths(1) else selected.plusWeeks(1)) })
     }
 }
 

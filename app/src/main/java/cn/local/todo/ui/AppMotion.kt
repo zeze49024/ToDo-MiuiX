@@ -5,8 +5,6 @@ import androidx.compose.animation.core.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.*
@@ -219,7 +217,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
                     }
                 }
             }
-            Icon(Icons.Outlined.Add,null,Modifier.align(Alignment.Center).size(26.dp).graphicsLayer {
+            Icon(AppIcons.Add,null,Modifier.align(Alignment.Center).size(26.dp).graphicsLayer {
                 alpha=(1f-progress.value/.24f).coerceIn(0f,1f)
             },tint=iconColor)
         }

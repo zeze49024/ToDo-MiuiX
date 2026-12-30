@@ -16,8 +16,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
 import androidx.compose.foundation.shape.*
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.*
@@ -57,14 +55,14 @@ import java.time.format.DateTimeFormatter
     val mode=if(strong && !caps.strongReady) ReminderMode.ALARM else ReminderMode.NOTIFICATION
     if((strong && !caps.strongReady) || (ordinary && !caps.ordinaryReady)) Surface(shape=RoundedCornerShape(14.dp),color=MaterialTheme.colorScheme.surfaceVariant,onClick={ openSettings(c,caps.repairTarget(mode)) }) {
         Row(Modifier.fillMaxWidth().padding(12.dp),verticalAlignment=Alignment.CenterVertically) {
-            Icon(Icons.Outlined.NotificationsActive,null,modifier=Modifier.size(20.dp));Spacer(Modifier.width(8.dp))
-            Text("${if(mode==ReminderMode.ALARM) tr("强提醒未就绪") else tr("提醒未就绪")} · ${caps.issues(mode).firstOrNull().orEmpty()}",style=AppType.caption,modifier=Modifier.weight(1f));Icon(Icons.Outlined.ChevronRight,null)
+            Icon(AppIcons.NotificationReminders,null,modifier=Modifier.size(20.dp));Spacer(Modifier.width(8.dp))
+            Text("${if(mode==ReminderMode.ALARM) tr("强提醒未就绪") else tr("提醒未就绪")} · ${caps.issues(mode).firstOrNull().orEmpty()}",style=AppType.caption,modifier=Modifier.weight(1f));Icon(AppIcons.ChevronForward,null)
         }
     }
 }
 @Composable fun Choice(label: String,values: List<String>,selected: String,onChoose: (String)->Unit) {
     var expanded by remember { mutableStateOf(false) }
-    Box(Modifier.widthIn(max=320.dp)) { AppOutlinedButton({ expanded=true },shape=AppShape.control,border=BorderStroke(.6.dp,LocalExtra.current.divider),colors=ButtonDefaults.outlinedButtonColors(containerColor=MaterialTheme.colorScheme.surfaceContainerLow,contentColor=MaterialTheme.colorScheme.onSurface),contentPadding=PaddingValues(horizontal=12.dp,vertical=10.dp)) { Text(tr(selected.ifBlank { label }),Modifier.weight(1f,fill=false),style=AppType.chipLabel);Spacer(Modifier.width(6.dp));Icon(Icons.Outlined.ExpandMore,null,Modifier.size(16.dp),tint=LocalExtra.current.secondary) }
+    Box(Modifier.widthIn(max=320.dp)) { AppOutlinedButton({ expanded=true },shape=AppShape.control,border=BorderStroke(.6.dp,LocalExtra.current.divider),colors=ButtonDefaults.outlinedButtonColors(containerColor=MaterialTheme.colorScheme.surfaceContainerLow,contentColor=MaterialTheme.colorScheme.onSurface),contentPadding=PaddingValues(horizontal=12.dp,vertical=10.dp)) { Text(tr(selected.ifBlank { label }),Modifier.weight(1f,fill=false),style=AppType.chipLabel);Spacer(Modifier.width(6.dp));Icon(AppIcons.ExpandMore1,null,Modifier.size(16.dp),tint=LocalExtra.current.secondary) }
         AppDropdownMenu(expanded,{ expanded=false }) { values.distinct().forEach { value -> DropdownMenuItem({ Text(tr(value)) },{ onChoose(value);expanded=false }) } }
     }
 }
@@ -147,7 +145,7 @@ import java.time.format.DateTimeFormatter
             .background(if(completing && swipeReady) MaterialTheme.colorScheme.tertiaryContainer else MaterialTheme.colorScheme.primaryContainer).padding(12.dp),
             contentAlignment=if(completing) Alignment.CenterStart else Alignment.CenterEnd) {
             Column(verticalArrangement=Arrangement.spacedBy(5.dp)) {
-                Icon(if(completing) Icons.Outlined.CheckCircle else Icons.Outlined.Info,null,Modifier.size(22.dp),tint=swipeColor)
+                Icon(if(completing) AppIcons.MarkAsRead else AppIcons.Info,null,Modifier.size(22.dp),tint=swipeColor)
                 Text(if(completing) {
                     if(item.state=="OPEN") { if(swipeReady) tr("松手完成") else tr("右滑完成") }
                     else if(swipeReady) tr("松手重新打开") else tr("右滑重新打开")
@@ -174,7 +172,7 @@ import java.time.format.DateTimeFormatter
                 if(task.category.isNotBlank() || task.priority>0 || multiSelect || item.pinned) {
                     Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.Top,horizontalArrangement=Arrangement.spacedBy(4.dp)) {
                     FlowRow(Modifier.weight(1f),horizontalArrangement=Arrangement.spacedBy(6.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
-                        if(item.pinned) Icon(Icons.Outlined.PushPin,tr("已置顶"),Modifier.size(15.dp),tint=MaterialTheme.colorScheme.primary)
+                        if(item.pinned) Icon(AppIcons.Pin,tr("已置顶"),Modifier.size(15.dp),tint=MaterialTheme.colorScheme.primary)
                         if(task.category.isNotBlank()) Row(Modifier.align(Alignment.CenterVertically),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(6.dp)) {
                             Box(Modifier.size(5.dp).background(MaterialTheme.colorScheme.primary,CircleShape))
                             Text(task.category,style=AppType.taskMeta,color=LocalExtra.current.secondary)
@@ -186,7 +184,7 @@ import java.time.format.DateTimeFormatter
                         }
                     }
                     if(multiSelect) AppIconButton(onSelect,Modifier.size(HeaderButtonSize).testTag("batch-check-${item.id}"),enabled=!selectionLocked) {
-                        Icon(if(checked) Icons.Outlined.CheckCircle else Icons.Outlined.RadioButtonUnchecked,
+                        Icon(if(checked) AppIcons.MarkAsRead else AppIcons.NoCardSelected,
                             if(checked) tr("取消选中：{0}" ,task.title) else tr("选中：{0}" ,task.title),Modifier.size(24.dp),
                             tint=if(checked) MaterialTheme.colorScheme.primary else LocalExtra.current.secondary)
                     }
@@ -198,7 +196,7 @@ import java.time.format.DateTimeFormatter
                 Row(Modifier.padding(top=10.dp),horizontalArrangement=Arrangement.spacedBy(6.dp),verticalAlignment=Alignment.Top) {
                     val timeColor=if(overdue) MaterialTheme.colorScheme.error else if(task.kind==TimeKind.NONE) LocalExtra.current.secondary else MaterialTheme.colorScheme.primary
                     val timeText=if(overdue) overdueText(now-item.due) else compactTime(task)
-                    Icon(if(overdue) Icons.Outlined.Schedule else Icons.Outlined.CalendarToday,null,Modifier.padding(top=3.dp).size(16.dp),tint=timeColor)
+                    Icon(if(overdue) AppIcons.Schedule else AppIcons.OnThisDay,null,Modifier.padding(top=3.dp).size(16.dp),tint=timeColor)
                     // Prefer wrapping a range between its endpoints on narrow,
                     // enlarged-text cards; expose the original time to readers.
                     Text(timeText.replace("–","–\u200B"),modifier=Modifier.weight(1f).clearAndSetSemantics { text=AnnotatedString(timeText) },style=if(task.kind==TimeKind.NONE) AppType.cardTime else AppType.cardTime.copy(fontSize=15.sp,lineHeight=22.sp,fontWeight=FontWeight.SemiBold),color=timeColor)
@@ -206,10 +204,10 @@ import java.time.format.DateTimeFormatter
                 if(task.note.isNotBlank()) Text(task.note,modifier=Modifier.padding(top=8.dp),style=AppType.taskMeta,color=LocalExtra.current.secondary,maxLines=2,overflow=TextOverflow.Ellipsis)
                 if(task.mode==ReminderMode.ALARM || item.paused || item.state=="SKIPPED" || item.state=="COMPLETED") {
                     FlowRow(Modifier.padding(top=8.dp),horizontalArrangement=Arrangement.spacedBy(6.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
-                        if(task.mode==ReminderMode.ALARM) CardPill(tr("强提醒"),Icons.Outlined.Alarm)
-                        if(item.paused) CardPill(tr("已暂停"),Icons.Outlined.NotificationsOff)
-                        if(item.state=="SKIPPED") CardPill(tr("已跳过"),Icons.Outlined.SkipNext)
-                        if(item.state=="COMPLETED") CardPill(tr("已完成"),Icons.Outlined.CheckCircle)
+                        if(task.mode==ReminderMode.ALARM) CardPill(tr("强提醒"),AppIcons.Alarm)
+                        if(item.paused) CardPill(tr("已暂停"),AppIcons.NotificationMuted)
+                        if(item.state=="SKIPPED") CardPill(tr("已跳过"),AppIcons.JumpNext)
+                        if(item.state=="COMPLETED") CardPill(tr("已完成"),AppIcons.MarkAsRead)
                     }
                 }
                 if(task.checklist.isNotEmpty() || task.attachments.isNotEmpty() || task.repeat.kind!=RepeatKind.NONE || task.tags.isNotEmpty()) {
@@ -217,9 +215,9 @@ import java.time.format.DateTimeFormatter
                     Box(Modifier) { FormDivider() }
                     Spacer(Modifier.height(8.dp))
                     FlowRow(horizontalArrangement=Arrangement.spacedBy(10.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
-                        if(task.checklist.isNotEmpty()) CardMeta(Icons.Outlined.Checklist,"${task.checklist.count { it.done }}/${task.checklist.size}",tr("子任务"))
-                        if(task.attachments.isNotEmpty()) CardMeta(Icons.Outlined.AttachFile,"${task.attachments.size}",tr("附件"))
-                        if(task.repeat.kind!=RepeatKind.NONE) CardMeta(Icons.Outlined.Repeat,repeatLabel(task.repeat.kind),tr("重复"))
+                        if(task.checklist.isNotEmpty()) CardMeta(AppIcons.Tasks,"${task.checklist.count { it.done }}/${task.checklist.size}",tr("子任务"))
+                        if(task.attachments.isNotEmpty()) CardMeta(AppIcons.File,"${task.attachments.size}",tr("附件"))
+                        if(task.repeat.kind!=RepeatKind.NONE) CardMeta(AppIcons.Cycle,repeatLabel(task.repeat.kind),tr("重复"))
                         task.tags.take(2).forEach { Text("#$it",modifier=Modifier,style=AppType.caption.copy(fontSize=12.sp),color=LocalExtra.current.secondary,maxLines=1,overflow=TextOverflow.Ellipsis) }
                         if(task.tags.size>2) Text("+${task.tags.size-2}",style=AppType.caption.copy(fontSize=12.sp),color=LocalExtra.current.secondary)
                     }
@@ -255,7 +253,7 @@ fun compactTime(task: TaskContent): String {
 }
 fun overdueText(diff: Long)=when { diff<3600000 -> tr("逾期 {0} 分钟" ,(diff/60000).coerceAtLeast(1));diff<86400000->tr("逾期 {0} 小时" ,diff/3600000);else->tr("逾期 {0} 天" ,diff/86400000) }
 @Composable private fun EmptyTasks(label: String,onAdd: ()->Unit) { Column(Modifier.fillMaxWidth().padding(vertical=64.dp),horizontalAlignment=Alignment.CenterHorizontally) {
-    Box(Modifier.size(72.dp).background(MaterialTheme.colorScheme.primaryContainer,CircleShape),contentAlignment=Alignment.Center) { Icon(Icons.Outlined.TaskAlt,null,tint=MaterialTheme.colorScheme.primary,modifier=Modifier.size(32.dp)) }
+    Box(Modifier.size(72.dp).background(MaterialTheme.colorScheme.primaryContainer,CircleShape),contentAlignment=Alignment.Center) { Icon(AppIcons.Log1,null,tint=MaterialTheme.colorScheme.primary,modifier=Modifier.size(32.dp)) }
     Spacer(Modifier.height(20.dp));Text(label,style=AppType.sheetTitle);Spacer(Modifier.height(8.dp));Text(tr("添加任务，设置日期和提醒"),style=AppType.body,color=LocalExtra.current.secondary)
     AppTextButton(onAdd) { Text(tr("新增待办")) }
 } }

@@ -11,8 +11,6 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -58,11 +56,11 @@ class AlarmActivity: ComponentActivity() {
         else execute()
     }
     @Composable fun info() {
-            Box(Modifier.size(96.dp).border(1.dp,MaterialTheme.colorScheme.primary.copy(alpha=.16f),CircleShape).padding(8.dp).background(MaterialTheme.colorScheme.primaryContainer,CircleShape),contentAlignment=Alignment.Center) { Icon(Icons.Outlined.Alarm,null,Modifier.size(36.dp),tint=MaterialTheme.colorScheme.primary) }
+            Box(Modifier.size(96.dp).border(1.dp,MaterialTheme.colorScheme.primary.copy(alpha=.16f),CircleShape).padding(8.dp).background(MaterialTheme.colorScheme.primaryContainer,CircleShape),contentAlignment=Alignment.Center) { Icon(AppIcons.Alarm,null,Modifier.size(36.dp),tint=MaterialTheme.colorScheme.primary) }
             Text(tr("待办提醒"),style=AppType.sectionTitle,color=LocalExtra.current.secondary)
             Text(item?.task()?.title?:if(loaded) tr("有待办事项需要处理") else tr("正在读取提醒…"),style=AppType.alarmTitle,maxLines=3,textAlign=TextAlign.Center)
             Text(item?.task()?.let(::taskTime)?:tr("请解锁查看待办"),style=AppType.alarmTime,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
-            if(ids.size>1) Row(verticalAlignment=Alignment.CenterVertically) { cn.local.todo.ui.AppIconButton({ index=(index-1+ids.size)%ids.size }) { Icon(Icons.Outlined.ChevronLeft,tr("上一项")) };Text(tr("{0}/{1} 项提醒" ,index+1,ids.size),style=AppType.body);cn.local.todo.ui.AppIconButton({ index=(index+1)%ids.size }) { Icon(Icons.Outlined.ChevronRight,tr("下一项")) } }
+            if(ids.size>1) Row(verticalAlignment=Alignment.CenterVertically) { cn.local.todo.ui.AppIconButton({ index=(index-1+ids.size)%ids.size }) { Icon(AppIcons.ChevronBackward,tr("上一项")) };Text(tr("{0}/{1} 项提醒" ,index+1,ids.size),style=AppType.body);cn.local.todo.ui.AppIconButton({ index=(index+1)%ids.size }) { Icon(AppIcons.ChevronForward,tr("下一项")) } }
     }
     @Composable fun buttons() {
             if(unlocked) Button({ action("COMPLETE") },Modifier.fillMaxWidth().heightIn(min=56.dp)) { Text(tr("完成"),style=AppType.alarmButtonLabel) }

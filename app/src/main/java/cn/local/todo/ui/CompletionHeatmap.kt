@@ -7,10 +7,6 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.ArrowBack
-import androidx.compose.material.icons.automirrored.outlined.ArrowForward
-import androidx.compose.material.icons.outlined.CalendarMonth
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -134,10 +130,10 @@ import kotlin.math.floor
                 datePicker.maxDate=data.end.atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
             }.show()
         },Modifier.heightIn(min=48.dp).testTag("heatmap-date-picker")) {
-            Icon(Icons.Outlined.CalendarMonth,null,Modifier.size(18.dp));Spacer(Modifier.width(6.dp))
+            Icon(AppIcons.Date,null,Modifier.size(18.dp));Spacer(Modifier.width(6.dp))
             Text(selected.format(cn.local.todo.i18n.appDateFormatter("yyyy年M月d日")),style=AppType.sectionLabel)
         }
-        AppIconButton({onSelect(selected.minusDays(1))},Modifier.testTag("heatmap-previous-day"),enabled=selected>data.start) {Icon(Icons.AutoMirrored.Outlined.ArrowBack,tr("前一天"))}
-        AppIconButton({onSelect(selected.plusDays(1))},Modifier.testTag("heatmap-next-day"),enabled=selected<data.end) {Icon(Icons.AutoMirrored.Outlined.ArrowForward,tr("后一天"))}
+        AppIconButton({onSelect(selected.minusDays(1))},Modifier.testTag("heatmap-previous-day"),enabled=selected>data.start) {Icon(AppIcons.ChevronBackward,tr("前一天"))}
+        AppIconButton({onSelect(selected.plusDays(1))},Modifier.testTag("heatmap-next-day"),enabled=selected<data.end) {Icon(AppIcons.ChevronForward,tr("后一天"))}
     }
 }

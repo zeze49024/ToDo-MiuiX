@@ -5,8 +5,6 @@ import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
@@ -74,7 +72,7 @@ internal data class FocusDayNumbers(val duration: Long=0,val completed: Int=0)
                     modifier=Modifier.testTag(timeTag).then(if(description!=null) Modifier.clearAndSetSemantics {contentDescription=description} else Modifier))
                 Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(3.dp)) {
                     Text(label,style=AppType.caption,color=LocalExtra.current.secondary,textAlign=TextAlign.Center,modifier=Modifier.weight(1f,fill=false).testTag(if(onEdit!=null) "focus-settings-label" else "focus-phase"))
-                    if(onEdit!=null) Icon(Icons.Outlined.ExpandMore,null,Modifier.size(16.dp),tint=LocalExtra.current.secondary)
+                    if(onEdit!=null) Icon(AppIcons.ExpandMore1,null,Modifier.size(16.dp),tint=LocalExtra.current.secondary)
                 }
             }
         }
@@ -115,7 +113,7 @@ internal data class FocusDayNumbers(val duration: Long=0,val completed: Int=0)
         shape=RoundedCornerShape(22.dp),color=MaterialTheme.colorScheme.surface) {
         Row(Modifier.heightIn(min=82.dp).padding(15.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
             Box(Modifier.size(36.dp).background(MaterialTheme.colorScheme.primaryContainer,RoundedCornerShape(12.dp)),contentAlignment=Alignment.Center) {
-                Icon(if(linked) Icons.Outlined.Link else Icons.Outlined.CenterFocusStrong,null,Modifier.size(19.dp),tint=MaterialTheme.colorScheme.primary)
+                Icon(if(linked) AppIcons.Link else AppIcons.Scan,null,Modifier.size(19.dp),tint=MaterialTheme.colorScheme.primary)
             }
             Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(3.dp)) {
                 Text(if(editable) tr("本次目标 · 选填") else tr("本次安排"),style=AppType.taskMeta,color=LocalExtra.current.secondary)
@@ -123,7 +121,7 @@ internal data class FocusDayNumbers(val duration: Long=0,val completed: Int=0)
                 if(title.isNotBlank() && linked) Text(tr("关联待办 · {0}",taskTitle),style=AppType.caption,color=LocalExtra.current.secondary)
                 else if(!linked) Text(tr("未关联待办"),style=AppType.caption,color=LocalExtra.current.secondary)
             }
-            Icon(if(editable) Icons.Outlined.ChevronRight else Icons.Outlined.Info,null,Modifier.size(18.dp),tint=LocalExtra.current.secondary)
+            Icon(if(editable) AppIcons.ChevronForward else AppIcons.Info,null,Modifier.size(18.dp),tint=LocalExtra.current.secondary)
         }
     }
 }
@@ -146,7 +144,7 @@ internal data class FocusDayNumbers(val duration: Long=0,val completed: Int=0)
     val next=if(state.phase!=FocusPhase.WORK) FocusPhase.WORK else if(state.cycle+1>=state.every) FocusPhase.LONG else FocusPhase.SHORT
     Surface(Modifier.fillMaxWidth(),shape=RoundedCornerShape(18.dp),color=MaterialTheme.colorScheme.surface) {
         Row(Modifier.padding(14.dp),horizontalArrangement=Arrangement.spacedBy(10.dp),verticalAlignment=Alignment.CenterVertically) {
-            Icon(if(done) Icons.Outlined.CheckCircle else if(next==FocusPhase.WORK) Icons.Outlined.Timer else Icons.Outlined.Coffee,null,Modifier.size(19.dp),tint=focusAccent(state))
+            Icon(if(done) AppIcons.MarkAsRead else if(next==FocusPhase.WORK) AppIcons.Timer else AppIcons.Sleep,null,Modifier.size(19.dp),tint=focusAccent(state))
             Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(2.dp)) {
                 Text(tr("接下来"),style=AppType.caption,color=LocalExtra.current.secondary)
                 Text(if(done) tr("本组完成") else tr("{0} · {1} 分钟",next.title(),plan.minutes(next)),style=AppType.taskMeta)

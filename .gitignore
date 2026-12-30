@@ -33,3 +33,5 @@ dist/
 output/
 verification/
 tmp/
+
+/app/src/main/res/font/misans_vf.ttf

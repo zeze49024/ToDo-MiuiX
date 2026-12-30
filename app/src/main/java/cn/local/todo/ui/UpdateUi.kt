@@ -15,8 +15,6 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.SystemUpdate
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -55,7 +53,7 @@ private fun updateSize(bytes: Long) = String.format(java.util.Locale.ROOT, "%.1f
             UpdateStage.READY -> tr("新版本已下载，点击安装")
             UpdateStage.FAILED -> state.message ?: tr("下载失败，点击重试")
             else -> state.message ?: tr("当前版本 {0}" ,BuildConfig.VERSION_NAME)
-        }, Icons.Outlined.SystemUpdate, onClick = { manager.check(true) })
+        }, AppIcons.SystemUpdate, onClick = { manager.check(true) })
         FormDivider()
         FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(4.dp)) {
             UpdateSource.entries.forEach { source ->
@@ -68,7 +66,7 @@ private fun updateSize(bytes: Long) = String.format(java.util.Locale.ROOT, "%.1f
         SettingToggle(tr("接收预发布更新"), state.includeBeta, manager::setIncludeBeta)
     }
     if(compact) Column(verticalArrangement=Arrangement.spacedBy(12.dp),content=content)
-    else ContentSection(tr("应用更新"), Icons.Outlined.SystemUpdate, tr("GitHub 更新源 · Gitee 暂停使用"),content=content)
+    else ContentSection(tr("应用更新"), AppIcons.SystemUpdate, tr("GitHub 更新源 · Gitee 暂停使用"),content=content)
 }
 
 internal val GITHUB_UPDATE_NOTICE get() = tr("使用GitHub更新源需启用魔法（七根木棍）才能正常使用。无法使用魔法（7根木棍）的用户请在粉丝交流群内手动下载最新.apk软件包更新。")
@@ -172,7 +170,7 @@ internal val GITHUB_UPDATE_NOTICE get() = tr("使用GitHub更新源需启用魔�
                 Column(Modifier.fillMaxWidth().then(if(usesSolidGlassBackground()) Modifier.background(solidGlassColor()) else Modifier.background(Brush.verticalGradient(listOf(LocalExtra.current.glass.copy(alpha = readability), LocalExtra.current.glass.copy(alpha = readability * .85f)))))
                     .verticalScroll(rememberScrollState()).padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        IconTile(Icons.Outlined.SystemUpdate)
+                        IconTile(AppIcons.SystemUpdate)
                         Text(when(state.stage) {
                             UpdateStage.DOWNLOADING -> tr("正在下载更新")
                             UpdateStage.VERIFYING -> tr("正在校验安装包")
