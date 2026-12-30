@@ -50,13 +50,13 @@ internal fun GlassGlyph(icon: ImageVector, label: String?, tint: Color = Materia
     )
 }
 
-@Composable fun GlassButton(icon: ImageVector,label: String,onClick: ()->Unit,modifier: Modifier=Modifier,enabled: Boolean=true,size: Dp=HeaderButtonSize,tone: GlassTone=GlassTone.Neutral,haptic: Boolean=false) {
+@Composable fun GlassButton(icon: ImageVector,label: String,onClick: ()->Unit,modifier: Modifier=Modifier,enabled: Boolean=true,size: Dp=HeaderButtonSize,tone: GlassTone=GlassTone.Neutral,haptic: Boolean=false,accentIcon:Boolean=false) {
     val clickFeedback=rememberClickFeedback()
     val click={if(haptic) clickFeedback();onClick()}
     val palette=top.yukonga.miuix.kmp.theme.MiuixTheme.colorScheme
     val fill=if(tone==GlassTone.Blue) palette.primary else palette.surfaceContainer
     val tint=when { !enabled->LocalExtra.current.tertiary; tone==GlassTone.Blue->palette.onPrimary
-        tone==GlassTone.Red->palette.error;else->palette.onSurface }
+        tone==GlassTone.Red->palette.error;accentIcon->palette.primary;else->palette.onSurface }
     val glyph:@Composable ()->Unit={ GlassGlyph(icon,label,tint) }
     val button=modifier.size(size).then(if(enabled) Modifier else Modifier.semantics { disabled() })
     top.yukonga.miuix.kmp.glass.GlassIconButton(

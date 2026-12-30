@@ -5,6 +5,14 @@ import cn.local.todo.R
 /** Generated from tools/locales; keys are authored copy, never user data. */
 internal object TextResources {
     val ids: Map<String,Int> = mapOf(
+        "统一待办详情与新建待办的文字层级" to R.string.m3_beta7_0,
+        "调整完成和删除待办按钮的样式与位置" to R.string.m3_beta7_1,
+        "新建及编辑待办时使用 MiuiX NumberPicker 选择时间" to R.string.m3_beta7_2,
+        "选择日期" to R.string.m3_beta7_3,
+        "选择时间" to R.string.m3_beta7_4,
+        "小时" to R.string.m3_beta7_5,
+        "分钟" to R.string.m3_beta7_6,
+        "确认" to R.string.m3_beta7_7,
         "恢复更多菜单的 MiuiX 原生形变动画" to R.string.m3_beta6_menu,
         "下调底部悬浮导航栏位置" to R.string.m3_beta5_0,
         "统一待办详情与新建待办的页面布局" to R.string.m3_beta5_1,

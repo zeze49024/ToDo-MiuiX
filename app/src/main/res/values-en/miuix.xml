@@ -19,4 +19,12 @@
     <string name="m3_beta5_2">The header title collapsed too early</string>
     <string name="m3_beta5_3">The More icon jumped when the menu closed</string>
     <string name="m3_beta6_menu">Restored the native MiuiX transform animation for the More menu</string>
+    <string name="m3_beta7_0">Aligned typography in Task Details and New Task</string>
+    <string name="m3_beta7_1">Updated the appearance and placement of the Complete and Delete buttons</string>
+    <string name="m3_beta7_2">Use MiuiX NumberPicker to choose times when creating and editing tasks</string>
+    <string name="m3_beta7_3">Select Date</string>
+    <string name="m3_beta7_4">Select Time</string>
+    <string name="m3_beta7_5">Hour</string>
+    <string name="m3_beta7_6">Minute</string>
+    <string name="m3_beta7_7">Confirm</string>
 </resources>

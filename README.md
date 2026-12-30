@@ -2,7 +2,7 @@
 
 「待办」Android 重制版。基于 Kotlin、Jetpack Compose 和 [MiuiX](https://github.com/compose-miuix-ui/miuix) 0.9.5-rc07。
 
-## V3.0.0-beta6 预发布版
+## V3.0.0-beta7 预发布版
 
 - 新建与详情使用 MiuiX 表单和偏好组件。预发布更新通过本仓库 main 分支的 `updates.json` 与 GitHub Releases 分发。
 

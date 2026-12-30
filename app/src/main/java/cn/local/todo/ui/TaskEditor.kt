@@ -3,8 +3,6 @@ package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
 
-import android.app.DatePickerDialog
-import android.app.TimePickerDialog
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.*
@@ -27,7 +25,7 @@ import kotlinx.coroutines.*
 import java.time.*
 
 @Composable fun TaskEditor(vm: TodoViewModel,item: Occurrence?,initialCategory: String="",initialTags: List<String> = emptyList(),initialDate: String?=null,active: Boolean=true,editorKey: String=item?.id?:"new",initialStrong: Boolean?=null,onClose: ()->Unit) {
-    val settings by vm.settings.collectAsState();val c=pickerContext();val scope=rememberCoroutineScope()
+    val settings by vm.settings.collectAsState();val c=LocalContext.current;val scope=rememberCoroutineScope()
     val motion=LocalAppMotion.current
     val guide=LocalFeatureGuide.current
     val sessionKey=editorKey
@@ -128,7 +126,11 @@ import java.time.*
                         }
                         NumberField(tr("总发生次数（0 为不限）"),draft.repeat.count?:0) { draft=draft.copy(repeat=draft.repeat.copy(count=it.takeIf { n->n>0 })) }
                         Row(verticalAlignment=Alignment.CenterVertically) {
-                            AppTextButton({ pickDate(c,draft.repeat.until?:draft.date!!) { draft=draft.copy(repeat=draft.repeat.copy(until=it)) } }) { Text(tr("结束日期：{0}" ,draft.repeat.until?:tr("不限"))) }
+                            var choosingEnd by rememberSaveable { mutableStateOf(false) }
+                            if(choosingEnd) TaskDatePicker(draft.repeat.until?:draft.date!!,{choosingEnd=false}) {
+                                draft=draft.copy(repeat=draft.repeat.copy(until=it))
+                            }
+                            AppTextButton({ choosingEnd=true }) { Text(tr("结束日期：{0}" ,draft.repeat.until?:tr("不限"))) }
                             if(draft.repeat.until!=null) AppTextButton({ draft=draft.copy(repeat=draft.repeat.copy(until=null)) }) { Text(tr("清除")) }
                         }
                         Text(tr("最近发生：{0}" ,preview.dates.joinToString("、") { it.date.toString() }),style=AppType.caption,color=LocalExtra.current.secondary)
@@ -223,25 +225,23 @@ import java.time.*
     MiuixField(text,{ text=it.filter(Char::isDigit).take(6);text.toIntOrNull()?.let(onChange) },label=tr(label),singleLine=true,modifier=Modifier.fillMaxWidth(),keyboardOptions=androidx.compose.foundation.text.KeyboardOptions(keyboardType=androidx.compose.ui.text.input.KeyboardType.Number))
 }
 @Composable fun DateTimeField(label: String,date: String,time: String?,onChange: (String,String?)->Unit) {
-    val c=pickerContext()
+    var pickingDate by rememberSaveable { mutableStateOf(false) }
+    var pickingTime by rememberSaveable { mutableStateOf(false) }
+    if(pickingDate) TaskDatePicker(date,{ pickingDate=false }) { onChange(it,time) }
+    if(pickingTime && time!=null) TaskClockPicker(time,{ pickingTime=false }) { onChange(date,it) }
     FlowRow(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=12.dp),
         horizontalArrangement=Arrangement.SpaceBetween,verticalArrangement=Arrangement.spacedBy(6.dp)) {
         Text(tr(label),Modifier.align(Alignment.CenterVertically).padding(end=8.dp),
-            style=top.yukonga.miuix.kmp.theme.MiuixTheme.textStyles.main)
+            style=taskFieldLabel())
         FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
-            TaskTimeChip(date.replace('-', '/')) { pickDate(c,date) { onChange(it,time) } }
-            if(time!=null) TaskTimeChip(time) { pickTime(c,time) { onChange(date,it) } }
+            TaskTimeChip(date.replace('-', '/')) { pickingDate=true }
+            if(time!=null) TaskTimeChip(time) { pickingTime=true }
         }
     }
 }
 @Composable fun TimeField(label: String,time: String,onChange: (String)->Unit) {
-    val c=pickerContext()
-    TaskDisclosure(label,time) { pickTime(c,time,onChange) }
+    var picking by rememberSaveable { mutableStateOf(false) }
+    TaskDisclosure(label,time) { picking=true }
+    if(picking) TaskClockPicker(time,{ picking=false },onChange)
 }
-@Composable private fun pickerContext(): android.content.Context {
-    val context=LocalContext.current;val dark=LocalExtra.current.dark
-    return remember(context,dark) { android.view.ContextThemeWrapper(context,if(dark) cn.local.todo.R.style.TodoPickerDark else cn.local.todo.R.style.TodoPickerLight) }
-}
-fun pickDate(c: android.content.Context,date: String,onChange: (String)->Unit) { val d=LocalDate.parse(date);DatePickerDialog(c,{ _,y,m,day -> onChange(LocalDate.of(y,m+1,day).toString()) },d.year,d.monthValue-1,d.dayOfMonth).show() }
-fun pickTime(c: android.content.Context,time: String,onChange: (String)->Unit) { val t=LocalTime.parse(time);TimePickerDialog(c,{ _,h,m -> onChange("%02d:%02d".format(h,m)) },t.hour,t.minute,true).show() }
 fun repeatLabel(kind: RepeatKind)=when(kind) { RepeatKind.NONE->tr("不重复");RepeatKind.DAILY->"每天";RepeatKind.WEEKLY->"每周";RepeatKind.MONTHLY->"每月";RepeatKind.YEARLY->"每年";RepeatKind.WORKDAY->"法定工作日" }

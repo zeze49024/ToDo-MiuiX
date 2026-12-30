@@ -19,4 +19,12 @@
     <string name="m3_beta5_2">顶栏标题过早收起的问题</string>
     <string name="m3_beta5_3">更多菜单收起时图标瞬移的问题</string>
     <string name="m3_beta6_menu">恢复更多菜单的 MiuiX 原生形变动画</string>
+    <string name="m3_beta7_0">统一待办详情与新建待办的文字层级</string>
+    <string name="m3_beta7_1">调整完成和删除待办按钮的样式与位置</string>
+    <string name="m3_beta7_2">新建及编辑待办时使用 MiuiX NumberPicker 选择时间</string>
+    <string name="m3_beta7_3">选择日期</string>
+    <string name="m3_beta7_4">选择时间</string>
+    <string name="m3_beta7_5">小时</string>
+    <string name="m3_beta7_6">分钟</string>
+    <string name="m3_beta7_7">确认</string>
 </resources>

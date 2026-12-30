@@ -101,8 +101,11 @@ import kotlinx.coroutines.*
                     ContentSection(tr("时间与延后"),AppIcons.Schedule) {
                         NumberField(tr("上次延后间隔（分钟）"),settings.snooze) { n -> if(n in 1..10080) vm.setting { it.copy(snooze=n) } }
                         FormDivider()
-                        val picker=android.view.ContextThemeWrapper(c,if(LocalExtra.current.dark) cn.local.todo.R.style.TodoPickerDark else cn.local.todo.R.style.TodoPickerLight)
-                        ActionRow(tr("全天提醒时间"),icon=AppIcons.Schedule,value=settings.allDayTime,onClick={ pickTime(picker,settings.allDayTime) { value -> vm.setting { it.copy(allDayTime=value) } } })
+                        var selectingClock by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+                        ActionRow(tr("全天提醒时间"),icon=AppIcons.Schedule,value=settings.allDayTime,onClick={selectingClock=true})
+                        if(selectingClock) TaskClockPicker(settings.allDayTime,{selectingClock=false}) { value ->
+                            vm.setting { it.copy(allDayTime=value) }
+                        }
                     }
                     ContentSection(tr("声音"),AppIcons.VolumeUp) {
                         ActionRow(tr("选择闹钟铃声"),icon=AppIcons.Music1,onClick={ ringtone.launch(Intent(RingtoneManager.ACTION_RINGTONE_PICKER).putExtra(RingtoneManager.EXTRA_RINGTONE_TYPE,RingtoneManager.TYPE_ALARM).putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_SILENT,false).putExtra(RingtoneManager.EXTRA_RINGTONE_EXISTING_URI,settings.ringtone.takeIf { it.isNotBlank() }?.let(android.net.Uri::parse))) })

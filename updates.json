@@ -2,16 +2,18 @@
   "schemaVersion": 1,
   "stable": null,
   "beta": {
-    "versionCode": 63,
-    "versionName": "3.0.0-beta6",
+    "versionCode": 64,
+    "versionName": "3.0.0-beta7",
     "channel": "beta",
-    "publishedAt": "2026-12-30T07:29:30Z",
+    "publishedAt": "2026-12-30T08:15:21Z",
     "notes": [
-      "修复 恢复更多菜单的 MiuiX 原生形变动画"
+      "1、优化 统一待办详情与新建待办的文字层级；",
+      "2、优化 调整完成和删除待办按钮的样式与位置；",
+      "3、优化 新建及编辑待办时使用 MiuiX NumberPicker 选择时间。"
     ],
-    "apkUrl": "https://github.com/zeze49024/ToDo-MiuiX/releases/download/v3.0.0-beta6/todo-3.0.0-beta6.apk",
-    "sizeBytes": 65506665,
-    "sha256": "d704818ba6145cb6155669c078f4e91cecd0f0ae1bf34ca27c2f296951f057f6",
+    "apkUrl": "https://github.com/zeze49024/ToDo-MiuiX/releases/download/v3.0.0-beta7/todo-3.0.0-beta7.apk",
+    "sizeBytes": 65543905,
+    "sha256": "0d644982edcf42cd2645e01f40ca973962da5e0136331981e636224b12db0072",
     "minSdk": 29,
     "packageName": "cn.local.todo"
   }

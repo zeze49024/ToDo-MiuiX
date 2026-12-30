@@ -2,6 +2,11 @@
 package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import top.yukonga.miuix.kmp.basic.Button as MiuixButton
+import top.yukonga.miuix.kmp.basic.ButtonDefaults as MiuixButtonDefaults
+import top.yukonga.miuix.kmp.theme.MiuixTheme
 
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
@@ -24,13 +29,24 @@ import kotlinx.coroutines.*
     val motion=LocalAppMotion.current
     val pending=motion?.completing?.containsKey(item.id)==true
     var snooze by remember { mutableStateOf(false) }
-    FullPage("待办详情",onClose,compactHeader=true,action={ GlassButton(AppIcons.Edit,tr("编辑"),onEdit,enabled=!pending) }) {
-        Column(Modifier.fillMaxSize().padding(horizontal=12.dp)) {
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(12.dp)) {
+    val open=item.state=="OPEN"
+    FullPage("待办详情",onClose,compactHeader=true,action={
+        Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+            GlassButton(AppIcons.Edit,tr("编辑"),onEdit,enabled=!pending)
+            GlassButton(
+                icon=if(open) AppIcons.Ok else AppIcons.Undo,
+                label=if(open) tr("完成") else tr("重新打开"),
+                onClick=if(open) onComplete else ({ vm.change(item.id,TaskState.OPEN);onClose() }),
+                enabled=!pending,accentIcon=true
+            )
+        }
+    }) {
+            Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal=12.dp)
+                .navigationBarsPadding(),verticalArrangement=Arrangement.spacedBy(12.dp)) {
                 Spacer(Modifier.height((pageTopSpace()-8.dp).coerceAtLeast(0.dp)))
                 TaskCardGroup(Modifier.featureGuideAnchor("detail-title")) {
                     Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement=Arrangement.spacedBy(8.dp)) {
-                        Text(task.title,style=AppType.sheetTitle)
+                        Text(task.title,style=AppType.sheetTitle.copy(fontWeight=FontWeight.Bold))
                         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween) {
                             Text(when(item.state) {
                                 "COMPLETED" -> tr("已完成")
@@ -44,7 +60,7 @@ import kotlinx.coroutines.*
                                 TimeKind.NONE -> "无截止时间"
                             }),style=AppType.taskMeta,color=LocalExtra.current.secondary)
                         }
-                    if(item.ended!=null) ContentHint(tr("{0}于 {1}" ,if(item.state=="SKIPPED") tr("跳过") else tr("完成"),java.time.Instant.ofEpochMilli(item.ended).atZone(java.time.ZoneId.systemDefault()).format(cn.local.todo.i18n.appDateFormatter("yyyy年M月d日 HH:mm"))))
+                        if(item.ended!=null) ContentHint(tr("{0}于 {1}" ,if(item.state=="SKIPPED") tr("跳过") else tr("完成"),java.time.Instant.ofEpochMilli(item.ended).atZone(java.time.ZoneId.systemDefault()).format(cn.local.todo.i18n.appDateFormatter("yyyy年M月d日 HH:mm"))))
                 }
                 }
                 if(task.kind!=TimeKind.NONE) {
@@ -104,23 +120,14 @@ import kotlinx.coroutines.*
                         }
                     }
                 }
-                TaskCardGroup {
-                    AppTextButton(onDelete,Modifier.fillMaxWidth()) {
-                        Icon(AppIcons.Delete,null,Modifier.size(19.dp),tint=MaterialTheme.colorScheme.error)
-                        Spacer(Modifier.width(8.dp))
-                        Text(tr("删除待办"),color=MaterialTheme.colorScheme.error)
-                    }
+                MiuixButton(
+                    onClick=onDelete,modifier=Modifier.fillMaxWidth(),enabled=!pending,
+                    colors=MiuixButtonDefaults.buttonColors(color=MiuixTheme.colorScheme.error,contentColor=Color.White)
+                ) {
+                    Text(tr("删除待办"),color=Color.White,style=AppType.buttonLabel.copy(fontWeight=FontWeight.Bold))
                 }
                 Spacer(Modifier.height(8.dp))
             }
-            AppButton(if(item.state=="OPEN") onComplete else ({ vm.change(item.id,TaskState.OPEN);onClose() }),Modifier.fillMaxWidth().navigationBarsPadding().padding(vertical=12.dp).heightIn(min=52.dp),enabled=!pending) {
-                if(motion?.cardResult!=null) {
-                    Icon(if(motion.cardResult=="已完成") AppIcons.MarkAsRead else AppIcons.Delete,null,Modifier.size(20.dp))
-                    Spacer(Modifier.width(8.dp))
-                }
-                Text(motion?.cardResult?:if(pending) tr("正在处理…") else if(item.state=="OPEN") tr("完成") else tr("重新打开"))
-            }
-        }
     }
     if(snooze) SnoozeDialog({ snooze=false }) { minutes,at -> vm.run { vm.repo.snooze(item.id,minutes,at) };snooze=false;onClose() }
 }
@@ -128,7 +135,7 @@ import kotlinx.coroutines.*
     FlowRow(Modifier.fillMaxWidth().padding(horizontal=16.dp,vertical=12.dp),
         horizontalArrangement=Arrangement.SpaceBetween,verticalArrangement=Arrangement.spacedBy(6.dp)) {
         Text(label,Modifier.align(Alignment.CenterVertically).padding(end=8.dp),
-            style=top.yukonga.miuix.kmp.theme.MiuixTheme.textStyles.main)
+            style=taskFieldLabel())
         FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
             date?.let { TaskTimeChip(it.replace('-', '/')) }
             time?.let { TaskTimeChip(it) }

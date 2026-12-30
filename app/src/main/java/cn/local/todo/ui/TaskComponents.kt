@@ -40,7 +40,7 @@ internal fun TaskInput(value: String, onChange: (String) -> Unit, hint: String, 
         insideMargin = DpSize(16.dp, 16.dp),
         colors = TextFieldDefaults.textFieldColors(backgroundColor = Color.Transparent, borderColor = Color.Transparent),
         label = hint, useLabelAsPlaceholder = true,
-        textStyle = (if (heading) AppType.sheetTitle else AppType.inputText).copy(color = MiuixTheme.colorScheme.onSurface))
+        textStyle = (if (heading) AppType.sheetTitle.copy(fontWeight=androidx.compose.ui.text.font.FontWeight.Bold) else AppType.inputText).copy(color = MiuixTheme.colorScheme.onSurface))
 }
 
 @Composable
@@ -135,7 +135,10 @@ internal fun TaskTimeChip(value: String, onClick: (() -> Unit)? = null) {
 internal fun TaskValueRow(label: String, value: String) {
     FlowRow(Modifier.fillMaxWidth().padding(vertical = 14.dp),
         horizontalArrangement = Arrangement.SpaceBetween, verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Text(label, Modifier.padding(end = 12.dp), style = MiuixTheme.textStyles.main)
+        Text(label, Modifier.padding(end = 12.dp), style = taskFieldLabel())
         Text(value, style = MiuixTheme.textStyles.body2, color = MiuixTheme.colorScheme.onSurface.copy(alpha = 0.60f))
     }
 }
+
+@Composable
+internal fun taskFieldLabel() = MiuixTheme.textStyles.main.copy(fontWeight=androidx.compose.ui.text.font.FontWeight.SemiBold)
