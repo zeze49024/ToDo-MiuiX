@@ -27,4 +27,7 @@
     <string name="m3_beta7_5">Hour</string>
     <string name="m3_beta7_6">Minute</string>
     <string name="m3_beta7_7">Confirm</string>
+    <string name="m3_beta8_0">Entry transitions for Profile, Settings, and Categories and Tags</string>
+    <string name="m3_beta8_1">Redesigned the Focus page with MiuiX</string>
+    <string name="m3_beta8_2">The bottom navigation bar now shows a live focus countdown</string>
 </resources>

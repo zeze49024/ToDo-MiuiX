@@ -23,6 +23,10 @@ import cn.local.todo.app
 
 internal data class AboutChange(val kind: String,val text: String,val issue: String="")
 internal val currentAboutChanges get()=listOf(
+    AboutChange("优化",tr("“我的”“设置”“分类与标签”页面的进入动画")),
+    AboutChange("重制",tr("使用 MiuiX 重新设计“专注”页面内容区")),
+    AboutChange("优化",tr("专注倒计时改为在底部导航栏动态显示")))
+private val miuixBeta7Changes get()=listOf(
     AboutChange("优化",tr("统一待办详情与新建待办的文字层级")),
     AboutChange("优化",tr("调整完成和删除待办按钮的样式与位置")),
     AboutChange("优化",tr("新建及编辑待办时使用 MiuiX NumberPicker 选择时间")))
@@ -55,6 +59,7 @@ private val stable202Changes get()=listOf(
 internal data class AboutRelease(val version: String,val tag: String,val changes: List<AboutChange>)
 /** The current version is separate; keep only the five most recent historical versions. */
 internal val historicalAboutReleases get()=listOf(
+    AboutRelease("3.0.0-beta7","about-300-beta7",miuixBeta7Changes),
     AboutRelease("3.0.0-beta6","about-300-beta6",miuixBeta6Changes),
     AboutRelease("3.0.0-beta5","about-300-beta5",miuixBeta5Changes),
     AboutRelease("3.0.0-beta4","about-300-beta4",miuixBeta4Changes),

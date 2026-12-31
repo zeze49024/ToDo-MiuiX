@@ -83,3 +83,16 @@ internal object AppIcons {
     val VolumeOff by lazy { MiuixIcons.Symbol.VolumeOff.toImageVector() }
     val VolumeUp by lazy { MiuixIcons.Symbol.VolumeUp.toImageVector() }
 }
+
+internal object HeaderIcons {
+    private const val Weight = 350f
+    val ChevronBackward by lazy { MiuixIcons.Symbol.ChevronBackward.toImageVector(weight = Weight) }
+    val Close1 by lazy { MiuixIcons.Symbol.Close1.toImageVector(weight = Weight) }
+    val Add by lazy { MiuixIcons.Symbol.Add.toImageVector(weight = Weight) }
+    val Recent by lazy { MiuixIcons.Symbol.Recent.toImageVector(weight = Weight) }
+    val More by lazy { MiuixIcons.Symbol.More.toImageVector(weight = Weight) }
+    val Tune by lazy { MiuixIcons.Symbol.Tune.toImageVector(weight = Weight) }
+    val Edit by lazy { MiuixIcons.Symbol.Edit.toImageVector(weight = Weight) }
+    val Ok by lazy { MiuixIcons.Symbol.Ok.toImageVector(weight = Weight) }
+    val Undo by lazy { MiuixIcons.Symbol.Undo.toImageVector(weight = Weight) }
+}

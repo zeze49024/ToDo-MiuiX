@@ -27,7 +27,7 @@ import androidx.compose.ui.platform.LocalFocusManager
 @Composable
 internal fun MoreMenuGlyph(modifier: Modifier = Modifier) {
     Box(modifier, contentAlignment = Alignment.Center) {
-        GlassGlyph(AppIcons.More, null, top.yukonga.miuix.kmp.theme.MiuixTheme.colorScheme.onSurface)
+        GlassGlyph(HeaderIcons.More, null, top.yukonga.miuix.kmp.theme.MiuixTheme.colorScheme.onSurface)
     }
 }
 

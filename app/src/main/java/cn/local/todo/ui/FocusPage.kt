@@ -1,6 +1,8 @@
 package cn.local.todo.ui
 
 import cn.local.todo.i18n.tr
+import top.yukonga.miuix.kmp.basic.Card as MiuixCard
+import top.yukonga.miuix.kmp.theme.MiuixTheme
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -108,29 +110,32 @@ import kotlinx.coroutines.*
     val day=focusDayNumbers(vm,state,now)
     BoxWithConstraints(Modifier.fillMaxSize().semantics {testTagsAsResourceId=true}.testTag("focus-page")) {
         val wide=maxWidth>=840.dp && !largeText()
-        val diameter=if(wide) 290.dp else (maxHeight-top-bottom-340.dp).coerceIn(174.dp,218.dp)
         @Composable fun dial() {
             val active=state?.active()==true
             val remaining=if(pending) state!!.remaining(now) else work*60000L
             val label=if(!pending) tr("专注设置") else if(!active) tr("本组已结束") else if(state!!.status==FocusStatus.PAUSED) tr("已暂停") else state.phase.title()
-            FocusCircle(FocusNotifications.format(remaining),label,if(!pending) 1f else if(active && state!!.goal>0) remaining.toFloat()/state.goal else 0f,
-                if(pending) focusAccent(state!!) else MaterialTheme.colorScheme.primary,diameter,timeTag="focus-preview-time",onEdit=if(!pending && !busy && state!=null) ({tab=0}) else null)
-            if(!pending) Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(8.dp,Alignment.CenterHorizontally)) {
+            FocusDigits(FocusNotifications.format(remaining),label,
+                if(pending) focusAccent(state!!) else MaterialTheme.colorScheme.onSurface,
+                timeTag="focus-preview-time",onEdit=if(!pending && !busy && state!=null) ({tab=0}) else null)
+            if(!pending) Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(10.dp)) {
                 listOf(25,45,60).forEach {value->
-                    Surface(shape=RoundedCornerShape(13.dp),color=if(work==value) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerHigh,
-                        modifier=Modifier.weight(1f,fill=false).heightIn(min=40.dp).clip(RoundedCornerShape(13.dp)).clickable(enabled=!busy && state!=null,role=Role.Button) {savePlan(plan.copy(work=value))}.testTag("focus-preset-$value")) {
-                        Box(Modifier.padding(horizontal=13.dp,vertical=9.dp),contentAlignment=Alignment.Center) {Text(tr("{0} 分钟",value),style=AppType.chipLabel,color=if(work==value) MaterialTheme.colorScheme.primary else LocalExtra.current.secondary,textAlign=TextAlign.Center)}
+                    val palette=MiuixTheme.colorScheme
+                    AppButton({savePlan(plan.copy(work=value))},Modifier.weight(1f).testTag("focus-preset-$value"),
+                        enabled=!busy && state!=null,contentPadding=PaddingValues(6.dp,10.dp),
+                        colors=ButtonDefaults.buttonColors(containerColor=if(work==value) palette.primary else palette.surfaceContainer,
+                            contentColor=if(work==value) palette.onPrimary else palette.onSurface)) {
+                        Text(tr("{0} 分钟",value),style=AppType.chipLabel,textAlign=TextAlign.Center)
                     }
                 }
             }
         }
         @Composable fun configuration() {
             val shown=if(pending) state!!.plan?:defaults else plan
+            FocusGoalCard(if(pending) state!!.focusTitle else title,if(pending) state!!.taskTitle else taskTitle,
+                if(pending) state!!.taskId!=null else taskId!=null,{if(pending) inspect=true else arrangement=true},editable=!pending)
             FocusRhythmSummary(shown,if(pending) state!!.total else rounds,
                 onShort={if(pending) inspect=true else tab=1},onLong={if(pending) inspect=true else tab=1},
                 onRounds={if(state?.active()==true && state.plan!=null) editRounds=true else if(pending) inspect=true else tab=2})
-            FocusGoalCard(if(pending) state!!.focusTitle else title,if(pending) state!!.taskTitle else taskTitle,
-                if(pending) state!!.taskId!=null else taskId!=null,{if(pending) inspect=true else arrangement=true},editable=!pending)
             FlowRow(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalArrangement=Arrangement.spacedBy(4.dp)) {
                 Text(tr("每 {0} 轮长休息",shown.every),style=AppType.caption,color=LocalExtra.current.secondary)
                 Text(tr("最后一轮后结束"),style=AppType.caption,color=LocalExtra.current.secondary)
@@ -196,14 +201,13 @@ import kotlinx.coroutines.*
     Box(Modifier.fillMaxSize().semantics {testTagsAsResourceId=true}.testTag("focus-fullscreen")) {
         FullPage(if(state?.status==FocusStatus.FINISHED) tr("本组结果") else if(state?.phase==FocusPhase.SHORT || state?.phase==FocusPhase.LONG) tr("休息片刻") else tr("专注空间"),
             onExit,closeLabel=tr("返回专注页"),chromeModifier=Modifier.testTag("focus-header"),action={
-                if(state?.active()==true && state.plan!=null) GlassButton(AppIcons.Tune,tr("调整重复轮数"),{showRounds=true},Modifier.testTag("focus-edit-rounds"))
-                else if(state?.status==FocusStatus.FINISHED) GlassButton(AppIcons.Recent,tr("专注记录"),{context.startActivity(Intent(context,FocusHistoryActivity::class.java))})
+                if(state?.active()==true && state.plan!=null) GlassButton(HeaderIcons.Tune,tr("调整重复轮数"),{showRounds=true},Modifier.testTag("focus-edit-rounds"))
+                else if(state?.status==FocusStatus.FINISHED) GlassButton(HeaderIcons.Recent,tr("专注记录"),{context.startActivity(Intent(context,FocusHistoryActivity::class.java))})
                 else Spacer(Modifier.size(48.dp))
             }) {
             if(state==null) Box(Modifier.fillMaxSize(),contentAlignment=Alignment.Center) {CircularProgressIndicator()}
             else if(state.status!=FocusStatus.IDLE) BoxWithConstraints(Modifier.fillMaxSize().navigationBarsPadding().padding(horizontal=20.dp)) {
                 val top=pageTopSpace();val wide=maxWidth>=840.dp && !largeText()
-                val diameter=if(wide) 350.dp else (maxHeight-top-340.dp).coerceIn(176.dp,240.dp)
                 val accent=focusAccent(state)
                 @Composable fun heading() {
                     FocusPhaseBadge(state)
@@ -213,18 +217,23 @@ import kotlinx.coroutines.*
                     else if(state.focusTitle.isNotBlank() && state.taskId!=null) Text(tr("关联待办 · {0}",state.taskTitle),style=AppType.caption,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
                 }
                 @Composable fun controls() {
-                    FocusRoundIndicator(state);FocusNextStage(state)
+                    MiuixCard(Modifier.fillMaxWidth()) {
+                        Column(Modifier.fillMaxWidth().padding(18.dp),horizontalAlignment=Alignment.CenterHorizontally,
+                            verticalArrangement=Arrangement.spacedBy(12.dp)) {
+                            FocusRoundIndicator(state);FocusNextStage(state)
+                        }
+                    }
                     AppButton({action {if(state.status==FocusStatus.RUNNING)manager.pause() else manager.resume()}},Modifier.fillMaxWidth().heightIn(min=54.dp).testTag("focus-pause-resume"),enabled=!busy,
                         colors=ButtonDefaults.buttonColors(containerColor=accent,contentColor=focusOnAccent(state))) {
                         Icon(if(state.status==FocusStatus.RUNNING) AppIcons.Pause else AppIcons.Play,null);Spacer(Modifier.width(7.dp));Text(if(state.status==FocusStatus.RUNNING) tr("暂停") else tr("继续"))
                     }
-                    TextButton({showStop=true},Modifier.testTag("focus-stop"),enabled=!busy) {Text(tr("结束本组"),color=LocalExtra.current.secondary,style=AppType.taskMeta)}
+                    AppTextButton({showStop=true},Modifier.testTag("focus-stop"),enabled=!busy) {Text(tr("结束本组"),color=LocalExtra.current.secondary,style=AppType.taskMeta)}
                     Text(tr("返回后仍继续计时"),style=AppType.caption,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
                     if(error.isNotBlank()) Text(error,color=MaterialTheme.colorScheme.error,style=AppType.caption)
                 }
                 @Composable fun timer() {
                     val left=state.remaining(now);val seconds=(left+999)/1000
-                    FocusCircle(FocusNotifications.format(left),if(state.status==FocusStatus.PAUSED) tr("已暂停") else tr("剩余时间"),if(state.goal>0)left.toFloat()/state.goal else 0f,accent,diameter,
+                    FocusDigits(FocusNotifications.format(left),if(state.status==FocusStatus.PAUSED) tr("已暂停") else tr("剩余时间"),accent,
                         description=tr("剩余 {0} 分 {1} 秒",seconds/60,seconds%60))
                 }
                 when {
@@ -261,13 +270,14 @@ import kotlinx.coroutines.*
             Box(Modifier.size(60.dp).background(MaterialTheme.colorScheme.surface,RoundedCornerShape(21.dp)),contentAlignment=Alignment.Center) {Icon(AppIcons.Ok, null,Modifier.size(28.dp),tint=focusGreen())}
             Text(if(state.earlyEnd) tr("本组已提前结束") else tr("这一段专注，完成了。"),Modifier.testTag("focus-result-heading"),style=AppType.detailTitle.copy(fontSize=24.sp,lineHeight=34.sp),textAlign=TextAlign.Center)
             Text(state.title(),style=AppType.taskMeta,color=LocalExtra.current.secondary,textAlign=TextAlign.Center)
-            Column(horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(4.dp)) {
-                Text(durationLabel(state.focused),Modifier.testTag("focus-result-duration"),style=AppType.dashboardCount.copy(fontSize=40.sp,lineHeight=50.sp,fontFeatureSettings="tnum"),textAlign=TextAlign.Center)
-                Text(tr("实际专注时长"),style=AppType.caption,color=LocalExtra.current.secondary)
-            }
-            Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(7.dp)) {
-                Text("${state.done}",Modifier.testTag("focus-result-rounds"),style=AppType.sectionTitle)
-                Text(tr("个完整番茄"),style=AppType.caption,color=LocalExtra.current.secondary)
+            FocusDigits(FocusNotifications.format(state.focused),tr("实际专注时长"),
+                MaterialTheme.colorScheme.onSurface,"focus-result-duration",durationLabel(state.focused))
+            MiuixCard(Modifier.fillMaxWidth()) {
+                Row(Modifier.fillMaxWidth().padding(20.dp),verticalAlignment=Alignment.CenterVertically,
+                    horizontalArrangement=Arrangement.SpaceBetween) {
+                    Text(tr("完整番茄数"),Modifier.weight(1f),style=AppType.taskMeta)
+                    Text(state.done.toString(),Modifier.testTag("focus-result-rounds"),style=AppType.sectionTitle)
+                }
             }
             if(state.taskId!=null) FormCard {
                 Text(tr("关联待办"),style=AppType.caption,color=LocalExtra.current.secondary)

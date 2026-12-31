@@ -69,8 +69,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
 }
 
 /** Retain the origin and outgoing page until reverse motion ends. New-task
- * entry uses a physically resizing button surface. Settings use a container
- * reveal; group pages and task details use their shared depth/fade portal. */
+ * entry uses a physically resizing button surface. Settings and profile slide within their pane; group pages and task details use their shared depth/fade portal. */
 @Composable fun MotionPortal(
     target: MotionPage?,coordinator: MotionCoordinator,modifier: Modifier=Modifier,slot: String="primary",
     content: @Composable (MotionPage)->Unit,
@@ -145,8 +144,14 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
             if(page.kind=="add" && effectiveOriginKey=="add" && source!=null) {
                 ButtonPageMorph(source,targetRect,progress,closing=target==null) { content(page) }
             } else {
+            val slide=page.kind=="settings" || page.kind=="my"
             Box(Modifier.fillMaxSize().graphicsLayer {
                 val p=progress.value.coerceIn(0f,1f)
+                if(slide) {
+                    translationX=size.width*(1f-p)
+                    clip=true
+                    return@graphicsLayer
+                }
                 alpha=if(source==null) p else 1f
                 shape=PortalShape(source?.let { lerp(it,targetRect,p) }?:targetRect,startRadius*(1f-p))
                 clip=true
@@ -154,7 +159,7 @@ fun Modifier.motionAnchor(key: String,coordinator: MotionCoordinator?): Modifier
                 // Consume empty-area taps as well as control taps; no click can
                 // leak to the retained list while this page is closing.
                 Box(Modifier.matchParentSize().pointerInput(Unit) { awaitPointerEventScope { while(true) { val event=awaitPointerEvent();event.changes.forEach { it.consume() } } } })
-                Box(Modifier.fillMaxSize().graphicsLayer { alpha=progress.value;translationY=with(density) { 8.dp.toPx() }*(1f-progress.value) }
+                Box(Modifier.fillMaxSize().graphicsLayer { if(!slide) { alpha=progress.value;translationY=with(density) { 8.dp.toPx() }*(1f-progress.value) } }
                     .then(if(target==null) Modifier.clearAndSetSemantics { }.pointerInput(Unit) {
                         awaitPointerEventScope { while(true) { awaitPointerEvent(PointerEventPass.Initial).changes.forEach { it.consume() } } }
                     } else Modifier)) {

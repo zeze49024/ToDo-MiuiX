@@ -32,9 +32,9 @@ import kotlinx.coroutines.*
     val open=item.state=="OPEN"
     FullPage("待办详情",onClose,compactHeader=true,action={
         Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
-            GlassButton(AppIcons.Edit,tr("编辑"),onEdit,enabled=!pending)
+            GlassButton(HeaderIcons.Edit,tr("编辑"),onEdit,enabled=!pending)
             GlassButton(
-                icon=if(open) AppIcons.Ok else AppIcons.Undo,
+                icon=if(open) HeaderIcons.Ok else HeaderIcons.Undo,
                 label=if(open) tr("完成") else tr("重新打开"),
                 onClick=if(open) onComplete else ({ vm.change(item.id,TaskState.OPEN);onClose() }),
                 enabled=!pending,accentIcon=true

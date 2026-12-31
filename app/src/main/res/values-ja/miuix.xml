@@ -27,4 +27,7 @@
     <string name="m3_beta7_5">時</string>
     <string name="m3_beta7_6">分</string>
     <string name="m3_beta7_7">決定</string>
+    <string name="m3_beta8_0">「マイページ」「設定」「カテゴリとタグ」の画面遷移</string>
+    <string name="m3_beta8_1">MiuiX で「集中」画面を再設計</string>
+    <string name="m3_beta8_2">下部ナビゲーションに集中の残り時間を表示</string>
 </resources>

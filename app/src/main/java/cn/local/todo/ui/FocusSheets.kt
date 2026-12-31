@@ -46,9 +46,9 @@ import kotlinx.coroutines.launch
                 val dismiss by rememberUpdatedState(onClose)
                 if(dismissGestures) Box(Modifier.fillMaxSize().semantics {testTagsAsResourceId=true;contentDescription=tr("关闭专注设置");onClick {dismiss();true}}.testTag("focus-settings-scrim")
                     .pointerInput(Unit) {detectTapGestures {point->if(!panelBounds.contains(point))dismiss()}})
-                Glass(null,AppShape.sheet,Modifier.align(Alignment.BottomCenter).graphicsLayer {translationY=offset+drag.value}.widthIn(max=580.dp).fillMaxWidth().heightIn(max=height)
+                top.yukonga.miuix.kmp.basic.Card(modifier=Modifier.align(Alignment.BottomCenter).graphicsLayer {translationY=offset+drag.value}.widthIn(max=580.dp).fillMaxWidth().heightIn(max=height)
                     .onGloballyPositioned {panelBounds=it.boundsInParent()}
-                    .semantics {testTagsAsResourceId=true;dialog()}.testTag("focus-sheet")) {
+                    .semantics {testTagsAsResourceId=true;dialog()}.testTag("focus-sheet"),cornerRadius=28.dp) {
                     GlassSource(backdrop) {
                         Column(Modifier.fillMaxWidth().padding(horizontal=20.dp)) {
                             Box(Modifier.fillMaxWidth().height(28.dp).onGloballyPositioned {handleCoordinates=it}.testTag("focus-sheet-handle")
@@ -64,8 +64,8 @@ import kotlinx.coroutines.launch
                             }
                             Row(Modifier.fillMaxWidth().padding(bottom=14.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                                 Text(title,Modifier.weight(1f).semantics {heading()},style=AppType.sheetTitle)
-                                if(onSave!=null) GlassButton(AppIcons.Ok,tr("保存设置"),onSave,Modifier.testTag("focus-settings-save"),tone=GlassTone.Blue)
-                                else AppIconButton(onClose,Modifier.testTag("focus-sheet-close")) {GlassGlyph(AppIcons.Close1,tr("关闭"))}
+                                if(onSave!=null) GlassButton(HeaderIcons.Ok,tr("保存设置"),onSave,Modifier.testTag("focus-settings-save"),tone=GlassTone.Blue)
+                                else AppIconButton(onClose,Modifier.testTag("focus-sheet-close")) {GlassGlyph(HeaderIcons.Close1,tr("关闭"))}
                             }
                             Column(Modifier.fillMaxWidth().weight(1f,fill=false).verticalScroll(rememberScrollState()).padding(bottom=24.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
                                 content()

@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "stable": null,
   "beta": {
-    "versionCode": 64,
-    "versionName": "3.0.0-beta7",
+    "versionCode": 65,
+    "versionName": "3.0.0-beta8",
     "channel": "beta",
-    "publishedAt": "2026-12-30T08:15:21Z",
+    "publishedAt": "2026-12-31T06:24:55Z",
     "notes": [
-      "1、优化 统一待办详情与新建待办的文字层级；",
-      "2、优化 调整完成和删除待办按钮的样式与位置；",
-      "3、优化 新建及编辑待办时使用 MiuiX NumberPicker 选择时间。"
+      "1、优化 “我的”“设置”“分类与标签”页面的进入动画；",
+      "2、重制 使用 MiuiX 重新设计“专注”页面内容区；",
+      "3、优化 专注倒计时改为在底部导航栏动态显示。"
     ],
-    "apkUrl": "https://github.com/zeze49024/ToDo-MiuiX/releases/download/v3.0.0-beta7/todo-3.0.0-beta7.apk",
-    "sizeBytes": 65543905,
-    "sha256": "0d644982edcf42cd2645e01f40ca973962da5e0136331981e636224b12db0072",
+    "apkUrl": "https://github.com/zeze49024/ToDo-MiuiX/releases/download/v3.0.0-beta8/todo-3.0.0-beta8.apk",
+    "sizeBytes": 65529617,
+    "sha256": "b67f9bbad18fa1da54b581f84c1323db4f60fe187c1a1a91ee0834cbc13cefba",
     "minSdk": 29,
     "packageName": "cn.local.todo"
   }

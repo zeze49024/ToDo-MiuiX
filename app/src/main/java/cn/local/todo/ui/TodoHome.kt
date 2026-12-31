@@ -226,8 +226,6 @@ import java.time.format.DateTimeFormatter
             motion.groupTargetKey=if(tab==3 && group!=null) "$grouping:$group" else null
         }
         val overlay=showSettings || showMy || trashDetail!=null || adding || editor!=null || detail!=null || (tab==3 && group!=null)
-        val showCompanion=activeFocus?.active()==true && guide==null && !selecting && !overlay && !motion.overlayVisible && !keyboard && !menu && !filters
-        val companionSpace=if(showCompanion) companionHeight+12.dp else 0.dp
         val haze=rememberGlassState()
         CompositionLocalProvider(LocalPaneLayout provides pane,LocalGlassState provides haze,LocalAppMotion provides motion) {
             val destination=when {
@@ -260,7 +258,7 @@ import java.time.format.DateTimeFormatter
                 if(tab==1) GlassSource(rememberGlassState(),Modifier.fillMaxSize().cardBackdrop("calendar-right")
                     .then(if(destination!=null || detail!=null || motion.activePortals["card"]==true) Modifier.clearAndSetSemantics { } else Modifier)) {
                     CompositionLocalProvider(LocalCardSource provides "calendar-right:$calendarDate") {
-                    CalendarAgenda(filtered,LocalDate.parse(calendarDate),{ openTask(it) },{ complete(it) },{ startAdd() },top=WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+124.dp,bottom=112.dp+companionSpace,margin=32.dp)
+                    CalendarAgenda(filtered,LocalDate.parse(calendarDate),{ openTask(it) },{ complete(it) },{ startAdd() },top=WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+124.dp,bottom=112.dp,margin=32.dp)
                     }
                 } else Box(Modifier.fillMaxSize().statusBarsPadding().padding(bottom=100.dp),contentAlignment=Alignment.Center) { EmptyState(tr("选择一个待办"),tr("在左侧查看安排，右侧处理详情"),AppIcons.Start) }
             }
@@ -276,9 +274,14 @@ import java.time.format.DateTimeFormatter
                     }
                 }
             }
-            val switchPage:(Int)->Unit={ index -> tab=index;recycleMode=false;showMy=false;trashDetail=null;history=false;group=null;vm.query.value=Query();date="全部日期";state="未完成";tag="";repeatOnly=false;detail=null;editor=null;adding=false;showSettings=false }
+            val switchPage:(Int)->Unit=switch@{ index ->
+                if(index==2 && activeFocus?.active()==true) {
+                    context.startActivity(android.content.Intent(context,cn.local.todo.focus.FocusActivity::class.java))
+                    return@switch
+                }
+                tab=index;recycleMode=false;showMy=false;trashDetail=null;history=false;group=null;vm.query.value=Query();date="全部日期";state="未完成";tag="";repeatOnly=false;detail=null;editor=null;adding=false;showSettings=false }
             Row(Modifier.fillMaxSize(),horizontalArrangement=Arrangement.spacedBy(if(wide) 24.dp else 0.dp)) {
-                if(rail) FloatingNavigation(haze,tab,switchPage,Modifier.width(if(expandedRail) 232.dp else 88.dp).fillMaxHeight().systemBarsPadding(),enabled=!selecting && !adding && editor==null && !motion.addButtonOwned,rail=true,expanded=expandedRail,
+                if(rail) FloatingNavigation(haze,tab,switchPage,focus=activeFocus,modifier=Modifier.width(if(expandedRail) 232.dp else 88.dp).fillMaxHeight().systemBarsPadding(),enabled=!selecting && !adding && editor==null && !motion.addButtonOwned,rail=true,expanded=expandedRail,
                     logo=settings.logo, onToggleRail=if(canExpandRail) ({railOpen=!railOpen}) else null)
                 Box(Modifier.weight(1f).fillMaxHeight().then(if(batchDeleteItems!=null || trashDeleteItems!=null || (!wide && (overlay || motion.overlayVisible))) Modifier.clearAndSetSemantics { } else Modifier)) {
                     val margin=if(wide) 32.dp else 20.dp
@@ -291,7 +294,7 @@ import java.time.format.DateTimeFormatter
                     var headerHeight by remember(tab,showSearch,selecting,wide,compact,density,this@BoxWithConstraints.maxWidth) { mutableStateOf(0) }
                     val top=if(headerHeight>0) with(density){headerHeight.toDp()}+8.dp
                         else WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+if(compact || wide) 72.dp else 116.dp
-                    val bottom=WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()+112.dp+headerExtra()+companionSpace+if(selecting && largeText()) 112.dp else 0.dp
+                    val bottom=WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()+112.dp+headerExtra()+if(selecting && largeText()) 112.dp else 0.dp
                     val searchRow: @Composable () -> Unit = {
                         if(showSearch) HomeSearch(query.text,enabled && !menu,{ text ->
                             vm.query.value=vm.query.value.copy(text=text,limit=if(tab==0) 100 else Int.MAX_VALUE)
@@ -348,7 +351,7 @@ import java.time.format.DateTimeFormatter
                         } else {
                             val actions:@Composable RowScope.()->Unit={
                                 if(tab==0 && !showSettings && !recycleMode && !history) {
-                                    GlassButton(AppIcons.Add,tr("新增待办"),{
+                                    GlassButton(HeaderIcons.Add,tr("新增待办"),{
                                         focusManager.clearFocus();startAdd()
                                     },modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("add-glass-button")
                                         .motionAnchor("add",motion).featureGuideAnchor("add")
@@ -357,7 +360,7 @@ import java.time.format.DateTimeFormatter
                                     Spacer(Modifier.width(8.dp))
                                 }
                                 if(tab==2 && !showSettings) {
-                                    GlassButton(AppIcons.Recent,tr("专注记录"),{
+                                    GlassButton(HeaderIcons.Recent,tr("专注记录"),{
                                         context.startActivity(android.content.Intent(context,cn.local.todo.focus.FocusHistoryActivity::class.java))
                                     },modifier=Modifier.semantics {testTagsAsResourceId=true}.testTag("focus-history-button"),enabled=enabled)
                                     Spacer(Modifier.width(8.dp))
@@ -381,11 +384,11 @@ import java.time.format.DateTimeFormatter
                         }
                     }
                     MoreActionsMenu(menu,{menu=false},haze,history,!recycleMode && tab!=2,anchor=anchor,
-                                onMy={menu=false;motion.from("menu");showMy=true},
+                                onMy={menu=false;showMy=true},
                                 onFilter={menu=false;filters=true},
                                 onHistory={menu=false;recycleMode=false;history=!history;tab=0;state="未完成";vm.query.value=Query();date="全部日期";tag="";repeatOnly=false},
-                                onGroups={menu=false;motion.from("menu");settingsInitial="分类与标签";settingSection="分类与标签";showSettings=true},
-                                onSettings={menu=false;motion.from("menu");settingsInitial=null;settingSection="外观";showSettings=true})
+                                onGroups={menu=false;settingsInitial="分类与标签";settingSection="分类与标签";showSettings=true},
+                                onSettings={menu=false;settingsInitial=null;settingSection="外观";showSettings=true})
                 }
                 if(wide) Box(Modifier.weight(1f).fillMaxHeight()) {
                     idlePane()
@@ -401,13 +404,8 @@ import java.time.format.DateTimeFormatter
             // Recreate footer semantics when the morph releases ownership.
             // Older accessibility caches can otherwise retain its hidden nodes.
             key(motion.addButtonOwned) {
-            AnimatedVisibility(showCompanion,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180)),exit=fadeOut(tween(120))) {
-                Box(Modifier.navigationBarsPadding().padding(start=20.dp,end=20.dp,bottom=74.dp).widthIn(max=560.dp).fillMaxWidth()) {
-                    activeFocus?.takeIf {it.active()}?.let {focus->FocusCompanion(context.app.focus,focus,Modifier.fillMaxWidth().onSizeChanged {companionHeight=with(density) {it.height.toDp()}}) {message->scope.launch {snack.showSnackbar(message)}}}
-                }
-            }
             AnimatedVisibility(!rail && !selecting && (!overlay || motion.addButtonOwned) && !keyboard,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180))+slideInVertically(tween(180)) { it/8 },exit=fadeOut(tween(120))) { Row(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(start=20.dp,end=20.dp,top=14.dp,bottom=6.dp).widthIn(max=560.dp).fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp,Alignment.End),verticalAlignment=Alignment.CenterVertically) {
-                FloatingNavigation(haze,tab,switchPage,Modifier.weight(1f).graphicsLayer { alpha=navigationAlpha }.then(if(!wide && motion.addButtonOwned) Modifier.clearAndSetSemantics { } else Modifier),enabled=!adding && editor==null && !motion.addButtonOwned)
+                FloatingNavigation(haze,tab,switchPage,focus=activeFocus,modifier=Modifier.weight(1f).graphicsLayer { alpha=navigationAlpha }.then(if(!wide && motion.addButtonOwned) Modifier.clearAndSetSemantics { } else Modifier),enabled=!adding && editor==null && !motion.addButtonOwned)
             }
             }
             AnimatedVisibility(selecting,Modifier.align(Alignment.BottomCenter),enter=fadeIn(tween(180)),exit=fadeOut(tween(120))) {
@@ -425,7 +423,7 @@ import java.time.format.DateTimeFormatter
                 MotionPortal(destination,motion,Modifier.fillMaxSize()) { destinationPage(it) }
                 CardDetailPortal(detail,motion,Modifier.fillMaxSize()) { detailPage(it) }
             }
-            SnackbarHost(snack,Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom=if(overlay && !wide) 12.dp else 96.dp+companionSpace)) { data ->
+            SnackbarHost(snack,Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom=if(overlay && !wide) 12.dp else 96.dp)) { data ->
                 if(guide==null) Snackbar(data) else Snackbar(action={ data.visuals.actionLabel?.let { label -> AppTextButton({ data.performAction() },Modifier.featureGuideAnchor("undo")) { Text(label) } } }) { Text(data.visuals.message) }
             }
             trashDeleteItems?.let { entries -> RecycleDeleteDialog(entries,haze,!batchBusy,{ trashDeleteItems=null },{

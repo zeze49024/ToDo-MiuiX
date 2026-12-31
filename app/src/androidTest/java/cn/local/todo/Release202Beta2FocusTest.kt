@@ -89,56 +89,26 @@ class Release202Beta2FocusTest {
         find("focus-settings-open").click();progress("focus-work",90f);device.pressBack();absent("focus-sheet")
         assertEquals(45,runBlocking {c.app.settings.get().focus.work})
     }
-    @Test fun companionKeepsOriginalNavigationAndUsesTheActualTimer(){
-        val before=find("add-glass-button").visibleBounds
-        runBlocking {c.app.focus.start(preferences=FocusPreferences(),title="整理设计评审材料")}
-        find("focus-companion");assertEquals("整理设计评审材料",find("focus-companion-title").text)
-        assertEquals("共 4 轮 · 余 4 轮",find("focus-companion-rounds").text)
-        assertEquals(before,find("add-glass-button").visibleBounds)
-        assertTrue(find("focus-companion").visibleBounds.bottom<before.top)
-        assertTrue("Default capsule stays thin",find("focus-companion").visibleBounds.height()<=78)
-        shot("home-running")
-        find("focus-companion-pause").click();waitState(FocusStatus.PAUSED)
-        val paused=runBlocking {c.app.focus.current()};val frozen=find("focus-companion-time").text;Thread.sleep(1100)
-        assertEquals(frozen,find("focus-companion-time").text);assertEquals("已暂停",find("focus-companion-phase").text)
-        device.click(find("focus-companion-title").visibleBounds.centerX(),find("focus-companion-title").visibleBounds.centerY())
-        find("focus-fullscreen");assertEquals(paused.remaining,runBlocking {c.app.focus.current().remaining})
-        find("page-back").click();find("focus-companion")
-        val background=find("focus-companion").visibleBounds
-        device.click(background.left+8,background.centerY());find("focus-fullscreen")
-        assertEquals(FocusStatus.PAUSED,runBlocking {c.app.focus.current().status})
-        find("page-back").click();find("focus-companion")
-        find("focus-companion-pause").click();waitState(FocusStatus.RUNNING)
-        scenario.recreate();find("focus-companion");assertEquals(FocusStatus.RUNNING,runBlocking {c.app.focus.current().status})
-        // Move the actual active phase to its deadline, then use the manager's normal transition.
-        runBlocking {val s=c.app.focus.current();val now=c.app.focus.now();c.app.database.dao().put(FocusTimerRow(payload=Codec.encodeToString(s.copy(remaining=0,anchorWall=now.wall,anchorElapsed=now.elapsed))));c.app.focus.reconcile()}
-        Thread.sleep(6500);find("focus-companion-pause").click();waitState(FocusStatus.PAUSED)
-        assertEquals(FocusPhase.SHORT,runBlocking {c.app.focus.current().phase});assertEquals("共 4 轮 · 余 3 轮",find("focus-companion-rounds").text)
-        shot("home-rest-paused")
-        runBlocking {c.app.focus.stop()};absent("focus-companion")
-        assertEquals(before,find("add-glass-button").visibleBounds)
-    }
-    @Test fun companionSupportsLanguagesLargeTextAndBothMaterials(){
-        runBlocking {c.app.focus.start(title="整理产品设计评审材料，并完成本周项目复盘与下周行动计划")}
-        val s=runBlocking {c.app.focus.current()}
-        val cases=listOf(Triple(GlassMaterial.LIQUID,AppLanguage.SIMPLIFIED,1f),Triple(GlassMaterial.FROSTED,AppLanguage.ENGLISH,1.5f),Triple(GlassMaterial.LIQUID,AppLanguage.JAPANESE,2f),Triple(GlassMaterial.FROSTED,AppLanguage.TRADITIONAL,1f))
-        for((material,lang,scale) in cases){
-            inst.runOnMainSync {Localizer.select(lang)}
-            scenario.onActivity {a->a.setContent {TodoTheme(if(scale>1)"DARK" else "LIGHT",material) {CompositionLocalProvider(LocalDensity provides Density(LocalDensity.current.density,scale)) {
-                val glass=rememberGlassState();CompositionLocalProvider(LocalGlassState provides glass) {
-                    GlassSource(glass,Modifier.fillMaxSize()) {Box(Modifier.fillMaxSize().statusBarsPadding().padding(20.dp)){FocusCompanion(c.app.focus,s,Modifier.fillMaxWidth())}}
-                }
-            }}}}
-            Thread.sleep(700);val capsule=find("focus-companion").visibleBounds
-            for(tag in listOf("focus-companion-title","focus-companion-time","focus-companion-rounds","focus-companion-pause")) {
-                val r=find(tag).visibleBounds;assertTrue("$tag inside capsule",r.left>=capsule.left && r.right<=capsule.right && r.top>=capsule.top && r.bottom<=capsule.bottom)
-            }
-            assertTrue(find("focus-companion-time").visibleBounds.right<=find("focus-companion-pause").visibleBounds.left)
-            shot("layout-${material.name}-${lang.name}-$scale")
-        }
+    @Test fun navigationOpensActiveTimerAndFreezesWhilePaused(){
+        runBlocking {c.app.focus.start(preferences=FocusPreferences(work=120),title="整理设计评审材料")}
+        absent("focus-companion")
+        find("focus-nav-time").click()
+        find("focus-pause-resume").click()
+        waitState(FocusStatus.PAUSED)
+        find("page-back").click()
+        val frozen=find("focus-nav-time").text
+        assertTrue(frozen.startsWith("119:") || frozen=="120:00")
+        Thread.sleep(1100)
+        assertEquals(frozen,find("focus-nav-time").text)
+        find("focus-nav-time").click()
+        find("focus-pause-resume").click()
+        waitState(FocusStatus.RUNNING)
+        find("page-back").click()
+        runBlocking {c.app.focus.stop()}
+        absent("focus-nav-time")
     }
     @Test fun aboutShowsCurrentAndFiveRecentHistoricalVersions(){
-        assertEquals(listOf("2.0.2","2.0.2-beta2","2.0.2-beta1","2.0.1.1","2.0.1.1-rc2"),historicalAboutReleases.map {it.version})
+        assertEquals((7 downTo 3).map {"3.0.0-beta$it"},historicalAboutReleases.map {it.version})
         scenario.onActivity {a->val vm=ViewModelProvider(a)[TodoViewModel::class.java];a.setContent {TodoTheme("LIGHT",GlassMaterial.FROSTED) {Box(Modifier.fillMaxSize().semantics {testTagsAsResourceId=true}) {AboutPage(vm,{}, {})}}}}
         find("about-current-release");historicalAboutReleases.forEach {show(it.tag)}
         shot("about-five-history");absent("about-beta4-release")

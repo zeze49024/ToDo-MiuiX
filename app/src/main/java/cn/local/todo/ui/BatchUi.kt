@@ -48,7 +48,7 @@ import cn.local.todo.ui.GlassState
         modifier=Modifier.semantics { liveRegion=LiveRegionMode.Polite },
         expandable=false,isContentScrolled=scrolled,backdrop=glassBackdrop(LocalGlassState.current),
         buttonSize=HeaderButtonSize,buttonShape=RoundGlassShape,progressiveBlur=true,
-        navigationIcon={ GlassButton(AppIcons.Close1,tr("退出多选"),onCancel,enabled=enabled) },
+        navigationIcon={ GlassButton(HeaderIcons.Close1,tr("退出多选"),onCancel,enabled=enabled) },
         actions={
             AppTextButton(onAll,enabled=enabled && ready,
                 modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag("batch-all")) {

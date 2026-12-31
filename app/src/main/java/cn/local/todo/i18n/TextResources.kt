@@ -5,6 +5,10 @@ import cn.local.todo.R
 /** Generated from tools/locales; keys are authored copy, never user data. */
 internal object TextResources {
     val ids: Map<String,Int> = mapOf(
+        "“我的”“设置”“分类与标签”页面的进入动画" to R.string.m3_beta8_0,
+        "使用 MiuiX 重新设计“专注”页面内容区" to R.string.m3_beta8_1,
+        "专注倒计时改为在底部导航栏动态显示" to R.string.m3_beta8_2,
+
         "统一待办详情与新建待办的文字层级" to R.string.m3_beta7_0,
         "调整完成和删除待办按钮的样式与位置" to R.string.m3_beta7_1,
         "新建及编辑待办时使用 MiuiX NumberPicker 选择时间" to R.string.m3_beta7_2,

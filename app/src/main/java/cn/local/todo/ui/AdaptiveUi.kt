@@ -46,7 +46,7 @@ internal val HeaderButtonSize = top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaul
 internal fun GlassGlyph(icon: ImageVector, label: String?, tint: Color = MaterialTheme.colorScheme.onSurface) {
     top.yukonga.miuix.kmp.basic.Icon(
         imageVector = icon, contentDescription = label, tint = tint,
-        modifier = if (icon == AppIcons.More) Modifier.rotate(90f) else Modifier
+        modifier = if (icon == HeaderIcons.More || icon == AppIcons.More) Modifier.rotate(90f) else Modifier
     )
 }
 
@@ -88,7 +88,7 @@ enum class PageNavigation { Back, Cancel }
                 }
             }
             val back:@Composable ()->Unit={
-                GlassButton(if(navigation==PageNavigation.Back) AppIcons.ChevronBackward else AppIcons.Close1,
+                GlassButton(if(navigation==PageNavigation.Back) HeaderIcons.ChevronBackward else HeaderIcons.Close1,
                     closeLabel?:if(navigation==PageNavigation.Back) tr("返回上一页") else tr("取消编辑"),onClose,
                     modifier=Modifier.semantics { testTagsAsResourceId=true }.testTag(if(navigation==PageNavigation.Back) "page-back" else "page-cancel").featureGuideAnchor("detail-close",title=="待办详情"))
             }

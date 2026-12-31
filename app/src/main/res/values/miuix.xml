@@ -27,4 +27,7 @@
     <string name="m3_beta7_5">小时</string>
     <string name="m3_beta7_6">分钟</string>
     <string name="m3_beta7_7">确认</string>
+    <string name="m3_beta8_0">“我的”“设置”“分类与标签”页面的进入动画</string>
+    <string name="m3_beta8_1">使用 MiuiX 重新设计“专注”页面内容区</string>
+    <string name="m3_beta8_2">专注倒计时改为在底部导航栏动态显示</string>
 </resources>

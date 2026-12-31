@@ -93,7 +93,7 @@ import java.time.*
                     repeat=if(kind==TimeKind.NONE) RepeatRule() else draft.repeat
                 )
             }
-        },action={ GlassButton(AppIcons.Ok,tr("保存"),{ save() },modifier=Modifier.featureGuideAnchor("save"),enabled=!saving && draft.title.isNotBlank()) }) {
+        },action={ GlassButton(HeaderIcons.Ok,tr("保存"),{ save() },modifier=Modifier.featureGuideAnchor("save"),enabled=!saving && draft.title.isNotBlank()) }) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal=12.dp).navigationBarsPadding()
             .then(if(guide!=null) Modifier.padding(bottom=with(androidx.compose.ui.platform.LocalDensity.current) { guide.panelHeight.toDp()+32.dp }) else Modifier),verticalArrangement=Arrangement.spacedBy(12.dp)) {
             Spacer(Modifier.height((pageTopSpace()-12.dp).coerceAtLeast(0.dp)))

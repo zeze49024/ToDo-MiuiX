@@ -65,7 +65,7 @@ internal fun transferTitle(ui: LanUi)=when(ui.stage) {
                     val wide=maxWidth>=840.dp && !largeText()
                     Column(Modifier.fillMaxSize().padding(horizontal=if(wide) 36.dp else 24.dp)) {
                         Row(Modifier.fillMaxWidth().heightIn(min=72.dp).padding(vertical=12.dp).testTag("sync-transfer-header"),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-                            if(terminal) GlassButton(AppIcons.ChevronBackward,tr("返回设备列表"),onDone)
+                            if(terminal) GlassButton(HeaderIcons.ChevronBackward,tr("返回设备列表"),onDone)
                             Text(tr("局域网同步"),Modifier.weight(1f),style=AppType.sheetTitle)
                             Text(if(ui.stage==SyncStage.DONE) tr("双方已完成") else if(ui.stage==SyncStage.ERROR) tr("需核对") else if(ui.stage==SyncStage.CANCELLED) tr("已结束") else tr("前台同步"),style=AppType.caption,color=if(ui.stage==SyncStage.DONE) LocalExtra.current.low else LocalExtra.current.secondary)
                         }

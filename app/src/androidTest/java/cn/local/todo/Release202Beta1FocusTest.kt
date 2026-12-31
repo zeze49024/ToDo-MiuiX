@@ -108,10 +108,10 @@ class Release202Beta1FocusTest {
         show("focus-arrangement-open").click();find("focus-title-input").text="整理设计方案"
         show("focus-task-picker").click();find("focus-pick-$taskId").click();show("focus-arrangement-save").click()
         find("focus-history-button").click();find("focus-history-page");shot("history");find("page-back").click()
-        assertEquals("整理设计方案",show("focus-goal-title").text)
+        show("focus-arrangement-open");assertTrue(device.hasObject(By.textContains("整理设计方案")))
         assertEquals(FocusStatus.IDLE,runBlocking {c.app.focus.current().status})
         scenario.recreate();Thread.sleep(500)
-        assertEquals("整理设计方案",show("focus-goal-title").text)
+        show("focus-arrangement-open");assertTrue(device.hasObject(By.textContains("整理设计方案")))
         show("focus-start").click();waitState(FocusStatus.RUNNING)
         assertEquals(taskId,runBlocking {c.app.focus.current().taskId});assertEquals("整理设计方案",runBlocking {c.app.focus.current().focusTitle})
         assertEquals(45*60000L,runBlocking {c.app.focus.current().goal})

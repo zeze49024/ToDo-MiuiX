@@ -47,40 +47,24 @@ internal data class FocusDayNumbers(val duration: Long=0,val completed: Int=0)
 }
 
 /** One neutral face and a thin remaining-time ring, used in both preparation and timing. */
-@Composable internal fun FocusCircle(time: String,label: String,progress: Float,accent: Color,diameter: Dp,
-    modifier: Modifier=Modifier,timeTag: String="focus-time",description: String?=null,onEdit: (()->Unit)?=null) {
-    BoxWithConstraints(modifier.fillMaxWidth(),contentAlignment=Alignment.Center) {
-        val actualSize=minOf(maxWidth,diameter)
-        val shape=CircleShape
-        Box(Modifier.size(actualSize).then(if(onEdit!=null) Modifier.clip(shape).clickable(role=Role.Button,onClick=onEdit).semantics(mergeDescendants=true) {}.testTag("focus-settings-open") else Modifier),contentAlignment=Alignment.Center) {
-            val face=MaterialTheme.colorScheme.surface
-            val track=LocalExtra.current.divider
-            Box(Modifier.fillMaxSize().padding(15.dp).then(if(usesSolidGlassBackground()) Modifier else Modifier.shadow(7.dp,shape,ambientColor=accent.copy(alpha=.05f),spotColor=accent.copy(alpha=.08f))).background(face,shape))
-            Canvas(Modifier.fillMaxSize().clearAndSetSemantics {}) {
-                val inset=4.dp.toPx();val stroke=Stroke(2.8.dp.toPx(),cap=StrokeCap.Round)
-                drawCircle(track.copy(alpha=.75f),radius=size.minDimension/2-inset,style=stroke)
-                val fraction=progress.coerceIn(0f,1f)
-                if(fraction>0) drawArc(accent,-90f,360f*fraction,false,Offset(inset,inset),Size(size.width-inset*2,size.height-inset*2),style=stroke)
-            }
-            Column(Modifier.padding(26.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(5.dp)) {
-                val style=AppType.dashboardCount.copy(fontSize=if(diameter<=230.dp) 57.sp else 64.sp,lineHeight=76.sp,fontWeight=FontWeight.Normal,fontFeatureSettings="tnum")
-                val measurer=rememberTextMeasurer();val density=LocalDensity.current
-                val measured=measurer.measure(time,style,softWrap=false).size.width
-                val available=with(density) {(actualSize-55.dp).toPx()}
-                val fit=minOf(1f,available/measured.coerceAtLeast(1))
-                Text(time,style=style.copy(fontSize=style.fontSize*fit,lineHeight=style.lineHeight*fit),color=MaterialTheme.colorScheme.onSurface,maxLines=1,softWrap=false,
-                    modifier=Modifier.testTag(timeTag).then(if(description!=null) Modifier.clearAndSetSemantics {contentDescription=description} else Modifier))
-                Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(3.dp)) {
-                    Text(label,style=AppType.caption,color=LocalExtra.current.secondary,textAlign=TextAlign.Center,modifier=Modifier.weight(1f,fill=false).testTag(if(onEdit!=null) "focus-settings-label" else "focus-phase"))
-                    if(onEdit!=null) Icon(AppIcons.ExpandMore1,null,Modifier.size(16.dp),tint=LocalExtra.current.secondary)
-                }
-            }
-        }
+@Composable internal fun FocusDigits(time:String,label:String,accent:Color,
+    timeTag:String="focus-time",description:String?=null,onEdit:(()->Unit)?=null) {
+    Column(Modifier.fillMaxWidth().padding(vertical=12.dp),horizontalAlignment=Alignment.CenterHorizontally) {
+        top.yukonga.miuix.kmp.basic.Text(time,Modifier.fillMaxWidth().testTag(timeTag)
+            .then(if(description!=null) Modifier.semantics { contentDescription=description } else Modifier),
+            color=accent,style=AppType.dashboardCount.copy(fontWeight=FontWeight.Medium,
+                letterSpacing=(-.04).em,lineHeight=1.12.em,fontFeatureSettings="tnum"),
+            textAlign=TextAlign.Center,maxLines=1,softWrap=false,
+            autoSize=androidx.compose.foundation.text.TextAutoSize.StepBased(28.sp,104.sp,2.sp))
+        if(onEdit!=null) AppTextButton(onEdit,Modifier.testTag("focus-settings-open")) {
+            Text(label,Modifier.testTag("focus-settings-label"),style=AppType.taskMeta)
+            Icon(AppIcons.ExpandMore1,null,Modifier.size(16.dp))
+        } else Text(label,Modifier.testTag("focus-phase"),style=AppType.taskMeta,color=LocalExtra.current.secondary)
     }
 }
 
 @Composable internal fun FocusRhythmSummary(plan: FocusPreferences,total: Int=plan.rounds,onShort: ()->Unit,onLong: ()->Unit,onRounds: ()->Unit) {
-    Surface(shape=RoundedCornerShape(22.dp),color=MaterialTheme.colorScheme.surface,modifier=Modifier.fillMaxWidth()) {
+    top.yukonga.miuix.kmp.basic.Card(modifier=Modifier.fillMaxWidth()) {
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val stacked=largeText() || maxWidth/LocalDensity.current.fontScale<260.dp
             val entries=listOf(Triple(tr("短休息"),tr("{0} 分钟",plan.short),onShort),Triple(tr("长休息"),tr("{0} 分钟",plan.long),onLong),Triple(tr("本次总轮数"),tr("{0} 轮",total),onRounds))
@@ -109,20 +93,19 @@ internal data class FocusDayNumbers(val duration: Long=0,val completed: Int=0)
 }
 
 @Composable internal fun FocusGoalCard(title: String,taskTitle: String,linked: Boolean,onClick: ()->Unit,modifier: Modifier=Modifier,editable: Boolean=true) {
-    Surface(modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).clickable(role=Role.Button,onClick=onClick).testTag("focus-arrangement-open"),
-        shape=RoundedCornerShape(22.dp),color=MaterialTheme.colorScheme.surface) {
-        Row(Modifier.heightIn(min=82.dp).padding(15.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-            Box(Modifier.size(36.dp).background(MaterialTheme.colorScheme.primaryContainer,RoundedCornerShape(12.dp)),contentAlignment=Alignment.Center) {
-                Icon(if(linked) AppIcons.Link else AppIcons.Scan,null,Modifier.size(19.dp),tint=MaterialTheme.colorScheme.primary)
-            }
-            Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(3.dp)) {
-                Text(if(editable) tr("本次目标 · 选填") else tr("本次安排"),style=AppType.taskMeta,color=LocalExtra.current.secondary)
-                Text(title.ifBlank {taskTitle.ifBlank {tr("自由专注")}},style=AppType.cardTitle,modifier=Modifier.testTag("focus-goal-title"))
-                if(title.isNotBlank() && linked) Text(tr("关联待办 · {0}",taskTitle),style=AppType.caption,color=LocalExtra.current.secondary)
-                else if(!linked) Text(tr("未关联待办"),style=AppType.caption,color=LocalExtra.current.secondary)
-            }
-            Icon(if(editable) AppIcons.ChevronForward else AppIcons.Info,null,Modifier.size(18.dp),tint=LocalExtra.current.secondary)
-        }
+    top.yukonga.miuix.kmp.basic.Card(modifier.fillMaxWidth()) {
+        top.yukonga.miuix.kmp.preference.ArrowPreference(
+            title=title.ifBlank {taskTitle.ifBlank {tr("自由专注")}},
+            summary=when {
+                title.isNotBlank() && linked -> tr("关联待办 · {0}",taskTitle)
+                linked -> tr("关联待办")
+                editable -> tr("本次目标 · 选填")
+                else -> tr("本次安排")
+            },
+            modifier=Modifier.testTag("focus-arrangement-open"),
+            startAction={Icon(if(linked) AppIcons.Link else AppIcons.Timer,null,
+                Modifier.padding(end=12.dp).size(24.dp),tint=MaterialTheme.colorScheme.primary)},
+            onClick=onClick)
     }
 }
 
